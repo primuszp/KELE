@@ -1,0 +1,9901 @@
+Project
+{
+	RoadName = Próba út
+	SectionDistance = 25
+	C_Measurement : Measurements
+	{
+		Angle_Y = 0,00
+		Angle_X = 0,00
+		Angle_Y_Measured = 574
+		Angle_X_Measured = 0
+		Section = 0
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 13
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 23
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 31
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 40
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 49
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 57
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 66
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 74
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 83
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 92
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 100
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 109
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 117
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 126
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 134
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 143
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 152
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 160
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 169
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 177
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 186
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 195
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 203
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 212
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 220
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 229
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 238
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 246
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 255
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 263
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 272
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 281
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 289
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 299
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 307
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 316
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 324
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 333
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 342
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 350
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 359
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 367
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 376
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 385
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 393
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 402
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 410
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 419
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 428
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 436
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 445
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 453
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 462
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 470
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 479
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 488
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 496
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 505
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 513
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 522
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 531
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 539
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 548
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 556
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 565
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 574
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 582
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 591
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 599
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 608
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 617
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 625
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 634
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 642
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 651
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 659
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 668
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 677
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 685
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 694
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 702
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 711
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 720
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 728
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 737
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 745
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 754
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 763
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 771
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 780
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 788
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 797
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 806
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 814
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 823
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 831
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 840
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 848
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 857
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 866
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 874
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 883
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 891
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 900
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 909
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 917
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 926
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 934
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 943
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 952
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 960
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 969
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 977
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 986
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 995
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1003
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1012
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1020
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1029
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1037
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1046
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1055
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1063
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1072
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1080
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1089
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1098
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1106
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1115
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1123
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1132
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1141
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1149
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1158
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1166
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1175
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1184
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1192
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1201
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1209
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1218
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1226
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1235
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1244
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1252
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1261
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1269
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1278
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1287
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1295
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1304
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1312
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1321
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1330
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1338
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1347
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1355
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1364
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1373
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1381
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1390
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1398
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1407
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1415
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1424
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1433
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1441
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1450
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1458
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1467
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1476
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1484
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1493
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1501
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1510
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1519
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1527
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1536
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1544
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1553
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1562
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1570
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1579
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1587
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1596
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1604
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1613
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1622
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1630
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1639
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1647
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1656
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1665
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1673
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1682
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1690
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1699
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1708
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1716
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1726
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1734
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1743
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1751
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1760
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1769
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1777
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1786
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1794
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1803
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1812
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1820
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1829
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1837
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1846
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1855
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1863
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1872
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1880
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1889
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1898
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1906
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1915
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1923
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1932
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1940
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1949
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1958
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1966
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1975
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1983
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1992
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2001
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2009
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2018
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2026
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2036
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2045
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2053
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2062
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2070
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2079
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2087
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2096
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2105
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2113
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2122
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2130
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2139
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2148
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2156
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2165
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2173
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2182
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2191
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2199
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2208
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2216
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2225
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2234
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2242
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2251
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2259
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2268
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2276
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2285
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2294
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2302
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2311
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2319
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2328
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2337
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2345
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2354
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2362
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2371
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2380
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2388
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2397
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2405
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2414
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2423
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2431
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2440
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2448
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2457
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2465
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2474
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2483
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2491
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2500
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2508
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2517
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2526
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2534
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2543
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2551
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2560
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2569
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2577
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2586
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2594
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2603
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2612
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2620
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2629
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2637
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2646
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2654
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2663
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2672
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2680
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2689
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2697
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2706
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2715
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2723
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2732
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2740
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2749
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2758
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2766
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2775
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2783
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2792
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2801
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2809
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2818
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2826
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2835
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2843
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2852
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2861
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2869
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2878
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2886
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2895
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2905
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2913
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2922
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2930
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2939
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2948
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2956
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2965
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2973
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2982
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2990
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2999
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3008
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3016
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3025
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3033
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3042
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3051
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3059
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3068
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3076
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3085
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3094
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3102
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3111
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3119
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3128
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3137
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3145
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3154
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3162
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3171
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3179
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3188
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3197
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3205
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3214
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3222
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3231
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3240
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3248
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3257
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3265
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3274
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3283
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3291
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3300
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3308
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3317
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3326
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3334
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3343
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3351
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3360
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3368
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3377
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3386
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3394
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3403
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3411
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3420
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3429
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3437
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3446
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3454
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3463
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3472
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3480
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3489
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3497
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3506
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3515
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3523
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3532
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3540
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3549
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3557
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3566
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3575
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3583
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3592
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3600
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3609
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3618
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3626
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3635
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3643
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3652
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3661
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3669
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3678
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3686
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3695
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3704
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3712
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3721
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3729
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3738
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3746
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3755
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3764
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3773
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3782
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3790
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3799
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3808
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3816
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3825
+			Laser_Dist = 1044
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3833
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3842
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3851
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3859
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3868
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3876
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3885
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3893
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3902
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3911
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3919
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3928
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3936
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3945
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3954
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3962
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3971
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3979
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3988
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3997
+			Laser_Dist = 1044
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4005
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4014
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4022
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4031
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4040
+			Laser_Dist = 1044
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4048
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4057
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4065
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4074
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4082
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4091
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4100
+			Laser_Dist = 1044
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4108
+			Laser_Dist = 1044
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4117
+			Laser_Dist = 1044
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4125
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4134
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4143
+			Laser_Dist = 1050
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4151
+			Laser_Dist = 1051
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4160
+			Laser_Dist = 1066
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4168
+			Laser_Dist = 1080
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4177
+			Laser_Dist = 1092
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4186
+			Laser_Dist = 1111
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4194
+			Laser_Dist = 1109
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4203
+			Laser_Dist = 1110
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4211
+			Laser_Dist = 1112
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4220
+			Laser_Dist = 1114
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4229
+			Laser_Dist = 1115
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4237
+			Laser_Dist = 1108
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4246
+			Laser_Dist = 1114
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4254
+			Laser_Dist = 1132
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4263
+			Laser_Dist = 1145
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4271
+			Laser_Dist = 1150
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4280
+			Laser_Dist = 1150
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4289
+			Laser_Dist = 1136
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4297
+			Laser_Dist = 1030
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4306
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4314
+			Laser_Dist = 1208
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4323
+			Laser_Dist = 1214
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4332
+			Laser_Dist = 1211
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4340
+			Laser_Dist = 1204
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4349
+			Laser_Dist = 1200
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4357
+			Laser_Dist = 1197
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4366
+			Laser_Dist = 1195
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4375
+			Laser_Dist = 1195
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4383
+			Laser_Dist = 1198
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4392
+			Laser_Dist = 1202
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4400
+			Laser_Dist = 1200
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4409
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4418
+			Laser_Dist = 1170
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4426
+			Laser_Dist = 1162
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4435
+			Laser_Dist = 1154
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4443
+			Laser_Dist = 1133
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4452
+			Laser_Dist = 1121
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4460
+			Laser_Dist = 1116
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4469
+			Laser_Dist = 1115
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4478
+			Laser_Dist = 1118
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4486
+			Laser_Dist = 1110
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4495
+			Laser_Dist = 1097
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4503
+			Laser_Dist = 1097
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4512
+			Laser_Dist = 1088
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4521
+			Laser_Dist = 1083
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4529
+			Laser_Dist = 1073
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4538
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4546
+			Laser_Dist = 1067
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4555
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4564
+			Laser_Dist = 1069
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4572
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4581
+			Laser_Dist = 1067
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4589
+			Laser_Dist = 1064
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4598
+			Laser_Dist = 1062
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4607
+			Laser_Dist = 1060
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4615
+			Laser_Dist = 1057
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4624
+			Laser_Dist = 1054
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4632
+			Laser_Dist = 1053
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4642
+			Laser_Dist = 1051
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4650
+			Laser_Dist = 1051
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4659
+			Laser_Dist = 1051
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4668
+			Laser_Dist = 1051
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4676
+			Laser_Dist = 1052
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4685
+			Laser_Dist = 1051
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4693
+			Laser_Dist = 1051
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4702
+			Laser_Dist = 1057
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4711
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4719
+			Laser_Dist = 1071
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4728
+			Laser_Dist = 1087
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4736
+			Laser_Dist = 1097
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4745
+			Laser_Dist = 1095
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4754
+			Laser_Dist = 1108
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4762
+			Laser_Dist = 1114
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4771
+			Laser_Dist = 1114
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4779
+			Laser_Dist = 1110
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4788
+			Laser_Dist = 1117
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4796
+			Laser_Dist = 1118
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4805
+			Laser_Dist = 1126
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4814
+			Laser_Dist = 1144
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4822
+			Laser_Dist = 1025
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4831
+			Laser_Dist = 1160
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4839
+			Laser_Dist = 1167
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4848
+			Laser_Dist = 1182
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4857
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4865
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4874
+			Laser_Dist = 1191
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4882
+			Laser_Dist = 1192
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4891
+			Laser_Dist = 1193
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4900
+			Laser_Dist = 1193
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4908
+			Laser_Dist = 1191
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4917
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4925
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4934
+			Laser_Dist = 1178
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4943
+			Laser_Dist = 1163
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4951
+			Laser_Dist = 1159
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4960
+			Laser_Dist = 1143
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4968
+			Laser_Dist = 1126
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4977
+			Laser_Dist = 1120
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4985
+			Laser_Dist = 1117
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4994
+			Laser_Dist = 1114
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5003
+			Laser_Dist = 1112
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5011
+			Laser_Dist = 1118
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5020
+			Laser_Dist = 1112
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5028
+			Laser_Dist = 1100
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5037
+			Laser_Dist = 1095
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5046
+			Laser_Dist = 1097
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5054
+			Laser_Dist = 1097
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5063
+			Laser_Dist = 1092
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5071
+			Laser_Dist = 1087
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5080
+			Laser_Dist = 1087
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5089
+			Laser_Dist = 1087
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5097
+			Laser_Dist = 1086
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5106
+			Laser_Dist = 1081
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5114
+			Laser_Dist = 1074
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5123
+			Laser_Dist = 1071
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5132
+			Laser_Dist = 1067
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5140
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5149
+			Laser_Dist = 1066
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5157
+			Laser_Dist = 1061
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5166
+			Laser_Dist = 1053
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5174
+			Laser_Dist = 1050
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5183
+			Laser_Dist = 1050
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5192
+			Laser_Dist = 1051
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5200
+			Laser_Dist = 1050
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5209
+			Laser_Dist = 1051
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5217
+			Laser_Dist = 1054
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5226
+			Laser_Dist = 1063
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5235
+			Laser_Dist = 1066
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5243
+			Laser_Dist = 1085
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5252
+			Laser_Dist = 1096
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5260
+			Laser_Dist = 1094
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5269
+			Laser_Dist = 1107
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5278
+			Laser_Dist = 1114
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5286
+			Laser_Dist = 1111
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5295
+			Laser_Dist = 1113
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5303
+			Laser_Dist = 1118
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5312
+			Laser_Dist = 1122
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5321
+			Laser_Dist = 1144
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5329
+			Laser_Dist = 1157
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5338
+			Laser_Dist = 1161
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5346
+			Laser_Dist = 1178
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5355
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5363
+			Laser_Dist = 1191
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5372
+			Laser_Dist = 1191
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5381
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5389
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5398
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5406
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5415
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5424
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5432
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5441
+			Laser_Dist = 1173
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5449
+			Laser_Dist = 1164
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5458
+			Laser_Dist = 1161
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5467
+			Laser_Dist = 1157
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5475
+			Laser_Dist = 1147
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5484
+			Laser_Dist = 1124
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5492
+			Laser_Dist = 1117
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5501
+			Laser_Dist = 1117
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5510
+			Laser_Dist = 1104
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5518
+			Laser_Dist = 1096
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5527
+			Laser_Dist = 1088
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5535
+			Laser_Dist = 1078
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5544
+			Laser_Dist = 1074
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5552
+			Laser_Dist = 1073
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5561
+			Laser_Dist = 1070
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5570
+			Laser_Dist = 1067
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5578
+			Laser_Dist = 1067
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5587
+			Laser_Dist = 1067
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5595
+			Laser_Dist = 1062
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5604
+			Laser_Dist = 1054
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5613
+			Laser_Dist = 1050
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5621
+			Laser_Dist = 1052
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5630
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5638
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5647
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5656
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5664
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5673
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5681
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5690
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5699
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5707
+			Laser_Dist = 1051
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5716
+			Laser_Dist = 1050
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5724
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5733
+			Laser_Dist = 1081
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5741
+			Laser_Dist = 1092
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5750
+			Laser_Dist = 1093
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5759
+			Laser_Dist = 1107
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5767
+			Laser_Dist = 1118
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5776
+			Laser_Dist = 1113
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5784
+			Laser_Dist = 1109
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5793
+			Laser_Dist = 1116
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5802
+			Laser_Dist = 1118
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5810
+			Laser_Dist = 1119
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5819
+			Laser_Dist = 1128
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5827
+			Laser_Dist = 1145
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5836
+			Laser_Dist = 1151
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5845
+			Laser_Dist = 1159
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5853
+			Laser_Dist = 1163
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5862
+			Laser_Dist = 1166
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5870
+			Laser_Dist = 1181
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5879
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5888
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5896
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5905
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5913
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5922
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5930
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5939
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5948
+			Laser_Dist = 1179
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5956
+			Laser_Dist = 1167
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5965
+			Laser_Dist = 1164
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5973
+			Laser_Dist = 1162
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5982
+			Laser_Dist = 1152
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5991
+			Laser_Dist = 1129
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5999
+			Laser_Dist = 1119
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6008
+			Laser_Dist = 1111
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6016
+			Laser_Dist = 1118
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6025
+			Laser_Dist = 1117
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6034
+			Laser_Dist = 1113
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6042
+			Laser_Dist = 1105
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6051
+			Laser_Dist = 1096
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6059
+			Laser_Dist = 1096
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6068
+			Laser_Dist = 1096
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6077
+			Laser_Dist = 1087
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6085
+			Laser_Dist = 1088
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6094
+			Laser_Dist = 1080
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6102
+			Laser_Dist = 1072
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6111
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6119
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6128
+			Laser_Dist = 1069
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6137
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6145
+			Laser_Dist = 1067
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6154
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6162
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6171
+			Laser_Dist = 1070
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6180
+			Laser_Dist = 1071
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6188
+			Laser_Dist = 1090
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6197
+			Laser_Dist = 1099
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6205
+			Laser_Dist = 1097
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6214
+			Laser_Dist = 1113
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6223
+			Laser_Dist = 1117
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6231
+			Laser_Dist = 1114
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6240
+			Laser_Dist = 1111
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6248
+			Laser_Dist = 1118
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6257
+			Laser_Dist = 1121
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6266
+			Laser_Dist = 1147
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6274
+			Laser_Dist = 1160
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6283
+			Laser_Dist = 1165
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6291
+			Laser_Dist = 1179
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6300
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6308
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6317
+			Laser_Dist = 1191
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6326
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6334
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6343
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6351
+			Laser_Dist = 1181
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6360
+			Laser_Dist = 1165
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6369
+			Laser_Dist = 1152
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6377
+			Laser_Dist = 1119
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6386
+			Laser_Dist = 1111
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6394
+			Laser_Dist = 1119
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6403
+			Laser_Dist = 1110
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6412
+			Laser_Dist = 1097
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6420
+			Laser_Dist = 1097
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6429
+			Laser_Dist = 1094
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6437
+			Laser_Dist = 1086
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6446
+			Laser_Dist = 1088
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6455
+			Laser_Dist = 1076
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6463
+			Laser_Dist = 1067
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6472
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6480
+			Laser_Dist = 1059
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6489
+			Laser_Dist = 1052
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6497
+			Laser_Dist = 1052
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6506
+			Laser_Dist = 1052
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6515
+			Laser_Dist = 1050
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6523
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6532
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6540
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6549
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6558
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6566
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6575
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6583
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6592
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6601
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6609
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6618
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6626
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6635
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6644
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6652
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6661
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6669
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6678
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6686
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6695
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6704
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6712
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6721
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6729
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6738
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6747
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6755
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6764
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6772
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6781
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6790
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6798
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6807
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6815
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6824
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6833
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6841
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6850
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6858
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6867
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6875
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6884
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6893
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6901
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6910
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6918
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6927
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6936
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6944
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6953
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6961
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6970
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6979
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6987
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6996
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7004
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7013
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7022
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7030
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7039
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7047
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7056
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7064
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7073
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7082
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7090
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7099
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7107
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7116
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7125
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7133
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7142
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7150
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7159
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7168
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7176
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7185
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7193
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7202
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7211
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7219
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7228
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7236
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7245
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7253
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7262
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7271
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7279
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7288
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7296
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7305
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7314
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7322
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7331
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7339
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7348
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7357
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7365
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7374
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7382
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7391
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7400
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7408
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7417
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7425
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7434
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7442
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7451
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7460
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7468
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7477
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7485
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7494
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7503
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7511
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7520
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7528
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7537
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7546
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7554
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7563
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7571
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7580
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7589
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7597
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7606
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7614
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7623
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7631
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7640
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7649
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7657
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7666
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7674
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7683
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7692
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7700
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7709
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7717
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7726
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7735
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7743
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7752
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7760
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7769
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7778
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7786
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7795
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7803
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7812
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7820
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7829
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7838
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7846
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7855
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7863
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7872
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7881
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7889
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7898
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7906
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7915
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7924
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7932
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7941
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7949
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7958
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7967
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7975
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7984
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7992
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8001
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8009
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8018
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8027
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8035
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8044
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8052
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8061
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8070
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8078
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8087
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8095
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8104
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8113
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8121
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8130
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8138
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8147
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8156
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8164
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8173
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8181
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8190
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8198
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8207
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8216
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8224
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8233
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8241
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8250
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8259
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8267
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8276
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8284
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8293
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8303
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8311
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8320
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8328
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8337
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8343
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8346
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8350
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8356
+			Laser_Dist = 1045
+		}
+	}
+	C_Measurement : Measurements
+	{
+		Angle_Y = 0,00
+		Angle_X = 0,00
+		Angle_Y_Measured = 566
+		Angle_X_Measured = 0
+		Section = 25
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 13
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 23
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 31
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 40
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 48
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 57
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 65
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 74
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 83
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 91
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 100
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 108
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 117
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 126
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 134
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 143
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 151
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 160
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 169
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 177
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 186
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 194
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 203
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 212
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 220
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 229
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 237
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 246
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 254
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 263
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 272
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 280
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 289
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 297
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 306
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 315
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 323
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 332
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 340
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 349
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 358
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 366
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 375
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 383
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 392
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 401
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 409
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 418
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 426
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 435
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 443
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 452
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 461
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 469
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 478
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 486
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 495
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 504
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 512
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 521
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 529
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 538
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 547
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 555
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 564
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 572
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 581
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 590
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 598
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 607
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 615
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 624
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 632
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 641
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 650
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 658
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 667
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 675
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 684
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 693
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 701
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 710
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 718
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 727
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 736
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 744
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 753
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 761
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 770
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 779
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 787
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 797
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 805
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 814
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 822
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 831
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 840
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 848
+			Laser_Dist = 1047
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 857
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 865
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 874
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 883
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 891
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 900
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 908
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 917
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 926
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 934
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 943
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 951
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 960
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 968
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 977
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 986
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 994
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1003
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1011
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1020
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1029
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1037
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1046
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1054
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1063
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1072
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1080
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1089
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1097
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1106
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1115
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1123
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1132
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1140
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1149
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1157
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1166
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1175
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1183
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1192
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1200
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1209
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1218
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1226
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1235
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1243
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1252
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1261
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1269
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1278
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1286
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1295
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1304
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1312
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1321
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1329
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1338
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1346
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1355
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1364
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1372
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1381
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1389
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1398
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1407
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1415
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1424
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1432
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1441
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1450
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1458
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1467
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1475
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1484
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1493
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1501
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1510
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1518
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1527
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1535
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1544
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1553
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1561
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1570
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1578
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1587
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1596
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1604
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1613
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1621
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1630
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1639
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1647
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1656
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1664
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1673
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1682
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1690
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1699
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1707
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1716
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1724
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1733
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1742
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1750
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1759
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1767
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1776
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1785
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1793
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1802
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1810
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1819
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1828
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1836
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1845
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1853
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1862
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1871
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1879
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1888
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1896
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1905
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1913
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1922
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1931
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1939
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1948
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1956
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1965
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1974
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1982
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1991
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 1999
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2008
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2017
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2025
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2034
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2042
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2051
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2060
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2068
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2077
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2085
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2094
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2102
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2111
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2120
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2128
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2137
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2145
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2154
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2163
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2171
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2180
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2188
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2197
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2206
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2214
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2224
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2232
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2241
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2249
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2258
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2267
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2275
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2284
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2292
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2301
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2310
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2318
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2327
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2335
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2344
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2353
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2361
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2370
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2378
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2387
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2396
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2404
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2413
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2421
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2430
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2438
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2447
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2456
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2464
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2473
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2481
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2490
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2499
+			Laser_Dist = 1046
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2507
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2516
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2524
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2534
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2543
+			Laser_Dist = 1045
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2551
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2560
+			Laser_Dist = 1057
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2568
+			Laser_Dist = 1054
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2577
+			Laser_Dist = 1061
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2585
+			Laser_Dist = 1076
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2594
+			Laser_Dist = 1087
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2603
+			Laser_Dist = 1091
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2611
+			Laser_Dist = 1088
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2620
+			Laser_Dist = 1077
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2628
+			Laser_Dist = 1078
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2637
+			Laser_Dist = 1089
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2646
+			Laser_Dist = 1092
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2654
+			Laser_Dist = 1092
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2663
+			Laser_Dist = 1095
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2671
+			Laser_Dist = 1105
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2680
+			Laser_Dist = 1121
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2689
+			Laser_Dist = 1123
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2697
+			Laser_Dist = 1123
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2706
+			Laser_Dist = 1129
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2714
+			Laser_Dist = 1136
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2723
+			Laser_Dist = 1135
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2732
+			Laser_Dist = 1132
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2740
+			Laser_Dist = 1132
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2749
+			Laser_Dist = 1133
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2757
+			Laser_Dist = 1134
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2766
+			Laser_Dist = 1138
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2774
+			Laser_Dist = 1142
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2783
+			Laser_Dist = 1144
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2792
+			Laser_Dist = 1025
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2800
+			Laser_Dist = 1159
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2809
+			Laser_Dist = 1163
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2817
+			Laser_Dist = 1169
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2826
+			Laser_Dist = 1177
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2835
+			Laser_Dist = 1177
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2843
+			Laser_Dist = 1175
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2852
+			Laser_Dist = 1179
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2860
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2869
+			Laser_Dist = 1202
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2878
+			Laser_Dist = 1211
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2886
+			Laser_Dist = 1217
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2895
+			Laser_Dist = 1222
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2903
+			Laser_Dist = 1222
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2912
+			Laser_Dist = 1220
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2921
+			Laser_Dist = 1218
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2929
+			Laser_Dist = 1216
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2938
+			Laser_Dist = 1212
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2946
+			Laser_Dist = 1210
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2955
+			Laser_Dist = 1208
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2963
+			Laser_Dist = 1209
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2972
+			Laser_Dist = 1211
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2981
+			Laser_Dist = 1212
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2989
+			Laser_Dist = 1214
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 2998
+			Laser_Dist = 1215
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3006
+			Laser_Dist = 1215
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3015
+			Laser_Dist = 1215
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3024
+			Laser_Dist = 1214
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3032
+			Laser_Dist = 1214
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3041
+			Laser_Dist = 1212
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3049
+			Laser_Dist = 1211
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3058
+			Laser_Dist = 1209
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3067
+			Laser_Dist = 1209
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3075
+			Laser_Dist = 1209
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3084
+			Laser_Dist = 1208
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3092
+			Laser_Dist = 1209
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3101
+			Laser_Dist = 1209
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3110
+			Laser_Dist = 1212
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3118
+			Laser_Dist = 1217
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3127
+			Laser_Dist = 1218
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3135
+			Laser_Dist = 1219
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3144
+			Laser_Dist = 1215
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3152
+			Laser_Dist = 1205
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3161
+			Laser_Dist = 1196
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3170
+			Laser_Dist = 1191
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3178
+			Laser_Dist = 1183
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3187
+			Laser_Dist = 1177
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3195
+			Laser_Dist = 1169
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3204
+			Laser_Dist = 1171
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3213
+			Laser_Dist = 1167
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3221
+			Laser_Dist = 1156
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3230
+			Laser_Dist = 1149
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3238
+			Laser_Dist = 1138
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3247
+			Laser_Dist = 1136
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3256
+			Laser_Dist = 1134
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3264
+			Laser_Dist = 1133
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3273
+			Laser_Dist = 1135
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3281
+			Laser_Dist = 1134
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3290
+			Laser_Dist = 1129
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3299
+			Laser_Dist = 1124
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3307
+			Laser_Dist = 1119
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3316
+			Laser_Dist = 1118
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3324
+			Laser_Dist = 1119
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3333
+			Laser_Dist = 1120
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3341
+			Laser_Dist = 1120
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3350
+			Laser_Dist = 1120
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3359
+			Laser_Dist = 1117
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3367
+			Laser_Dist = 1114
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3376
+			Laser_Dist = 1111
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3384
+			Laser_Dist = 1107
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3393
+			Laser_Dist = 1103
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3403
+			Laser_Dist = 1100
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3411
+			Laser_Dist = 1099
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3420
+			Laser_Dist = 1098
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3428
+			Laser_Dist = 1096
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3437
+			Laser_Dist = 1094
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3446
+			Laser_Dist = 1092
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3454
+			Laser_Dist = 1090
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3463
+			Laser_Dist = 1088
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3471
+			Laser_Dist = 1087
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3480
+			Laser_Dist = 1085
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3488
+			Laser_Dist = 1083
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3497
+			Laser_Dist = 1081
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3506
+			Laser_Dist = 1082
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3514
+			Laser_Dist = 1084
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3523
+			Laser_Dist = 1086
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3531
+			Laser_Dist = 1087
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3540
+			Laser_Dist = 1089
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3549
+			Laser_Dist = 1092
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3557
+			Laser_Dist = 1096
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3566
+			Laser_Dist = 1098
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3574
+			Laser_Dist = 1108
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3583
+			Laser_Dist = 1116
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3592
+			Laser_Dist = 1120
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3600
+			Laser_Dist = 1122
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3609
+			Laser_Dist = 1124
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3617
+			Laser_Dist = 1124
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3626
+			Laser_Dist = 1131
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3635
+			Laser_Dist = 1134
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3643
+			Laser_Dist = 1132
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3652
+			Laser_Dist = 1133
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3660
+			Laser_Dist = 1135
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3669
+			Laser_Dist = 1133
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3677
+			Laser_Dist = 1139
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3686
+			Laser_Dist = 1146
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3695
+			Laser_Dist = 1148
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3703
+			Laser_Dist = 1154
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3712
+			Laser_Dist = 1160
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3720
+			Laser_Dist = 1172
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3729
+			Laser_Dist = 1181
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3738
+			Laser_Dist = 1178
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3746
+			Laser_Dist = 1198
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3755
+			Laser_Dist = 1216
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3763
+			Laser_Dist = 1224
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3772
+			Laser_Dist = 1221
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3781
+			Laser_Dist = 1213
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3789
+			Laser_Dist = 1212
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3798
+			Laser_Dist = 1220
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3806
+			Laser_Dist = 1229
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3815
+			Laser_Dist = 1235
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3824
+			Laser_Dist = 1239
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3832
+			Laser_Dist = 1247
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3841
+			Laser_Dist = 1254
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3849
+			Laser_Dist = 1255
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3858
+			Laser_Dist = 1257
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3866
+			Laser_Dist = 1258
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3875
+			Laser_Dist = 1260
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3884
+			Laser_Dist = 1261
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3892
+			Laser_Dist = 1263
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3901
+			Laser_Dist = 1264
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3909
+			Laser_Dist = 1263
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3918
+			Laser_Dist = 1262
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3927
+			Laser_Dist = 1260
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3935
+			Laser_Dist = 1257
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3944
+			Laser_Dist = 1255
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3952
+			Laser_Dist = 1253
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3961
+			Laser_Dist = 1249
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3970
+			Laser_Dist = 1244
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3978
+			Laser_Dist = 1241
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3987
+			Laser_Dist = 1239
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 3995
+			Laser_Dist = 1230
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4004
+			Laser_Dist = 1215
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4013
+			Laser_Dist = 1206
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4021
+			Laser_Dist = 1202
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4030
+			Laser_Dist = 1204
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4038
+			Laser_Dist = 1202
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4047
+			Laser_Dist = 1204
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4055
+			Laser_Dist = 1194
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4064
+			Laser_Dist = 1193
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4073
+			Laser_Dist = 1193
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4081
+			Laser_Dist = 1192
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4090
+			Laser_Dist = 1192
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4098
+			Laser_Dist = 1192
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4107
+			Laser_Dist = 1192
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4116
+			Laser_Dist = 1192
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4124
+			Laser_Dist = 1191
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4133
+			Laser_Dist = 1191
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4141
+			Laser_Dist = 1191
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4150
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4159
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4167
+			Laser_Dist = 1174
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4176
+			Laser_Dist = 1171
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4184
+			Laser_Dist = 1172
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4193
+			Laser_Dist = 1172
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4202
+			Laser_Dist = 1173
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4210
+			Laser_Dist = 1172
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4219
+			Laser_Dist = 1170
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4227
+			Laser_Dist = 1163
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4236
+			Laser_Dist = 1157
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4244
+			Laser_Dist = 1152
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4253
+			Laser_Dist = 1142
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4262
+			Laser_Dist = 1138
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4271
+			Laser_Dist = 1139
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4280
+			Laser_Dist = 1136
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4288
+			Laser_Dist = 1134
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4297
+			Laser_Dist = 1134
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4306
+			Laser_Dist = 1134
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4314
+			Laser_Dist = 1132
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4323
+			Laser_Dist = 1128
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4331
+			Laser_Dist = 1123
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4340
+			Laser_Dist = 1121
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4349
+			Laser_Dist = 1122
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4357
+			Laser_Dist = 1123
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4366
+			Laser_Dist = 1125
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4374
+			Laser_Dist = 1126
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4383
+			Laser_Dist = 1121
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4391
+			Laser_Dist = 1117
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4400
+			Laser_Dist = 1114
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4409
+			Laser_Dist = 1113
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4417
+			Laser_Dist = 1110
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4426
+			Laser_Dist = 1106
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4434
+			Laser_Dist = 1101
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4443
+			Laser_Dist = 1098
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4452
+			Laser_Dist = 1094
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4460
+			Laser_Dist = 1092
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4469
+			Laser_Dist = 1090
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4477
+			Laser_Dist = 1088
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4486
+			Laser_Dist = 1083
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4495
+			Laser_Dist = 1081
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4503
+			Laser_Dist = 1080
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4512
+			Laser_Dist = 1081
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4520
+			Laser_Dist = 1083
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4529
+			Laser_Dist = 1082
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4538
+			Laser_Dist = 1081
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4546
+			Laser_Dist = 1079
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4555
+			Laser_Dist = 1079
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4563
+			Laser_Dist = 1080
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4572
+			Laser_Dist = 1080
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4580
+			Laser_Dist = 1081
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4589
+			Laser_Dist = 1081
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4598
+			Laser_Dist = 1083
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4606
+			Laser_Dist = 1088
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4615
+			Laser_Dist = 1092
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4623
+			Laser_Dist = 1094
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4632
+			Laser_Dist = 1104
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4641
+			Laser_Dist = 1115
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4649
+			Laser_Dist = 1121
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4658
+			Laser_Dist = 1123
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4666
+			Laser_Dist = 1128
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4675
+			Laser_Dist = 1133
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4684
+			Laser_Dist = 1133
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4692
+			Laser_Dist = 1133
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4701
+			Laser_Dist = 1136
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4709
+			Laser_Dist = 1135
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4718
+			Laser_Dist = 1141
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4727
+			Laser_Dist = 1147
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4735
+			Laser_Dist = 1151
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4744
+			Laser_Dist = 1155
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4752
+			Laser_Dist = 1157
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4761
+			Laser_Dist = 1157
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4769
+			Laser_Dist = 1158
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4778
+			Laser_Dist = 1162
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4787
+			Laser_Dist = 1177
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4795
+			Laser_Dist = 1183
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4804
+			Laser_Dist = 1179
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4812
+			Laser_Dist = 1177
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4821
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4830
+			Laser_Dist = 1195
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4838
+			Laser_Dist = 1205
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4847
+			Laser_Dist = 1212
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4855
+			Laser_Dist = 1218
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4864
+			Laser_Dist = 1223
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4873
+			Laser_Dist = 1225
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4881
+			Laser_Dist = 1225
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4890
+			Laser_Dist = 1225
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4898
+			Laser_Dist = 1223
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4907
+			Laser_Dist = 1220
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4916
+			Laser_Dist = 1218
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4924
+			Laser_Dist = 1217
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4933
+			Laser_Dist = 1218
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4941
+			Laser_Dist = 1218
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4950
+			Laser_Dist = 1218
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4958
+			Laser_Dist = 1218
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4967
+			Laser_Dist = 1217
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4976
+			Laser_Dist = 1216
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4984
+			Laser_Dist = 1210
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 4993
+			Laser_Dist = 1206
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5001
+			Laser_Dist = 1202
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5010
+			Laser_Dist = 1198
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5019
+			Laser_Dist = 1196
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5027
+			Laser_Dist = 1193
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5036
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5044
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5053
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5062
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5070
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5079
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5087
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5096
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5105
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5113
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5122
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5130
+			Laser_Dist = 1178
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5140
+			Laser_Dist = 1171
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5148
+			Laser_Dist = 1173
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5157
+			Laser_Dist = 1168
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5166
+			Laser_Dist = 1167
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5174
+			Laser_Dist = 1166
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5183
+			Laser_Dist = 1163
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5191
+			Laser_Dist = 1158
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5200
+			Laser_Dist = 1278
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5209
+			Laser_Dist = 1141
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5217
+			Laser_Dist = 1139
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5226
+			Laser_Dist = 1133
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5234
+			Laser_Dist = 1133
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5243
+			Laser_Dist = 1132
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5252
+			Laser_Dist = 1128
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5260
+			Laser_Dist = 1120
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5269
+			Laser_Dist = 1119
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5277
+			Laser_Dist = 1120
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5286
+			Laser_Dist = 1121
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5294
+			Laser_Dist = 1120
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5303
+			Laser_Dist = 1116
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5312
+			Laser_Dist = 1113
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5320
+			Laser_Dist = 1109
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5329
+			Laser_Dist = 1106
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5337
+			Laser_Dist = 1102
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5346
+			Laser_Dist = 1099
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5355
+			Laser_Dist = 1099
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5363
+			Laser_Dist = 1098
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5372
+			Laser_Dist = 1096
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5380
+			Laser_Dist = 1094
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5389
+			Laser_Dist = 1093
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5398
+			Laser_Dist = 1091
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5406
+			Laser_Dist = 1089
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5415
+			Laser_Dist = 1086
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5423
+			Laser_Dist = 1084
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5432
+			Laser_Dist = 1082
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5441
+			Laser_Dist = 1082
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5449
+			Laser_Dist = 1082
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5458
+			Laser_Dist = 1081
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5466
+			Laser_Dist = 1077
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5475
+			Laser_Dist = 1072
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5483
+			Laser_Dist = 1069
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5492
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5501
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5509
+			Laser_Dist = 1068
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5518
+			Laser_Dist = 1070
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5526
+			Laser_Dist = 1074
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5535
+			Laser_Dist = 1078
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5544
+			Laser_Dist = 1082
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5552
+			Laser_Dist = 1083
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5561
+			Laser_Dist = 1082
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5569
+			Laser_Dist = 1086
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5578
+			Laser_Dist = 1091
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5587
+			Laser_Dist = 1095
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5595
+			Laser_Dist = 1098
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5604
+			Laser_Dist = 1104
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5612
+			Laser_Dist = 1111
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5621
+			Laser_Dist = 1116
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5630
+			Laser_Dist = 1122
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5638
+			Laser_Dist = 1130
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5647
+			Laser_Dist = 1129
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5655
+			Laser_Dist = 1131
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5664
+			Laser_Dist = 1132
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5672
+			Laser_Dist = 1137
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5681
+			Laser_Dist = 1143
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5690
+			Laser_Dist = 1148
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5698
+			Laser_Dist = 1159
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5707
+			Laser_Dist = 1166
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5715
+			Laser_Dist = 1175
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5724
+			Laser_Dist = 1176
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5733
+			Laser_Dist = 1177
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5741
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5750
+			Laser_Dist = 1202
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5758
+			Laser_Dist = 1213
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5767
+			Laser_Dist = 1221
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5776
+			Laser_Dist = 1224
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5784
+			Laser_Dist = 1221
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5793
+			Laser_Dist = 1211
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5801
+			Laser_Dist = 1202
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5810
+			Laser_Dist = 1198
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5819
+			Laser_Dist = 1195
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5827
+			Laser_Dist = 1194
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5836
+			Laser_Dist = 1192
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5844
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5853
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5861
+			Laser_Dist = 1184
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5870
+			Laser_Dist = 1181
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5879
+			Laser_Dist = 1181
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5887
+			Laser_Dist = 1182
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5896
+			Laser_Dist = 1183
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5904
+			Laser_Dist = 1184
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5913
+			Laser_Dist = 1185
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5922
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5930
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5939
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5947
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5956
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5965
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5973
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5982
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5990
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 5999
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6008
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6016
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6025
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6033
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6042
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6050
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6059
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6068
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6076
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6085
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6093
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6102
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6111
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6119
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6128
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6136
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6145
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6154
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6162
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6171
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6179
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6188
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6197
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6205
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6214
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6222
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6231
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6239
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6248
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6257
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6265
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6274
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6282
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6291
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6300
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6308
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6317
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6325
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6334
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6343
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6351
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6360
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6368
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6377
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6386
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6394
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6403
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6411
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6420
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6428
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6437
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6446
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6454
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6463
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6471
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6480
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6489
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6497
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6506
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6514
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6523
+			Laser_Dist = 1189
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6532
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6540
+			Laser_Dist = 1186
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6549
+			Laser_Dist = 1187
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6557
+			Laser_Dist = 1190
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6566
+			Laser_Dist = 1195
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6575
+			Laser_Dist = 1199
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6583
+			Laser_Dist = 1203
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6592
+			Laser_Dist = 1209
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6600
+			Laser_Dist = 1216
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6609
+			Laser_Dist = 1223
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6617
+			Laser_Dist = 1225
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6626
+			Laser_Dist = 1224
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6635
+			Laser_Dist = 1215
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6643
+			Laser_Dist = 1206
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6652
+			Laser_Dist = 1197
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6660
+			Laser_Dist = 1188
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6669
+			Laser_Dist = 1178
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6678
+			Laser_Dist = 1174
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6686
+			Laser_Dist = 1174
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6695
+			Laser_Dist = 1173
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6703
+			Laser_Dist = 1171
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6712
+			Laser_Dist = 1163
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6721
+			Laser_Dist = 1155
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6729
+			Laser_Dist = 1142
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6738
+			Laser_Dist = 1137
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6746
+			Laser_Dist = 1136
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6755
+			Laser_Dist = 1136
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6764
+			Laser_Dist = 1134
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6772
+			Laser_Dist = 1133
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6781
+			Laser_Dist = 1129
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6789
+			Laser_Dist = 1123
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6798
+			Laser_Dist = 1123
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6806
+			Laser_Dist = 1124
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6815
+			Laser_Dist = 1124
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6824
+			Laser_Dist = 1121
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6832
+			Laser_Dist = 1118
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6841
+			Laser_Dist = 1114
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6849
+			Laser_Dist = 1111
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6858
+			Laser_Dist = 1107
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6867
+			Laser_Dist = 1101
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6875
+			Laser_Dist = 1099
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6884
+			Laser_Dist = 1098
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6892
+			Laser_Dist = 1096
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6901
+			Laser_Dist = 1094
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6910
+			Laser_Dist = 1093
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6918
+			Laser_Dist = 1091
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6927
+			Laser_Dist = 1090
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6935
+			Laser_Dist = 1087
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6944
+			Laser_Dist = 1085
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6953
+			Laser_Dist = 1085
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6961
+			Laser_Dist = 1083
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6970
+			Laser_Dist = 1082
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6978
+			Laser_Dist = 1081
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6987
+			Laser_Dist = 1082
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 6995
+			Laser_Dist = 1082
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7004
+			Laser_Dist = 1083
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7013
+			Laser_Dist = 1084
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7021
+			Laser_Dist = 1083
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7030
+			Laser_Dist = 1080
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7038
+			Laser_Dist = 1078
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7047
+			Laser_Dist = 1076
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7056
+			Laser_Dist = 1075
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7064
+			Laser_Dist = 1075
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7073
+			Laser_Dist = 1075
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7081
+			Laser_Dist = 1075
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7090
+			Laser_Dist = 1074
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7099
+			Laser_Dist = 1072
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7107
+			Laser_Dist = 1069
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7116
+			Laser_Dist = 1066
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7124
+			Laser_Dist = 1061
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7133
+			Laser_Dist = 1055
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7142
+			Laser_Dist = 1051
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7150
+			Laser_Dist = 1055
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7159
+			Laser_Dist = 1058
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7167
+			Laser_Dist = 1059
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7176
+			Laser_Dist = 1058
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7184
+			Laser_Dist = 1053
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7193
+			Laser_Dist = 1050
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7202
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7210
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7219
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7227
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7236
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7245
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7253
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7262
+			Laser_Dist = 1050
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7270
+			Laser_Dist = 1050
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7279
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7288
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7296
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7305
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7313
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7322
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7331
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7339
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7348
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7356
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7365
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7373
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7382
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7391
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7399
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7408
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7416
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7425
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7434
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7442
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7451
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7459
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7468
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7477
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7485
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7494
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7502
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7511
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7520
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7528
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7537
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7545
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7554
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7562
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7571
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7580
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7588
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7597
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7605
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7614
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7623
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7631
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7640
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7648
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7657
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7666
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7674
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7683
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7691
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7700
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7709
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7717
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7726
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7734
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7743
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7751
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7760
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7769
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7777
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7786
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7794
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7803
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7812
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7820
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7829
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7837
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7846
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7855
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7863
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7872
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7880
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7889
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7898
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7906
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7915
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7923
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7932
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7940
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7949
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7958
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7966
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7975
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7983
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 7992
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8001
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8009
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8018
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8026
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8035
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8044
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8052
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8061
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8069
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8078
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8087
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8095
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8104
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8112
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8121
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8129
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8138
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8147
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8155
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8164
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8172
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8181
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8190
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8198
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8207
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8215
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8224
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8233
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8241
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8250
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8258
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8267
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8276
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8284
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8293
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8301
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8310
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8318
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8327
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8336
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8344
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8353
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8361
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8370
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8379
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8387
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8396
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8404
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8413
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8422
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8430
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8439
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8447
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8456
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8465
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8473
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8482
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8490
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8499
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8507
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8516
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8525
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8533
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8542
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8550
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8559
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8568
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8576
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8582
+			Laser_Dist = 1049
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8585
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8589
+			Laser_Dist = 1048
+		}
+		C_MeasuredPoint : MeasuredPoints
+		{
+			XPos = 8595
+			Laser_Dist = 1048
+		}
+	}
+}

@@ -1,0 +1,8 @@
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Release\ResolveAssemblyReference.cache
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Release\Kele.MainForm.resources
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Release\ZGControlTest.Properties.Resources.resources
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Release\Kele.csproj.GenerateResource.Cache
+C:\Users\user\Desktop\kele\ZGControlTest\bin\Release\ZGControlTest.exe
+C:\Users\user\Desktop\kele\ZGControlTest\bin\Release\ZGControlTest.pdb
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Release\ZGControlTest.exe
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Release\ZGControlTest.pdb

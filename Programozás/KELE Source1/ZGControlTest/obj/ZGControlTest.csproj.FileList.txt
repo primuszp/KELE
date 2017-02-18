@@ -1,0 +1,9 @@
+bin\Debug\ZGControlTest.exe
+bin\Debug\ZGControlTest.pdb
+bin\Debug\ZedGraph.dll
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\ZGControlTest.Form1.resources
+obj\Debug\ZGControlTest.Properties.Resources.resources
+obj\Debug\ZGControlTest.csproj.GenerateResource.Cache
+obj\Debug\ZGControlTest.exe
+obj\Debug\ZGControlTest.pdb

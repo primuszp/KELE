@@ -1,0 +1,17 @@
+C:\Users\user\Documents\C# Source\GDI++\zedgraph\zedgraph_sample_projects_5.1.2\CSharp\ZGControlTest\obj\Debug\ZGControlTest.exe
+C:\Users\user\Documents\C# Source\GDI++\zedgraph\zedgraph_sample_projects_5.1.2\CSharp\ZGControlTest\obj\Debug\ZGControlTest.pdb
+C:\Users\user\Documents\C# Source\GDI++\zedgraph\zedgraph_sample_projects_5.1.2\CSharp\ZGControlTest\bin\Debug\ZGControlTest.exe
+C:\Users\user\Documents\C# Source\GDI++\zedgraph\zedgraph_sample_projects_5.1.2\CSharp\ZGControlTest\bin\Debug\ZGControlTest.pdb
+C:\Users\user\Documents\C# Source\GDI++\zedgraph\zedgraph_sample_projects_5.1.2\CSharp\ZGControlTest\bin\Debug\ZedGraph.dll
+C:\Users\user\Documents\C# Source\GDI++\zedgraph\zedgraph_sample_projects_5.1.2\CSharp\ZGControlTest\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\user\Documents\C# Source\GDI++\zedgraph\zedgraph_sample_projects_5.1.2\CSharp\ZGControlTest\obj\Debug\ZGControlTest.Form1.resources
+C:\Users\user\Documents\C# Source\GDI++\zedgraph\zedgraph_sample_projects_5.1.2\CSharp\ZGControlTest\obj\Debug\ZGControlTest.Properties.Resources.resources
+C:\Users\user\Documents\C# Source\GDI++\zedgraph\zedgraph_sample_projects_5.1.2\CSharp\ZGControlTest\obj\Debug\ZGControlTest.csproj.GenerateResource.Cache
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Debug\ZGControlTest.exe
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Debug\ZGControlTest.pdb
+C:\Users\user\Desktop\kele\ZGControlTest\bin\Debug\ZGControlTest.exe
+C:\Users\user\Desktop\kele\ZGControlTest\bin\Debug\ZGControlTest.pdb
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Debug\ZGControlTest.Properties.Resources.resources
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Debug\ZGControlTest.csproj.GenerateResource.Cache
+C:\Users\user\Desktop\kele\ZGControlTest\obj\Debug\ZGControlTest.MainForm.resources

@@ -1,0 +1,3857 @@
+%!PS-Adobe-3.0
+%%Title: document
+%%Creator: PScript5.dll Version 5.2.2
+%%CreationDate: 12/8/2007 22:18:34
+%%For: user
+%%BoundingBox: (atend)
+%%Pages: (atend)
+%%Orientation: Portrait
+%%PageOrder: Special
+%%DocumentNeededResources: (atend)
+%%DocumentSuppliedResources: (atend)
+%%DocumentData: Clean7Bit
+%%TargetDevice: (Generic PostScript Printer) (2010.0) 2
+%%LanguageLevel: 2
+%%EndComments
+
+%%BeginDefaults
+%%PageBoundingBox: 18 23 577 819
+%%ViewingOrientation: 1 0 0 1
+%%EndDefaults
+
+
+%%BeginProlog
+%%BeginResource: file Pscript_WinNT_ErrorHandler 5.0 0
+/currentpacking where{pop/oldpack currentpacking def/setpacking where{pop false
+setpacking}if}if/$brkpage 64 dict def $brkpage begin/prnt{dup type/stringtype
+ne{=string cvs}if dup length 6 mul/tx exch def/ty 10 def currentpoint/toy exch
+def/tox exch def 1 setgray newpath tox toy 2 sub moveto 0 ty rlineto tx 0
+rlineto 0 ty neg rlineto closepath fill tox toy moveto 0 setgray show}bind def
+/nl{currentpoint exch pop lmargin exch moveto 0 -10 rmoveto}def/=={/cp 0 def
+typeprint nl}def/typeprint{dup type exec}readonly def/lmargin 72 def/rmargin 72
+def/tprint{dup length cp add rmargin gt{nl/cp 0 def}if dup length cp add/cp
+exch def prnt}readonly def/cvsprint{=string cvs tprint( )tprint}readonly def
+/integertype{cvsprint}readonly def/realtype{cvsprint}readonly def/booleantype
+{cvsprint}readonly def/operatortype{(--)tprint =string cvs tprint(-- )tprint}
+readonly def/marktype{pop(-mark- )tprint}readonly def/dicttype{pop
+(-dictionary- )tprint}readonly def/nulltype{pop(-null- )tprint}readonly def
+/filetype{pop(-filestream- )tprint}readonly def/savetype{pop(-savelevel- )
+tprint}readonly def/fonttype{pop(-fontid- )tprint}readonly def/nametype{dup
+xcheck not{(/)tprint}if cvsprint}readonly def/stringtype{dup rcheck{(\()tprint
+tprint(\))tprint}{pop(-string- )tprint}ifelse}readonly def/arraytype{dup rcheck
+{dup xcheck{({)tprint{typeprint}forall(})tprint}{([)tprint{typeprint}forall(])
+tprint}ifelse}{pop(-array- )tprint}ifelse}readonly def/packedarraytype{dup
+rcheck{dup xcheck{({)tprint{typeprint}forall(})tprint}{([)tprint{typeprint}
+forall(])tprint}ifelse}{pop(-packedarray- )tprint}ifelse}readonly def/courier
+/Courier findfont 10 scalefont def end errordict/handleerror{systemdict begin
+$error begin $brkpage begin newerror{/newerror false store vmstatus pop pop 0
+ne{grestoreall}if errorname(VMerror)ne{showpage}if initgraphics courier setfont
+lmargin 720 moveto errorname(VMerror)eq{userdict/ehsave known{clear userdict
+/ehsave get restore 2 vmreclaim}if vmstatus exch pop exch pop PrtVMMsg}{
+(ERROR: )prnt errorname prnt nl(OFFENDING COMMAND: )prnt/command load prnt
+$error/ostack known{nl nl(STACK:)prnt nl nl $error/ostack get aload length{==}
+repeat}if}ifelse systemdict/showpage get exec(%%[ Error: )print errorname
+=print(; OffendingCommand: )print/command load =print( ]%%)= flush}if end end
+end}dup 0 systemdict put dup 4 $brkpage put bind readonly put/currentpacking
+where{pop/setpacking where{pop oldpack setpacking}if}if
+%%EndResource
+userdict /Pscript_WinNT_Incr 230 dict dup begin put
+%%BeginResource: file Pscript_FatalError 5.0 0
+userdict begin/FatalErrorIf{{initgraphics findfont 1 index 0 eq{exch pop}{dup
+length dict begin{1 index/FID ne{def}{pop pop}ifelse}forall/Encoding
+{ISOLatin1Encoding}stopped{StandardEncoding}if def currentdict end
+/ErrFont-Latin1 exch definefont}ifelse exch scalefont setfont counttomark 3 div
+cvi{moveto show}repeat showpage quit}{cleartomark}ifelse}bind def end
+%%EndResource
+userdict begin/PrtVMMsg{vmstatus exch sub exch pop gt{[
+(This job requires more memory than is available in this printer.)100 500
+(Try one or more of the following, and then print again:)100 485
+(For the output format, choose Optimize For Portability.)115 470
+(In the Device Settings page, make sure the Available PostScript Memory is accurate.)
+115 455(Reduce the number of fonts in the document.)115 440
+(Print the document in parts.)115 425 12/Times-Roman showpage
+(%%[ PrinterError: Low Printer VM ]%%)= true FatalErrorIf}if}bind def end
+version cvi 2016 ge{/VM?{pop}bind def}{/VM? userdict/PrtVMMsg get def}ifelse
+105000 VM?
+%%BeginResource: file Pscript_Win_Basic 5.0 0
+/d/def load def/,/load load d/~/exch , d/?/ifelse , d/!/pop , d/`/begin , d/^
+/index , d/@/dup , d/+/translate , d/$/roll , d/U/userdict , d/M/moveto , d/-
+/rlineto , d/&/currentdict , d/:/gsave , d/;/grestore , d/F/false , d/T/true ,
+d/N/newpath , d/E/end , d/Ac/arc , d/An/arcn , d/A/ashow , d/D/awidthshow , d/C
+/closepath , d/V/div , d/O/eofill , d/L/fill , d/I/lineto , d/-c/curveto , d/-M
+/rmoveto , d/+S/scale , d/Ji/setfont , d/Lc/setlinecap , d/Lj/setlinejoin , d
+/Lw/setlinewidth , d/Lm/setmiterlimit , d/sd/setdash , d/S/show , d/LH/showpage
+, d/K/stroke , d/W/widthshow , d/R/rotate , d/L2? false/languagelevel where{pop
+languagelevel 2 ge{pop true}if}if d L2?{/xS/xshow , d/yS/yshow , d/zS/xyshow ,
+d}if/b{bind d}bind d/bd{bind d}bind d/xd{~ d}bd/ld{, d}bd/bn/bind ld/lw/Lw ld
+/lc/Lc ld/lj/Lj ld/sg/setgray ld/ADO_mxRot null d/self & d/OrgMx matrix
+currentmatrix d/reinitialize{: OrgMx setmatrix[/TextInit/GraphInit/UtilsInit
+counttomark{@ where{self eq}{F}?{cvx exec}{!}?}repeat cleartomark ;}b
+/initialize{`{/Pscript_Win_Data where{!}{U/Pscript_Win_Data & put}?/ADO_mxRot ~
+d/TextInitialised? F d reinitialize E}{U/Pscript_Win_Data 230 dict @ ` put
+/ADO_mxRot ~ d/TextInitialised? F d reinitialize}?}b/terminate{!{& self eq
+{exit}{E}?}loop E}b/suspend/terminate , d/resume{` Pscript_Win_Data `}b U `
+/lucas 21690 d/featurebegin{countdictstack lucas[}b/featurecleanup{stopped
+{cleartomark @ lucas eq{! exit}if}loop countdictstack ~ sub @ 0 gt{{E}repeat}
+{!}?}b E/snap{transform 0.25 sub round 0.25 add ~ 0.25 sub round 0.25 add ~
+itransform}b/dsnap{dtransform round ~ round ~ idtransform}b/nonzero_round{@ 0.5
+ge{round}{@ -0.5 lt{round}{0 ge{1}{-1}?}?}?}b/nonzero_dsnap{dtransform
+nonzero_round ~ nonzero_round ~ idtransform}b U<04>cvn{}put/rr{1 ^ 0 - 0 ~ -
+neg 0 - C}b/irp{4 -2 $ + +S fx 4 2 $ M 1 ^ 0 - 0 ~ - neg 0 -}b/rp{4 2 $ M 1 ^ 0
+- 0 ~ - neg 0 -}b/solid{[]0 sd}b/g{@ not{U/DefIf_save save put}if U/DefIf_bool
+2 ^ put}b/DefIf_El{if U/DefIf_bool get not @{U/DefIf_save get restore}if}b/e
+{DefIf_El !}b/UDF{L2?{undefinefont}{!}?}b/UDR{L2?{undefineresource}{! !}?}b
+/freeVM{/Courier findfont[40 0 0 -40 0 0]makefont Ji 2 vmreclaim}b/hfRedefFont
+{findfont @ length dict `{1 ^/FID ne{d}{! !}?}forall & E @ ` ~{/CharStrings 1
+dict `/.notdef 0 d & E d}if/Encoding 256 array 0 1 255{1 ^ ~/.notdef put}for d
+E definefont !}bind d/hfMkCIDFont{/CIDFont findresource @ length 2 add dict `{1
+^ @/FID eq ~ @/XUID eq ~/UIDBase eq or or{! !}{d}?}forall/CDevProc ~ d/Metrics2
+16 dict d/CIDFontName 1 ^ d & E 1 ^ ~/CIDFont defineresource ![~]composefont !}
+bind d
+%%EndResource
+%%BeginResource: file Pscript_Win_Utils_L2 5.0 0
+/rf/rectfill , d/fx{1 1 dtransform @ 0 ge{1 sub 0.5}{1 add -0.5}? 3 -1 $ @ 0 ge
+{1 sub 0.5}{1 add -0.5}? 3 1 $ 4 1 $ idtransform 4 -2 $ idtransform}b/BZ{4 -2 $
+snap + +S fx rf}b/rs/rectstroke , d/rc/rectclip , d/UtilsInit{currentglobal{F
+setglobal}if}b/scol{! setcolor}b/colspA/DeviceGray d/colspABC/DeviceRGB d
+/colspRefresh{colspABC setcolorspace}b/SetColSpace{colspABC setcolorspace}b
+/resourcestatus where{!/ColorRendering/ProcSet resourcestatus{! ! T}{F}?}{F}?
+not{/ColorRendering<</GetHalftoneName{currenthalftone @/HalftoneName known{
+/HalftoneName get}{!/none}?}bn/GetPageDeviceName{currentpagedevice @
+/PageDeviceName known{/PageDeviceName get @ null eq{!/none}if}{!/none}?}bn
+/GetSubstituteCRD{!/DefaultColorRendering/ColorRendering resourcestatus{! !
+/DefaultColorRendering}{(DefaultColorRendering*){cvn exit}127 string
+/ColorRendering resourceforall}?}bn>>/defineresource where{!/ProcSet
+defineresource !}{! !}?}if/buildcrdname{/ColorRendering/ProcSet findresource `
+mark GetHalftoneName @ type @/nametype ne ~/stringtype ne and{!/none}if(.)
+GetPageDeviceName @ type @/nametype ne ~/stringtype ne and{!/none}if(.)5 ^ 0 5
+-1 1{^ length add}for string 6 1 $ 5 ^ 5{~ 1 ^ cvs length 1 ^ length 1 ^ sub
+getinterval}repeat ! cvn 3 1 $ ! ! E}b/definecolorrendering{~ buildcrdname ~
+/ColorRendering defineresource !}b/findcolorrendering where{!}{
+/findcolorrendering{buildcrdname @/ColorRendering resourcestatus{! ! T}{
+/ColorRendering/ProcSet findresource ` GetSubstituteCRD E F}?}b}?
+/selectcolorrendering{findcolorrendering !/ColorRendering findresource
+setcolorrendering}b/G2UBegin{findresource/FontInfo get/GlyphNames2Unicode get
+`}bind d/G2CCBegin{findresource/FontInfo get/GlyphNames2HostCode get `}bind d
+/G2UEnd{E}bind d/AddFontInfoBegin{/FontInfo 8 dict @ `}bind d/AddFontInfo{
+/GlyphNames2Unicode 16 dict d/GlyphNames2HostCode 16 dict d}bind d
+/AddFontInfoEnd{E d}bind d/T0AddCFFMtx2{/CIDFont findresource/Metrics2 get ` d
+E}bind d
+%%EndResource
+end
+%%EndProlog
+
+%%BeginSetup
+statusdict begin (%%[ ProductName: ) print product print ( ]%%)= flush end
+[ 1 0 0 1 0 0 ] false Pscript_WinNT_Incr dup /initialize get exec
+featurebegin{
+%%BeginNonPPDFeature: JobTimeout 0
+0 /languagelevel where{pop languagelevel}{1}ifelse 2 ge{1 dict dup/JobTimeout  4 -1 roll put setuserparams}{statusdict/setjobtimeout get exec}ifelse
+%%EndNonPPDFeature
+}featurecleanup
+
+featurebegin{
+%%BeginNonPPDFeature: WaitTimeout 300
+300 /languagelevel where{pop languagelevel}{1}ifelse 2 ge{1 dict dup/WaitTimeout 4 -1 roll put setuserparams}{statusdict/waittimeout 3 -1 roll put}ifelse
+%%EndNonPPDFeature
+}featurecleanup
+
+featurebegin{
+%%BeginFeature: *PageSize A4
+
+    <</DeferredMediaSelection true /PageSize [595 842] /ImagingBBox null>> setpagedevice
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *Resolution 300dpi
+
+%%EndFeature
+}featurecleanup
+1 setlinecap 1 setlinejoin
+/mysetup [ 72 300 V 0 0 -72 300 V 18 819 ] def 
+%%EndSetup
+
+userdict begin /ehsave save def end
+%%Page: 1 1
+%%PageBoundingBox: 18 23 577 819
+%%EndPageComments
+%%BeginPageSetup
+/DeviceRGB dup setcolorspace /colspABC exch def
+mysetup concat colspRefresh
+%%EndPageSetup
+
+30000 VM?
+Pscript_WinNT_Incr begin
+%%BeginResource: file Pscript_WinNT_Compat 5.0 0
+userdict/Pscript_WinNT_Compat 19 dict dup begin/bd{bind def}bind def/ld{load
+def}bd/$x matrix def/ANSIVec[16#0/grave 16#1/acute 16#2/circumflex 16#3/tilde
+16#4/macron 16#5/breve 16#6/dotaccent 16#7/dieresis 16#8/ring 16#9/cedilla 16#A
+/hungarumlaut 16#B/ogonek 16#C/caron 16#D/dotlessi 16#27/quotesingle 16#60
+/grave 16#7C/bar 16#82/quotesinglbase 16#83/florin 16#84/quotedblbase 16#85
+/ellipsis 16#86/dagger 16#87/daggerdbl 16#88/circumflex 16#89/perthousand 16#8A
+/Scaron 16#8B/guilsinglleft 16#8C/OE 16#91/quoteleft 16#92/quoteright 16#93
+/quotedblleft 16#94/quotedblright 16#95/bullet 16#96/endash 16#97/emdash 16#98
+/tilde 16#99/trademark 16#9A/scaron 16#9B/guilsinglright 16#9C/oe 16#9F
+/Ydieresis 16#A0/space 16#A1/exclamdown 16#A4/currency 16#A5/yen 16#A6
+/brokenbar 16#A7/section 16#A8/dieresis 16#A9/copyright 16#AA/ordfeminine 16#AB
+/guillemotleft 16#AC/logicalnot 16#AD/hyphen 16#AE/registered 16#AF/macron
+16#B0/degree 16#B1/plusminus 16#B2/twosuperior 16#B3/threesuperior 16#B4/acute
+16#B5/mu 16#B6/paragraph 16#B7/periodcentered 16#B8/cedilla 16#B9/onesuperior
+16#BA/ordmasculine 16#BB/guillemotright 16#BC/onequarter 16#BD/onehalf 16#BE
+/threequarters 16#BF/questiondown 16#C0/Agrave 16#C1/Aacute 16#C2/Acircumflex
+16#C3/Atilde 16#C4/Adieresis 16#C5/Aring 16#C6/AE 16#C7/Ccedilla 16#C8/Egrave
+16#C9/Eacute 16#CA/Ecircumflex 16#CB/Edieresis 16#CC/Igrave 16#CD/Iacute 16#CE
+/Icircumflex 16#CF/Idieresis 16#D0/Eth 16#D1/Ntilde 16#D2/Ograve 16#D3/Oacute
+16#D4/Ocircumflex 16#D5/Otilde 16#D6/Odieresis 16#D7/multiply 16#D8/Oslash
+16#D9/Ugrave 16#DA/Uacute 16#DB/Ucircumflex 16#DC/Udieresis 16#DD/Yacute 16#DE
+/Thorn 16#DF/germandbls 16#E0/agrave 16#E1/aacute 16#E2/acircumflex 16#E3
+/atilde 16#E4/adieresis 16#E5/aring 16#E6/ae 16#E7/ccedilla 16#E8/egrave 16#E9
+/eacute 16#EA/ecircumflex 16#EB/edieresis 16#EC/igrave 16#ED/iacute 16#EE
+/icircumflex 16#EF/idieresis 16#F0/eth 16#F1/ntilde 16#F2/ograve 16#F3/oacute
+16#F4/ocircumflex 16#F5/otilde 16#F6/odieresis 16#F7/divide 16#F8/oslash 16#F9
+/ugrave 16#FA/uacute 16#FB/ucircumflex 16#FC/udieresis 16#FD/yacute 16#FE/thorn
+16#FF/ydieresis]def currentdict{dup type/operatortype eq{[exch]cvx def}{pop
+pop}ifelse}forall/initialize{currentdict exch begin begin}bind def/terminate{
+/@FL where not{pop end end}{pop}ifelse}bind def/suspend/terminate load def
+/resume/initialize load def/RS{/pagesave where{pop pagesave restore}{$x matrix
+invertmatrix concat}ifelse}def/SS{/pagesave save def}def/CB{pop pop pop pop}def
+/B{pop pop pop pop}def/:/gsave load def/;/grestore load def/N/newpath load def
+end put
+%%EndResource
+end reinitialize
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+/languagelevel where {pop languagelevel} {1} ifelse dup 2 ge {currentglobal exch true setglobal globaldict} {userdict} ifelse /GpPBeg {gsave initclip 16 dict begin /c {curveto} def /l {lineto} def /m {moveto} def /NP {newpath} def /CP {closepath} def /SC {setrgbcolor} def /S {stroke} def /F {fill} def /AF {eofill} def /GSE {end grestore} def 1 eq {setdash setlinewidth setmiterlimit setlinejoin setlinecap} if} put 2 ge {setglobal} if
+0 GpPBeg
+1 1 1 SC
+NP
+300 300 m 2181 300 l 2181 1539 l 300 1539 l CP
+AF
+GSE
+0 0 10 3 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+300 300 m 2178 300 l 2178 1536 l 300 1536 l CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+300 300 m 2181 300 l 2181 1539 l 300 1539 l CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+300 300 m 2178 300 l 2178 1536 l 300 1536 l CP
+S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0 0 scol 51105 VM?
+Pscript_WinNT_Incr begin
+%%BeginResource: file Pscript_T3Hdr 5.0 0
+{version cvi 2016 ge{32/FontType resourcestatus{pop pop true}{false}ifelse}
+{false}ifelse}exec/Is2016andT32? exch def/T32DefSBCMap{/CIDInit/ProcSet
+findresource begin 10 dict begin begincmap/CIDSystemInfo 3 dict dup begin
+/Registry(Adobe)def/Ordering(Identity1)def/Supplement 0 def end def/CMapType 0
+def/WMode 0 def 1 begincodespacerange<00><ff>endcodespacerange 1 begincidrange
+<00><ff>0 endcidrange endcmap/DrvSBCMap currentdict/CMap defineresource pop end
+end}bind def Is2016andT32?{T32DefSBCMap}def/T32RsrcBegin{Is2016andT32?{
+/BitmapFontInit/ProcSet findresource begin}if}bind def/T32RsrcEnd{Is2016andT32?
+{end}if}bind def/AddT32Char{6 1 roll 0 get 7 1 roll pop pop 5 1 roll pop
+findfont/TT32R get addglyph}bind def/AddT3Char{findfont dup 5 2 roll 1 index
+length 0 gt{cvx 1 index exch 4 exch put dup(imagemask)cvx cvn 5 exch put cvx}
+{pop cvx}ifelse 3 -1 roll/CharProcs get 3 1 roll put dup/Encoding get 5 -1 roll
+4 index put/Metrics get 3 1 roll put}bind def/AddT3T32Char Is2016andT32?{
+/AddT32Char}{/AddT3Char}ifelse load def/GreNewFontT32{5 dict begin exch
+/FontMatrix exch def exch/FontBBox exch def exch pop exch pop/CIDFontType 4 def
+dup currentdict end/CIDFont defineresource 3 -1 roll dup/DrvSBCMap dup/CMap
+resourcestatus{pop pop}{T32DefSBCMap}ifelse 5 -1 roll[exch]composefont dup
+length dict copy dup/FID undef begin exch/TT32R exch def currentdict end
+definefont/BitmapFontInit/ProcSet findresource begin/TT32R get[14 0 0 0 0 0]<>0
+4 -1 roll addglyph end}bind def/GreNewFontT3{11 dict begin pop/FontType 3 def
+/FontMatrix exch def/FontBBox exch def/Encoding exch def/CharProcs 257 dict def
+CharProcs/.notdef{}put/Metrics 257 dict def Metrics/.notdef 3 -1 roll put
+AddFontInfoBegin AddFontInfo AddFontInfoEnd/BuildChar{userdict begin/char exch
+def dup/charname exch/Encoding get char get def dup/Metrics get charname 2 copy
+known{get aload pop}{pop/.notdef get aload pop}ifelse setcachedevice begin
+Encoding char get CharProcs exch 2 copy known{get}{pop/.notdef get}ifelse end
+exec end}def currentdict end definefont pop}bind def/GreNewFont{Is2016andT32?
+{GreNewFontT32}{GreNewFontT3}ifelse}bind def/UDF3{Is2016andT32?{/BitmapFontInit
+/ProcSet findresource begin dup/CIDFont findresource removeall/CIDFont
+undefineresource undefinefont end}{pop UDF}ifelse}bind def
+%%EndResource
+end reinitialize
+/TT368Bb00
+[52 0 0 0 0 0 ] 
+ 256 array 0 1 255 {1 index exch /.notdef put} for 
+[0 0 0 0 ] 
+[1 52 div 0 0 -1 52 div 0 0 ]
+/__TT368Bb00
+GreNewFont
+T32RsrcBegin
+
+1
+/D [38 0 4 -37 36 0 ] 
+/D [32 37 true [1 0 0 1 -4 37 ]  0 0]
+[<~s8Vios8W&us8W+Ls8W,7s8W,Ws8W,grW#1XrW!3$rW!&urVuuurVurtrVurt
+rVurtrVuqJrVuqJrVuqJrVuqJrVuqJrVuqJrVuqJrVuqJrVuqJrVuqJrVuqJ
+rVurtrVurtrVurtrVuuurVuusrW!3$rW"&8s8W,gs8W,Ws8W,7s8W+Ls8W&u
+s8VQg~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+2
+/e [29 0 2 -28 27 0 ] 
+/e [25 28 true [1 0 0 1 -2 28 ]  0 0]
+[<~!.OtK"979Z#QO8n&-)D)+926=5Jd=!5Ci_5IfOruIfM\5IK2S4rW#05s8W+L
+s8W+Ls8W+Ls8W+Ls8W+LrVuourVuourVuouIfO]nIfTKKIt7Lu5Jd=!+926=
++92*9#QO8n"979Z!.TM!~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+3
+/m [46 0 3 -28 42 0 ] 
+/m [39 28 true [1 0 0 1 -3 28 ]  0 0]
+[<~!$Auu_#/]OJ+3C9q#C-fs8Duqs8W-!r;X\7_uB[es+11L!<3&urrE'!rr)os
+!<2rtrW)rs!<)utrW)otrr)os!<2rtrW)rs!<)utrW)otrr)os!<2rtrW)rs
+!<)utrW)otrr)os!<2rtrW)rs!<)utrW)otrr)os!<2rtrW)rs!<)ut~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+4
+/o [32 0 2 -28 30 0 ] 
+/o [28 28 true [1 0 0 1 -2 28 ]  0 0]
+[<~!'e7!!WVop"989!&-)Y0+92@k+5hX!5JTM!It/X!IfL#;IfL#;rW!2mrW!2m
+rW!2mrW!2mrW!2mrW!2mrW!2mrW!2mIfL#;IfL#;It/X!5JTM!5N%$A+92@k
+&-)Y0#QO]%!WVop!'e7!~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+5
+/n [32 0 4 -28 28 0 ] 
+/n [24 28 true [1 0 0 1 -4 28 ]  0 0]
+[<~!"ZmC5OeUNr;HZps8W)u_>aIbs8N*!rr@QJ!.XtJJ,TFtrW%HI!.XtJJ,TFt
+rW%HI!.XtJJ,TFtrW%HI!.XtJJ,TFtrW%HI!.XtJJ,TFt~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+6
+/s [29 0 1 -28 26 0 ] 
+/s [25 28 true [1 0 0 1 -1 28 ]  0 0]
+[<~!<7QL#QO8n&-)D)+926=5QC]_It@S!IfTKKIfO]nIt.M!J)C;,J,TEJ5QAM!
+5QCKY+92<?#QOf(!WW0"!'gL6!!E7O!!%M!*WSETrr>96IfM]`J&)'a5QC``
++92<?&-)P-#QO8n!<7QL~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+7
+/t [17 0 1 -36 17 0 ] 
+/t [16 36 true [1 0 0 1 -1 36 ]  0 0]
+[<~!'gS#"2GG_+2Au6+2Au6+2IpUs8N&ts8N&t+2Au6+2Au6+2Au6+2Au6+2Au6
++2Au6+2Au6+2Au6+5n=A&-!1?#QFi(~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+8
+/r [20 0 4 -28 21 0 ] 
+/r [17 28 true [1 0 0 1 -4 28 ]  0 0]
+[<~!'UD\It7IsJGoKJs8N*!rrE*!!<9h7s*t+L!!*$!!<)rurVurt!!)uu!<)ru
+rVurt!!)uu!<)rurVurt!!)uu!<)rurVurt!!)uu!<)ru~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+9
+/a [29 0 2 -28 27 0 ] 
+/a [25 28 true [1 0 0 1 -2 28 ]  0 0]
+[<~!WRZM#QO8n&-)D)+926=5QCW]5Cre6IfTHJ%KQJ.!!)uu!!3'!!$D1?!WW-!
+&-)V/+92<?5Q(K\J)L;+IfTHJrW)otrW)otrW)otrW2uurr`6#s+gRRJ,fKJ
+J,fKJ5Q?35+9"J)#Ojs.~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+10
+/i [14 0 4 -37 11 0 ] 
+/i [7 37 true [1 0 0 1 -4 37 ]  0 0]
+[<~rr2orrr)lt!!*#trr2orrr2orrr2orrr2orrr2orrr2orrV~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+11
+/space [14 0 0 0 1 1 ] 
+/space [1 1 true [1 0 0 1 0 0 ]  0 0]
+[<~!!~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+12
+/f [17 0 1 -37 19 0 ] 
+/f [18 37 true [1 0 0 1 -1 37 ]  0 0]
+[<~!<7QOs1em>^^'nT&-'EUn,O!W!"[uf&)[EuhuNfW!<<'!s8N*!rrE*!!"[uf
+&)[EuhuF;G!"[uf&)[EuhuF;G!"[uf&)[EuhuF;G!"[uf&)[EuhuF;G!"[uf
+&)[EuhuF;G!"[uf&)[E~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+13
+/u [32 0 4 -27 28 0 ] 
+/u [24 27 true [1 0 0 1 -4 27 ]  0 0]
+[<~rW%HI!.XtJJ,TFtrW%HI!.XtJJ,TFtrW%HI!.XtJJ,TFtrW%HI!.XtJJ,TFt
+rW%HI!.XtJs8E#urrN.LKE$H$s*t(K5QAJ/r]^M[56~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+14
+/l [14 0 4 -37 11 0 ] 
+/l [7 37 true [1 0 0 1 -4 37 ]  0 0]
+[<~rr2orrr2orrr2orrr2orrr2orrr2orrr2orrr2orrr2orrV~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+15
+/Y [35 0 0 -37 35 0 ] 
+/Y [35 37 true [1 0 0 1 0 37 ]  0 0]
+[<~It.M`^jgk75JTM!!.TM@huNcW+5d/!!"\Q"rW!2m!W2p&p]LEo"8iE!!!E-(
+p](?o&+BQ!rX[oe!<4/!!!%Kj^]4@!^OQ:a5Q?66!$D4@!!!Q0!!!!0rVuou
+#Q+Q%!!iE%!!!,r!!!!$p](9o"8Dir!!Dur!!!,r!!!!$p](9o"8Dir!!Dur
+!!!,r!!!!$p](9o"8Dir!!Dur!!!,r!!!!$p](9o"8Dir!!Dur!!~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+16
+/G [40 0 2 -38 37 1 ] 
+/G [35 39 true [1 0 0 1 -2 38 ]  0 0]
+[<~!!E6$!!",@huEb,s7cQps8W&u"98E$!!iQ(s*tXZ"93lnp],fZ+5d,`^d#U7
++5fA6!$C-KJ,g)[IfKHK!.OtK!!)uu!!!#uzrVuou!<)ru!!)uu+919u!$D7!
+rW"&?i;N]us5<kV+919u!$D7!IfKHZi-t_,&)_p;!"\";J,g,<5C`_Ei'5!W
+&)\Pf!'fB`p],g%&,l\2i!9;^s54"Zs8Tk8s8W*!!.Y%H!!",@n,NFjrr<$~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+17
+/p [32 0 4 -28 30 10 ] 
+/p [26 38 true [1 0 0 1 -4 28 ]  0 0]
+[<~!"ZjFr'0ZNr;ZNlrVuiss8W&us5EtXs+#TLrr>96rr>96rr>:!rW"%UrW"%U
+rW"%UrW"%UrW"%UrW"%UrW"%UrW"%Urr>:!rr>96s+!=as1j,7s5EtXs8W&u
+s8W&urr;lrr]flPrXZdErVuourVuourVuourVuourVuourVuourVuourVuou
+rVuourVuou~>
+ ]
+/TT368Bb00 AddT3T32Char
+
+18
+/h [32 0 4 -37 28 0 ] 
+/h [24 37 true [1 0 0 1 -4 37 ]  0 0]
+[<~rVurt!!)uu!<)rurVurt!!)uu!<)rurVurt&&A0/nG`Ics8W#ss8N&7rr7NK
+rr@QK!.XtJJ,TFtrW%HI!.XtJJ,TFtrW%HI!.XtJJ,TFtrW%HI!.XtJJ,TFt
+rW%HI!.XtJJ,TFtrW%E~>
+ ]
+/TT368Bb00 AddT3T32Char
+T32RsrcEnd
+Pscript_WinNT_Incr begin
+%%BeginResource: file Pscript_Text 5.0 0
+/TextInit{TextInitialised? not{/Pscript_Windows_Font & d/TextInitialised? T d
+/fM[1 0 0 1 0 0]d/mFM matrix d/iMat[1 0 0.212557 1 0 0]d}if}b/copyfont{1 ^
+length add dict `{1 ^/FID ne{d}{! !}?}forall & E}b/EncodeDict 11 dict d/bullets
+{{/bullet}repeat}b/rF{3 copyfont @ ` ~ EncodeDict ~ get/Encoding ~ 3 ^/0 eq{&
+/CharStrings known{CharStrings/Eth known not{! EncodeDict/ANSIEncodingOld get}
+if}if}if d E}b/mF{@ 7 1 $ findfont ~{@/Encoding get @ StandardEncoding eq{! T}{
+{ISOLatin1Encoding}stopped{! F}{eq}?{T}{@ ` T 32 1 127{Encoding 1 ^ get
+StandardEncoding 3 -1 $ get eq and}for E}?}?}{F}?{1 ^ ~ rF}{0 copyfont}? 6 -2 $
+! ! ~ !/pd_charset @ where{~ get 128 eq{@ FDV 2 copy get @ length array copy
+put pd_CoverFCRange}if}{!}? 2 ^ ~ definefont fM 5 4 -1 $ put fM 4 0 put fM
+makefont Pscript_Windows_Font 3 1 $ put}b/sLT{: Lw -M currentpoint snap M 0 - 0
+Lc K ;}b/xUP null d/yUP null d/uW null d/xSP null d/ySP null d/sW null d/sSU{N
+/uW ~ d/yUP ~ d/xUP ~ d}b/sU{xUP yUP uW sLT}b/sST{N/sW ~ d/ySP ~ d/xSP ~ d}b/sT
+{xSP ySP sW sLT}b/sR{: + R 0 0 M}b/sRxy{: matrix astore concat 0 0 M}b/eR/; , d
+/AddOrigFP{{&/FontInfo known{&/FontInfo get length 6 add}{6}? dict `
+/WinPitchAndFamily ~ d/WinCharSet ~ d/OrigFontType ~ d/OrigFontStyle ~ d
+/OrigFontName ~ d & E/FontInfo ~ d}{! ! ! ! !}?}b/mFS{makefont
+Pscript_Windows_Font 3 1 $ put}b/mF42D{0 copyfont `/FontName ~ d 2 copy ~ sub 1
+add dict `/.notdef 0 d 2 copy 1 ~{@ 3 ^ sub Encoding ~ get ~ d}for & E
+/CharStrings ~ d ! ! & @ E/FontName get ~ definefont}b/mF42{15 dict ` @ 4 1 $
+FontName ~ d/FontType 0 d/FMapType 2 d/FontMatrix[1 0 0 1 0 0]d 1 ^ 254 add 255
+idiv @ array/Encoding ~ d 0 1 3 -1 $ 1 sub{@ Encoding 3 1 $ put}for/FDepVector
+Encoding length array d/CharStrings 2 dict `/.notdef 0 d & E d 0 1 Encoding
+length 1 sub{@ @ 10 lt{! FontName length 1 add string}{100 lt{FontName length 2
+add string}{FontName length 3 add string}?}? @ 0 FontName @ length string cvs
+putinterval @ 3 -1 $ @ 4 1 $ 3 string cvs FontName length ~ putinterval cvn 1 ^
+256 mul @ 255 add 3 -1 $ 4 ^ findfont mF42D FDepVector 3 1 $ put}for & @ E
+/FontName get ~ definefont ! ! ! mF}b/mF_OTF_V{~ ! ~ ! 4 -1 $ ! findfont 2 ^ ~
+definefont fM @ @ 4 6 -1 $ neg put 5 0 put 90 matrix R matrix concatmatrix
+makefont Pscript_Windows_Font 3 1 $ put}b/mF_TTF_V{3{~ !}repeat 3 -1 $ !
+findfont 1 ^ ~ definefont Pscript_Windows_Font 3 1 $ put}b/UmF{L2?
+{Pscript_Windows_Font ~ undef}{!}?}b/UmF42{@ findfont/FDepVector get{/FontName
+get undefinefont}forall undefinefont}b
+%%EndResource
+end reinitialize
+F /F0 0 /0 F /TT368Bb00 mF 
+/F0S34 F0 [52.082 0 0 -52.082 0 0 ] mFS
+F0S34 Ji 
+854 381 M <010203040506070809070A04050B040C0B010D090E0B0F0B1008091112>[37 30 46 32 32 29 17 20 29 17 14 32 32 14 32 17 14 38 32 29 14 14 35 14 40 20 29 32  0]xS 
+: N Pscript_WinNT_Incr begin
+%%BeginResource: file Pscript_Win_GdiObject 5.0 0
+/SavedCTM null d/CTMsave{/SavedCTM SavedCTM currentmatrix d}b/CTMrestore
+{SavedCTM setmatrix}b/mp null d/ADO_mxRot null d/GDIHMatrix null d
+/GDIHPatternDict 22 dict d GDIHPatternDict `/PatternType 1 d/PaintType 2 d/Reps
+L2?{1}{5}? d/XStep 8 Reps mul d/YStep XStep d/BBox[0 0 XStep YStep]d/TilingType
+1 d/PaintProc{` 1 Lw[]0 sd PaintData , exec E}b/FGnd null d/BGnd null d
+/HS_Horizontal{horiz}b/HS_Vertical{vert}b/HS_FDiagonal{fdiag}b/HS_BDiagonal
+{biag}b/HS_Cross{horiz vert}b/HS_DiagCross{fdiag biag}b/MaxXYStep XStep YStep
+gt{XStep}{YStep}? d/horiz{Reps{0 4 M XStep 0 - 0 8 +}repeat 0 -8 Reps mul + K}b
+/vert{Reps{4 0 M 0 YStep - 8 0 +}repeat 0 -8 Reps mul + K}b/biag{Reps{0 0 M
+MaxXYStep @ - 0 YStep neg M MaxXYStep @ - 0 8 +}repeat 0 -8 Reps mul + 0 YStep
+M 8 8 - K}b/fdiag{Reps{0 0 M MaxXYStep @ neg - 0 YStep M MaxXYStep @ neg - 0 8
++}repeat 0 -8 Reps mul + MaxXYStep @ M 8 -8 - K}b E/makehatch{4 -2 $/yOrg ~ d
+/xOrg ~ d GDIHPatternDict/PaintData 3 -1 $ put CTMsave GDIHMatrix setmatrix
+GDIHPatternDict matrix xOrg yOrg + mp CTMrestore ~ U ~ 2 ^ put}b/h0{/h0
+/HS_Horizontal makehatch}b/h1{/h1/HS_Vertical makehatch}b/h2{/h2/HS_FDiagonal
+makehatch}b/h3{/h3/HS_BDiagonal makehatch}b/h4{/h4/HS_Cross makehatch}b/h5{/h5
+/HS_DiagCross makehatch}b/GDIBWPatternMx null d/pfprep{save 8 1 $
+/PatternOfTheDay 8 1 $ GDIBWPatternDict `/yOrg ~ d/xOrg ~ d/PaintData ~ d/yExt
+~ d/Width ~ d/BGnd ~ d/FGnd ~ d/Height yExt RepsV mul d/mx[Width 0 0 Height 0
+0]d E build_pattern ~ !}b/pfbf{/fEOFill ~ d pfprep hbf fEOFill{O}{L}? restore}b
+/GraphInit{GDIHMatrix null eq{/SavedCTM matrix d : ADO_mxRot concat 0 0 snap +
+: 0.48 @ GDIHPatternDict ` YStep mul ~ XStep mul ~ nonzero_dsnap YStep V ~
+XStep V ~ E +S/GDIHMatrix matrix currentmatrix readonly d ; : 0.24 -0.24 +S
+GDIBWPatternDict ` Width Height E nonzero_dsnap +S/GDIBWPatternMx matrix
+currentmatrix readonly d ; ;}if}b
+%%EndResource
+%%BeginResource: file Pscript_Win_GdiObject_L2 5.0 0
+/GDIBWPatternDict 25 dict @ `/PatternType 1 d/PaintType 1 d/RepsV 1 d/RepsH 1 d
+/BBox[0 0 RepsH 1]d/TilingType 1 d/XStep 1 d/YStep 1 d/Height 8 RepsV mul d
+/Width 8 d/mx[Width 0 0 Height neg 0 Height]d/FGnd null d/BGnd null d
+/SetBGndFGnd{BGnd null ne{BGnd aload ! scol BBox aload ! 2 ^ sub ~ 3 ^ sub ~
+rf}if FGnd null ne{FGnd aload ! scol}if}b/PaintProc{` SetBGndFGnd RepsH{Width
+Height F mx PaintData imagemask Width 0 +}repeat E}b E d/mp/makepattern , d
+/build_pattern{CTMsave GDIBWPatternMx setmatrix/nupangle where{! nupangle -90
+eq{nupangle R}if}if GDIBWPatternDict @ ` Width Height ne{Width Height gt{Width
+Height V 1}{1 Height Width V}? +S}if xOrg yOrg E matrix + mp CTMrestore}b/hbf
+{setpattern}b/hf{:/fEOFill ~ d ~ ! setpattern fEOFill{O}{L}? ;}b/pbf{: !
+/fEOFill ~ d GDIBWPatternDict `/yOrg ~ d/xOrg ~ d/PaintData ~ d/OutputBPP ~ d
+/Height ~ d/Width ~ d/PaintType 1 d/PatternType 1 d/TilingType 1 d/BBox[0 0
+Width Height]d/XStep Width d/YStep Height d/mx xOrg yOrg matrix + d 20 dict @ `
+/ImageType 1 d/Width Width d/Height Height d/ImageMatrix[1 0 0 1 0 0]d
+/BitsPerComponent 8 d OutputBPP 24 eq{/Decode[0 1 0 1 0 1]d}{OutputBPP 8 eq{
+/Decode[0 1]d}{/Decode[0 1 0 1 0 1 0 1]d}?}?/DataSource{PaintData}d E/ImageDict
+~ d/PaintProc{` ImageDict image E}b & mx makepattern setpattern E fEOFill{O}{L}
+? ;}b/mask_pbf{:/fEOFill ~ d 20 dict `/yOrg ~ d/xOrg ~ d/PaintData ~ d/Height ~
+d/Width ~ d/PatternType 1 d/PaintType 2 d/TilingType 1 d/BBox[0 0 Width Height]
+d/XStep Width d/YStep Height d/mx xOrg yOrg matrix + d/PaintProc{` Width Height
+T 1 1 dtransform abs ~ abs ~ 0 0 3 -1 $ 0 0 6 array astore{PaintData}imagemask
+E}b & mx makepattern setpattern E fEOFill{O}{L}? ;}b
+%%EndResource
+end reinitialize
+520 494 M 1936 494 I 1936 1346 I 1228 1346 I 520 1346 I C 
+eoclip Pscript_WinNT_Incr begin
+%%BeginResource: file Pscript_Win_Dib_L2 5.0 0
+/iw 0 d/ih 0 d/im_save 0 d/s 0 d/polarity 0 d/smoothflag 0 d/mystring 0 d/bpc 0
+d/maskcolor 0 d/mask? F d/setup1asciiproc{[currentfile mystring/readhexstring
+cvx/! cvx]cvx bind}b/setup1binaryproc{[currentfile mystring/readstring cvx/!
+cvx]cvx bind}b/setup2asciiproc{currentfile/ASCII85Decode filter/RunLengthDecode
+filter}b/setup2binaryproc{currentfile/RunLengthDecode filter}b/jpegasciiproc
+{currentfile/ASCII85Decode filter<</Relax 1>>/DCTDecode filter}b/jpegbinaryproc
+{currentfile<</Relax 1>>/DCTDecode filter}b/mycolorspace{colspABC}d/myimagedict
+{/myimagedict 10 dict d myimagedict @ `/ImageType 1 d/MultipleDataSource F d E}
+b/imageprocarray[/setup1binaryproc/setup1asciiproc/setup2binaryproc
+/setup2asciiproc/setup1binarydecodeproc/setup1asciidecodeproc]d/jpegprocarray[
+/jpegasciiproc/jpegbinaryproc]d/Q{/im_save save d scol imageprocarray ~ get/s ~
+, d/polarity ~ d/smoothflag ~ d +/dx 2 ^ d/dy 1 ^ d +S/mystring ~ string d/bpc
+~ d/ih ~ d/iw ~ d fx rf}b/X{/im_save save d/mask? ~ d/maskcolor ~ d
+imageprocarray ~ get/s ~ , d/polarity ~ d/smoothflag ~ d +/dx 2 ^ d/dy 1 ^ d +S
+/mystring ~ string d/bpc ~ d/ih ~ d/iw ~ d}b/Z{im_save restore}b/beginjpeg{
+/jpeg_save save d jpegprocarray ~ get/jpegimageproc ~ , d + +S/bpc ~ d/ih ~ d
+/iw ~ d bpc 24 eq{/DeviceRGB}{/DeviceGray}? setcolorspace myimagedict @ `
+/ImageType 1 d/Width iw d/Height ih d/Decode bpc 24 eq{[0 1 0 1 0 1]}{[0 1]}? d
+/ImageMatrix[iw 0 0 ih 0 0]d/BitsPerComponent 8 d/DataSource jpegimageproc d E
+image}b/endjpeg{jpeg_save restore}b/Y{scol myimagedict @ ` mask?{/polarity
+maskcolor 0 get 0 eq{T}{F}? d}if/Width iw d/Height ih d/Decode polarity{[1 0]}{
+[0 1]}? d/ImageMatrix[iw 0 0 ih 0 0]d/DataSource s d/BitsPerComponent 1 d
+/Interpolate smoothflag d E imagemask}bd/doclutimage{/rgbclut ~ d bpc @ 8 eq{!
+255}{@ 4 eq{! 15}{2 eq{3}{1}?}?}?/hival ~ d[/Indexed currentcolorspace hival
+rgbclut]setcolorspace myimagedict @ ` mask?{/ImageType 4 d/MaskColor maskcolor
+d}if/Width iw d/Height ih d/Decode[0 hival]d/ImageMatrix[iw 0 0 ih 0 0]d
+/DataSource s d/BitsPerComponent bpc d/Interpolate smoothflag d E image}b
+/doCMYKclutimage{/CMYKclut ~ d bpc @ 8 eq{! 255}{4 eq{15}{3}?}?/hival ~ d[
+/Indexed/DeviceCMYK hival CMYKclut]setcolorspace myimagedict @ ` mask?{
+/ImageType 4 d/MaskColor maskcolor d}if/Width iw d/Height ih d/Decode[0 hival]d
+/ImageMatrix[iw 0 0 ih 0 0]d/DataSource s d/BitsPerComponent bpc d/Interpolate
+smoothflag d E image}b/doNimage{bpc 24 eq{currentcolorspace}{colspA}?
+setcolorspace myimagedict @ ` mask?{/ImageType 4 d/MaskColor maskcolor d}if
+/Width iw d/Height ih d/Decode bpc 24 eq{[0 1 0 1 0 1]}{[0 1]}? d/ImageMatrix
+[iw 0 0 ih 0 0]d/DataSource s d/BitsPerComponent bpc 24 eq{8}{bpc}? d
+/Interpolate smoothflag d E image}b/doCMYKimage{/DeviceCMYK setcolorspace
+myimagedict @ ` mask?{/ImageType 4 d/MaskColor maskcolor d}if/Width iw d/Height
+ih d/Decode[0 1 0 1 0 1 0 1]d/ImageMatrix[iw 0 0 ih 0 0]d/DataSource s d
+/BitsPerComponent 8 d/Interpolate smoothflag d E image}b
+%%EndResource
+end reinitialize
+: 256 256 8 0 1420 856 518 492 F F 3 [ 0 ] F 
+X
+doNimage
+!7UiFp\smbo_e7VoD84WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?qYAp[%V>p?MV@qu?EipAOX]nb_qS
+p\FOXp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VG;r9=.Zp\smbo_e7VoD84WpA"CVp@e4Qp[n1N
+p@@kGnaQ2>p?qYAp[%V>p?MP>rVuWkpAOX]nb_qSp\FOXp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@
+p?VG;qW\"Zp\smbo_e7VoD84WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?qYAp[%V>p?MJ<s8VimpAOX]
+nb_qSp\FOXp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VG;puqeYp\smbo_e7VoD84WpA"CVp@e4Q
+p[n1Np@@kGnaQ2>p?qYAp[%V>p?MD:p\smbo_e7Vo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?qYA
+p[%V>p?MD:!9j4WpAOX]nb_tTpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VG;pZ__Aq>U*d
+o_e7Vo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?qYAp[%V>p?MD:roj4XpAOX]nb_tTpA+FWp\4CT
+p@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VG;pZ_Y?qu6<fo_e7Vo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>
+p?qYAp[%V>p?MD:r94(XpAOX]nb_tTpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VG;pZ_S=
+rVlNho_e7Vo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?qYAp[%V>pZhJ:qWRqXpAOX]nb_tTpA+FW
+p\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VJ<p?DD:s8M`jo_e7Vo_S:WpA"CVp@e4Qp[n1Np@@kG
+naQ2>p?qYAp[%V>pZhJ:puh_WpAOX]nb_tTpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VJ<
+p?D>8pAOX]nb_tTpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VJ<p?D;7p\ja^nb_tTpA+FW
+p\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VJ<p?D;7!9a.Uo_e7Vo_S:WpA"CVp@e4Qp[n1Np@@kG
+naQ2>p?qYAp[%V>pZhJ:p?;P>q>Ks`nb_tTpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VJ<
+p?D;7roa.Vo_e7Vo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?qYAp[%V>pZhJ:p?;J<qu-0bnb_tT
+pA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VJ<p?D;7r9+"Vo_e7Vo_S:WpA"CVp@e4Qp[n1N
+p@@kGnaQ2>p?qYAp[%V>pZhJ:p?;D:rVcBdnb_tTpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@
+p?VJ<p?D;7qWIkVo_e7Vo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?qYAp[%V>pZhJ:p?;>8s8DTf
+nb_tTpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VJ<p?D;7pu_YUo_e7Vo_S:WpA"CVp@e4Q
+p[n1Np@@kGnaQ2>p?qYAp[%V>pZhJ:p?;86o_e7Vo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?qYA
+p[%V>pZhJ:p?;86!9WtPnb_tTpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VJ<p?D;7pZMS=
+pAFIXo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?qYAp[%V>pZhJ:p?;86roWtQnb_tTpA+FWp\4CT
+p@\1Pp@J"Ko^VJ@o^DMAp?hV@p?VJ<p?D;7pZMM;q#'[Zo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>
+p?q\Bp?_M=pZhJ:p?;86r9!hQnb_tTpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@p?VJ<p?D;7
+pZMG9qY]m\o_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86qW@\Qnb_tTpA+FW
+p\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@p?VJ<p?D;7pZMA7r;?*^o_S:WpA"CVp@e4Qp[n1Np@@kG
+naQ2>p?q\Bp?_M=pZhJ:p?;86pu_PQnb_tTpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@p?VJ<
+p?D;7pZM;5rqu<`o_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86p?)DQnb_tT
+pA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@p?VJ<p?D;7pZM53!;uBao_S:WpA"CVp@e4Qp[n1N
+p@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86o]G]@o_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=
+pZhJ:p?;86oB,W@o_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB$&7oDA1V
+pA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@p?VJ<p?D;7pZM/1s5inMo_S:WpA"CVp@e4Qp[n1N
+p@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB-&6p&"CXpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@
+p?VJ<p?D;7pZM/1rT3bMo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,u4
+p\XUZpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@p?VJ<p?D;7pZM/1qrRVMo_S:WpA"CVp@e4Q
+p[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,o2q>9g\pA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMA
+p[.\@p?VJ<p?D;7pZM/1q;qJMo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86
+oB,i0qtp$^pA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@p?VJ<p?D;7pZM/1pZ;>Mo_S:WpA"CV
+p@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,c.rVQ6`pA+FWp\4CTp@\1Pp@J"Ko^VJ@
+o^DMAp[.\@p?VJ<p?D;7pZM/1p#Z2Mo_S:WpA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:
+p?;86oB,],s82HbpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@p?VJ<p?D;7pZM/1oAouLo_S:W
+pA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,W*o_S:WpA"CVp@e4Qp[n1Np@@kG
+naQ2>p?q\Bp?_M=pZhJ:p?;86oB,T)p%nCXpA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:
+p?;86oB,T)!9EkMpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@p?VJ<p?D;7pZM/1n`Bf3p\OUZ
+pA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,T)roEkNpA+FWp\4CTp@\1Pp@J"K
+o^VJ@o^DMAp[.\@p?VJ<p?D;7pZM/1n`B`1q>0g\pA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=
+pZhJ:p?;86oB,T)r8d_NpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@p?VJ<p?D;7pZM/1n`BZ/
+qtg$^pA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,T)qW.SNpA+FWp\4CTp@\1P
+p@J"Ko^VJ@o^DMAp[.\@p?VJ<p?D;7pZM/1n`BT-rVH6`pA"CVp@e4Qp[n1Np@@kGnaQ2>p?q\B
+p?_M=pZhJ:p?;86oB,T)puMGNpA+FWp\4CTp@\1Pp@J"Ko^VJ@o^DMAp[.\@p?VJ<p?D;7pZM/1
+n`BN+s8)HbpA"CVp@e4Qp[n1Np[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,T)p>c5MpA+FWp\4CT
+p@\1Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM/1n`BH)pA+FWp\4CTp@\1Pp@J%LoC;A?o^DMA
+p[.\@p?VJ<p?D;7pZM/1n`BE(p\FOXp\4CTp@\1Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM/1
+n`BE(!9<kMpA"CVp@e4Qp[n1Np[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,T)o]6&4q>'aZp\4CT
+p@\1Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM/1n`BE(ro<kNpA"CVp@e4Qp[n1Np[[qGnaQ2>
+p?q\Bp?_M=pZhJ:p?;86oB,T)o]5u2qt]s\p\4CTp@\1Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7
+pZM/1n`BE(r8[_NpA"CVp@e4Qp[n1Np[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,T)o]5o0rV?0^
+p\4CTp@\1Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM/1n`BE(qW%SNpA"CVp@e4Qp[n1Np[[qG
+naQ2>p?q\Bp?_M=pZhJ:p?;86oB,T)o]5i.s7uB`p\4CTp@\1Pp@J%LoC;A?o^DMAp[.\@p?VJ<
+p?D;7pZM/1n`BE(pu;AMpA"CVp@e4Qp[n1Np[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,T)o]5c,
+pA"CVp@e4Qp[n1Np[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,T)o]5c,!93bJp\4CTp@\1Pp@J%L
+oC;A?o^DMAp[.\@p?VJ<p?D;7pZM/1n`BE(pZ);5q"XUXp@e4Qp[n1Np[[qGnaQ2>p?q\Bp?_M=
+pZhJ:p?;86oB,T)o]5c,ro3bKp\4CTp@\1Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM/1n`BE(
+pZ)53qY9gZp@e4Qp[n1Np[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,T)o]5c,r8RVKp\4CTp\"7P
+p@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM/1n`BE(pZ)/1r:p$\p@e7Rp@S(Mp[[qGnaQ2>p?q\B
+p?_M=pZhJ:p?;86oB,T)o]5c,qVqJKp\4CTp\"7Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM/1
+o&]K(pZ))/rqQ6^p@e7Rp@S(Mp[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,W*oAoZ+pu;>Kp\4CT
+p\"7Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM/1o&]K(pZ)#-!;Q<_p@e7Rp@S(Mp[[qGnaQ2>
+p?q\Bp?_M=pZhJ:p?;86oB,W*oAoZ+p>Yi@p@e7Rp@S(Mp[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86
+oB,W*oAoZ+p>Q)2q"OLUp\"7Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM/1o&]K(pZ(u,s5EeJ
+p@e7Rp@S(Mp[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86oB,W*oAoZ+p>Z)1qY0^Wp\"7Pp@J%LoC;A?
+o^DMAp[.\@p?VJ<p?D;7pZM/1o&]K(pZ(u,rSdYJp@e7Rp@S(Mp[[qGnaQ2>p?q\Bp?_M=pZhJ:
+p?;86oB,W*oAoZ+p>Z#/r:fpYp\"7Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM22n`BB'pZ(u,
+qr.MJp@e7Rp@S(Mp[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86o]G]*oAoZ+p>Yr-rqH-[p\"7Pp@J%L
+oC;A?o^DMAp[.\@p?VJ<p?D;7pZM22n`BB'pZ(u,q;MAJp@e7Rp@S(Mp[[qGnaQ2>p?q\Bp?_M=
+pZhJ:p?;86o]G]*oAoZ+p>Yl+!;H3\p\"7Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM22n`BB'
+pZ(u,pYki>p\"7Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM22n`BB'pZ(u,p>Pc>p\"7Pp@J%L
+oC;A?o^DMAp[.\@p?VJ<p?D;7pZM22n`BB'pZ(u,p>H#0q"FITp@S(Mp[[qGnaQ2>p?q\Bp?_M=
+pZhJ:p?;86o]G]*oAoZ+p>Yf)s5<_Hp\"7Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM22n`BB'
+pZ(u,p>Q#/qY'[Vp@S(Mp[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86o]G]*oAoZ+p>Yf)rS[SHp\"7P
+p@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM22n`BB'pZ(u,p>Pr-r:]mXp@S(Mp[[qGnaQ2>p?q\B
+p?_M=pZhJ:p?;86o]G]*oAoZ+p>Yf)qr%GHp\"7Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D;7pZM22
+n`BB'pZ(u,p>Pl+rq?*Zp@S(Mp[[qGnaQ2>p?q\Bp?_M=pZhJ:p?;86o]G]*oAoZ+p>Yf)q;D;H
+p\"7Pp@J%LoC;A?o^DMAp[.\@p?VJ<p?D>8p?2)1n`BB'pZ(u,p>Pf)!;?0[p@S(Mp[[qGnaQ2>
+p?q\Bp?_M=pZhJ:pZV>6o]G]*oAoZ+p>Yf)pYbf=p@S(Mp[[qGnaQ2>p?q\Bp?_M=pZhJ:pZV>6
+o]G]*oAoZ+p>Yf)pYZ&/q"=@Qp@J%LoC;A?o^DMAp[.\@p?VJ<p?D>8p?2)1n`BB'pZ(u,p>Pc(
+s53YFp@S(Mp[[qGnaQ2>p?q\Bp?_M=pZhJ:pZV>6o]G]*oAoZ+p>Yf)pYc&.qXsRSp@J%LoC;A?
+o^DMAp[.\@p?VJ<p?D>8p?2)1n`BB'pZ(u,p>Pc(rSRMFp@S(Mp[[qGnaQ2>p?q\Bp?_M=pZhJ:
+pZV>6o]G]*oAoZ+p>Yf)pYbu,r:TdUp@J%LoC;A?o^DMAp[.\@p?VJ<p?D>8p?2)1n`BB'pZ(u,
+p>Pc(qqqAFp@S(Mp[[qGnaQ2>p?q\Bp?_M=pZhJ:pZV>6o]G]*oAoZ+p>Yf)pYbo*rq6!Wp@J%L
+oC;A?o^DMAp[.\@p?VJ<p?D>8p?2)1n`BB'pZ(u,p>Pc(q;;5Fp@S(Mp[[qGnaQ2>p?q\Bp?_M=
+pZhJ:pZV>6o]G]*oAoZ+p>Yf)pYbi(!;6'Xp@J%LoC;A?o^DMAp[.\@p?VJ<p?D>8p?2)1n`BB'
+pZ(u,p>Pc(pYY]:p@J%LoC;A?o^DMAp[.\@p?VJ<p?D>8p?2)1n`BB'pZ(u,p>Pc(p>>W:p@J%L
+oC;A?o^DMAp[.\@p?VJ<p?D>8p?2)1n`BB'pZ(u,p>Pc(p>5l,q"4:Op[[qGnaQ2>p?q\Bp?_M=
+pZhJ:pZV>6o]G]*oAoZ+p>Yf)pYbc&s5*SDp@J%LoC;A?o^DMAp[.\@p?VJ<p?D>8p?2)1n`BB'
+pZ(u,p>Pc(p>>l+qXjLQp[[qGnaQ2>p?q\Bp?_M=pZhJ:pZV>6o]G]*oAoZ+p>Yf)pYbc&rSIGD
+p@J%LoC;A?o^DMAp[.\@p?VJ<p?D>8p?2)1n`BB'pZ(u,p>Pc(p>>f)r:K^Sp[[qGnaQ2>p?q\B
+p?_P>p?MA9pZV>6o]G]*oAoZ+p>Yf)pYbc&qqh;Dp@J%LoC;A?o^DMAp[.\@pZqP<p?D>8p?2)1
+n`BB'pZ(u,p>Pc(p>>`'rq,pUp[[qGnaQ2>p?q\Bp?_P>p?MA9pZV>6o]G]*oAoZ+p>Yf)pYbc&
+q;2/Dp@J%LoC;A?o^DMAp[.\@pZqP<p?D>8p?2)1n`BB'pZ(u,p>Pc(p>>Z%!;-!Vp[[qGnaQ2>
+p?q\Bp?_P>p?MA9pZV>6o]G]*oAoZ+p>Yf)pYbc&pYPW8p[[qGnaQ2>p?q\Bp?_P>p?MA9pZV>6
+o]G]*oAoZ+p>Yf)pYbc&pYGo+p[e.MoC;A?o^DMAp[.\@pZqP<p?D>8p?2)1n`BB'pZ(u,p>Pc(
+p>>W$s5!JAp[[qGnaQ2>p?q\Bp?_P>p?MA9pZV>6o]G]*oAoZ+p>Yi*p>GZ%pYPo*q=F@OoC;A?
+o^DMAp[.\@pZqP<p?D>8p?2)1n`BB'pZ(u,pYki(p>>W$rS@>Ap[[qGnaQ2>p?q\Bp?_P>p?MA9
+pZV>6o]G]*oAoZ+p>Yi*p>GZ%pYPi(qt'RQoC;A?o^DMAp[.\@pZqP<p?D>8p?2)1n`BB'pZ(u,
+pYki(p>>W$qq_2Ap[[qGnaQ2>p?q\Bp?_P>p?MA9pZV>6o]G]*oAoZ+p>Yi*p>GZ%pYPc&rU]dS
+oC;A?o^DMAp[.\@pZqP<p?D>8p?2)1n`BB'pZ(u,pYki(p>>W$q;)&Ap[[qGnaQ2>p?q\Bp?_P>
+p?MA9pZV>6o]G]*oAoZ+p>Yi*p>GZ%pYP]$s7?!UoC;A?o^DMAp[.\@pZqP<p?D>8p?2)1n`BB'
+pZ(u,pYki(p>>W$pY>i@p[[qGnaQ2>p?q\Bp?_P>p?MA9pZV>6o]G]*oAoZ+p>Yi*p>GZ%pYPW"
+p[[qGnaQ2>p?q\Bp?_P>p?MA9pZV>6o]G]*oAoZ+p>Yi*p>GZ%pYPW"!8RA?oC;A?o^DMAp[.\@
+pZqP<p?D>8p?2)1n`BB'pZ(u,pYki(p>>W$p>,c(q==.InaQ2>p?q\Bp?_P>p?MA9pZV>6o]G]*
+oAoZ+p>Yi*p>GZ%pYPW"rnRA@oC;A?o^DPBp?hS?pZqP<p?D>8p?2)1n`BB'pZ(u,pYki(p>>W$
+p>,]&qss@KnaQ2>p[7bBp?_P>p?MA9pZV>6o]G]*oAoZ+p>Yi*p>GZ%pYPW"r7q5@oC;A?o^DPB
+p?hS?pZqP<p?D>8p?2)1n`BB'pZ(u,pYki(p>>W$p>,W$rUTRMnaQ2>p[7bBp?_P>p?MA9pZV>6
+o]G]*oAoZ+p>Yi*p>GZ%pYPW"qV;)@oC;A?o^DPBp?hS?pZqP<p?D>8p?2)1n`BB'pZ(u,pYki(
+p>>W$p>,Q"s75dOnaQ2>p[7bBp?_P>p?MA9pZV>6o]G]*oAoZ+p>Yi*p>GZ%pYPW"ptPl?oC;A?
+o^DPBp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(p>>W$p>,JuoC;A?o^DPBp?hS?pZqP<p?D>8
+p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto^VJ@o^DPBp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(
+p>>W$p>,Gt!8I2:naQ2>p[7bBp?_P>p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#]&p@7\B
+o^DPBp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(p>>W$p>,GtrnI2;naQ2>p[7bBp?_P>p?MA9
+pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#W$q!mnDo^DPBp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+
+pYki(p>>W$p>,Gtr7h&;o'l8>p[7bBp?_P>p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#Q"
+qXO.GoC)GAp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(p>>W$p>,GtqV1o;o'l8>p[7bBp?_P>
+p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#Jur:0@IoC)GAp?hS?pZqP<p?D>8p?2)1n`BE(
+p>bl+pYki(p>>W$p>,GtptPc;o'l8>p[7bBp?_P>p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"
+p>#DsrpfRKoC)GAp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gtp=oW;o'l8>p[7bB
+p?_P>p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#>q!:fXLoC)GAp?hS?pZqP<p?D>8p?2)1
+n`BE(p>bl+pYki(p>>W$p>,Gto\8s+oC)GAp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(p>>W$
+p>,Gto\0B"oC2A?p[7bBp?_P>p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;ps4[,7oC)GA
+p?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\9B!p$hSAp[7bBp?_P>p?MA9pZV>6
+o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;prS$u7oC)GAp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(
+p>>W$p>,Gto\9;tp[IeCp[7bBp?_P>p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;pqqCi7
+oC)GAp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\95rq=+"Ep[7bBp?_P>p?MA9
+pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;pq:b]7oC)GAp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+
+pYki(p>>W$p>,Gto\9/pqsa4Gp[7bBp?_P>p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;p
+pY,Q7oC)GAp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\9)nrUBFIp[7bBp?_P>
+p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;pp"KE7oC)GAp?hS?pZqP<p?D>8p?2)1n`BE(
+p>bl+pYki(p>>W$p>,Gto\9#ls7#XKp[7bBp?_P>p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"
+p>#;po@a36oC)GAp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\8rjoC)GAp?hS?
+pZqP<p?D>8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\8oio^DPBp?hS?pZqP<p?D>8p?2)1n`BE(
+p>bl+pYki(p>>W$p>,Gto\8oi!87&6p[7bBp?_P>p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"
+p>#;pn_4#rp@%bDp?hS?pZqP<p?D>8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\8oirn7&7p[7bB
+p?_P>p?MA9pZV>6o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;pn_3rpq![tFp?hS?pZqP<p?D>8p?2)1
+n`BE(p>bl+pYki(p>>W$p>,Gto\8oir7Uo7p[7bBp?_P>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%
+pYPW"p>#;pn_3lnqX=1Hp?hS?pZqP<pZ_D8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\8oiqUtc7
+p[7bBp?_P>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;pn_3flr9sCJp?hS?pZqP<pZ_D8
+p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\8oipt>W7p[7bBp?_P>p?MD:p?;55o]G]*o]5`+p>Yi*
+p>GZ%pYPW"p>#;pn_3`jrpTULp?hS?pZqP<pZ_D8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\8oi
+p=]K7p[7bBp?_P>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;pn_3Zh!:T[Mp?hS?pZqP<
+pZ_D8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\8oio\'!,p?hS?pZqP<pZ_D8p?2)1n`BE(p>bl+
+pYki(p>>W$p>,Gto\8oio[s5sq!RkCp?_P>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;p
+n_3Wgs4I/8p?hS?pZqP<pZ_D8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\8oio\'5rqX4(Ep?_P>
+p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;pn_3WgrRh#8p?hS?pZqP<pZ_D8p?2)1n`BE(
+p>bl+pYki(p>>W$p>,Gto\8oio\'/pr9j:Gp?_P>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"
+p>#;pn_3Wgqq1l8p?hS?pZqP<pZ_D8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\8oio\')nrpKLI
+p?_P>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;pn_3Wgq:P`8p?hS?pZqP<pZ_D8p?2)1
+n`BE(p>bl+pYki(p>>W$p>,Gto\8oio\'#l!:KRJp?_P>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%
+pYPW"p>#;pn_3WgpXo3,p?_P>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;pn_3Wgp=T-,
+p[%V>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;pn_3Wgp=KAsq!IhBp?VG;pZ_D8p?2)1
+n`BE(p>bl+pYki(p>>W$p>,Gto\8oio\&rjs4@)6p[%V>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%
+pYPW"p>#;pn_3Wgp=TArqX+%Dp?VG;pZ_D8p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\8oio\&rj
+rR^r6p[%V>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"p>#;pn_3Wgp=T;pr9a7Fp?VG;pZ_D8
+p?2)1n`BE(p>bl+pYki(p>>W$p>,Gto\8oio\&rjqq(f6p[%V>p?MD:p?;55o]G]*o]5`+p>Yi*
+p>GZ%pYPW"pY>Apn_3Wgp=T5nrpBIHp?VG;pZ_D8p?2)1n`BE(p>bl+pYki(p>>W$p>,Juo@rfh
+o\&rjq:GZ6p[%V>p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"pY>Apn_3Wgp=T/l!:BOIp?VG;
+pZ_D8p?2)1n`BE(p>bl+pYki(p>>W$p>,Juo@rfho\&rjpXf0+p?VG;pZ_D8p?2)1n`BE(p>bl+
+pYki(p>>W$p>,Juo@rfho\&rjpX]Drq!@_?p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"pY>Ap
+n_3Wgp=T,ks47#4p?VG;pZ_D8p?2)1n`BE(p>bl+pYki(p>>W$p>,Juo@rfho\&rjpXfDqqX!qA
+p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"pY>Apn_3Wgp=T,krRUl4p?VG;pZ_D8p?2)1n`BE(
+p>bl+pYki(p>>W$p>,Juo@rfho\&rjpXf>or9X.Cp?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"
+pY>Apn_3Wgp=T,kqpt`4p?VG;pZ_D8p?2)1n`BE(p>bl+pYki(p>>W$p>,Juo@rfho\&rjpXf8m
+rp9@Ep?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"pY>Apn_3Wgp=T,kq:>T4p?VG;pZ_D8p?2)1
+n`BE(p>bl+pYki(p>>W$p>,Juo@rfho\&rjpXf2k!:9FFp?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%
+pYPW"pY>Apn_3Wgp=T,kpX]'(p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"pY>Apn_3Wgp=T,k
+p=B!(p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%pYPW"pY>Apn_3Wgp=T,kp=95oq!7Y=pZ_D8p?2)1
+n`BE(p>bl+pYki(p>>W$p>,Juo@rfho\&rjpXf,is4-r2p?MD:p?;55o]G]*o]5`+p>Yi*p>GZ%
+pYPW"pY>Apn_3Wgp=T,kp=B5nqWmk?pZ_D8p?2)1n`BE(p>bl+pYki(pYY]$p>,Juo@rfho\&rj
+pXf,irRLf2p?MD:p?;55o]G]*o]5`+p>Yi*p>G]&p>5N!pY>Apn_3Wgp=T,kp=B/lr9O(ApZ_D8
+p?2)1n`BE(p>bl+pYki(pYY]$p>,Juo@rfho\&rjpXf,iqpkZ2p?MD:p?;55o]G]*o]5`+p>Yi*
+p>G]&p>5N!pY>Apn_3Wgp=T,kp=B)jrp0:CpZ_D8p?2)1n`BE(p>bl+pYki(pYY]$p>,Juo@rfh
+o\&rjpXf,iq:5N2p?MD:p?;55o]G]*o]5`+p>Yi*p>G]&p>5N!pY>Apn_3Wgp=T,kp=B#h!:0@D
+pZ_D8p?2)1n`BE(p>bl+pYki(pYY]$p>,Juo@rfho\&rjpXf,ipXT!&pZ_D8p?2)1n`BE(p>bl+
+pYki(pYY]$p>,Juo@rfho\&rjpXf,ip=8p&pZ_D8p?2)1n`BE(p>bl+pYki(pYY]$p>,Juo@rfh
+o\&rjpXf,ip=0/mq!.V<p?;55o]G]*o]5`+p>Yi*p>G]&p>5N!pY>Apn_3Wgp=T,kp=Arfs4$l0
+pZ_D8p?2)1n`BE(p>bl+pYki(pYY]$p>,Juo@rfho\&rjpXf,ip=9/lqWdh>p?;55o]G]*o]5`+
+p>Yi*p>G]&p>5N!pY>Apn_3Wgp=T,kp=ArfrRC`0pZ_D8p?2)1n`BE(p>bl+pYki(pYY]$p>,Ju
+o@rfho\&rjpXf,ip=9)jr9F%@p?;55o]G]*o]5`+p>Yi*p>G]&p>5N!pY>Apn_3Wgp=T,kp=Arf
+qpbT0pZ_D8p?2)1n`BE(p>bl+pYki(pYY]$p>,Juo@rfho\&rjpXf,ip=9#hrp'7Bp?;55o]G]*
+o]5`+p>Yi*p>G]&p>5N!pY>Apn_3Wgp=T,kp=Arfq:,H0pZ_D8p?2)1n`BE(p>bl+pYki(pYY]$
+p>,Juo@rfho\&rjpXf,ip=8rf!:'=Cp?;55o]G]*o]5`+p>Yi*p>G]&p>5N!pY>Apn_3Wgp=T,k
+p=ArfpXJs%p?;55o]G]*o]5`+p>Yi*p>G]&p>5N!pY>Apn_3Wgp=T,kp=ArfpXB2lq!%M9p?2)1
+n`BE(p>bo,p>P`'pYY]$p>,Juo@rfho\&rjpXf,ip=8oes3pf.p?;55o]G]*o]5`+pYto*p>G]&
+p>5N!pY>Apn_3Wgp=T,kp=ArfpXK2kqW[_;p?2)1n`BE(p>bo,p>P`'pYY]$p>,Juo@rfho\&rj
+pXf,ip=8oerR:Z.p?;55o]G]*o]5`+pYto*p>G]&p>5N!pY>Apn_3Wgp=T,kp=ArfpXK,i~> Z
+; ; 30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1346 m 520 494 l S
+GSE
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+874 1346 m 874 494 l S
+GSE
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1228 1346 m 1228 494 l S
+GSE
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1582 1346 m 1582 494 l S
+GSE
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1346 m 1936 494 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+590 1346 m 590 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+590 1346 m 590 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+590 494 m 590 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+661 1346 m 661 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+661 1346 m 661 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+661 494 m 661 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+732 1346 m 732 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+732 1346 m 732 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+732 494 m 732 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+803 1346 m 803 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+803 1346 m 803 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+803 494 m 803 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+945 1346 m 945 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+945 1346 m 945 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+945 494 m 945 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1016 1346 m 1016 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1016 1346 m 1016 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1016 494 m 1016 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1086 1346 m 1086 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1086 1346 m 1086 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1086 494 m 1086 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1157 1346 m 1157 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1157 1346 m 1157 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1157 494 m 1157 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1299 1346 m 1299 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1299 1346 m 1299 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1299 494 m 1299 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1370 1346 m 1370 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1370 1346 m 1370 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1370 494 m 1370 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1441 1346 m 1441 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1441 1346 m 1441 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1441 494 m 1441 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1511 1346 m 1511 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1511 1346 m 1511 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1511 494 m 1511 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1653 1346 m 1653 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1653 1346 m 1653 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1653 494 m 1653 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1724 1346 m 1724 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1724 1346 m 1724 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1724 494 m 1724 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1795 1346 m 1795 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1795 1346 m 1795 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1795 494 m 1795 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1866 1346 m 1866 1354 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1866 1346 m 1866 1338 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1866 494 m 1866 502 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1318 m 512 1318 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1318 m 528 1318 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1289 m 512 1289 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1289 m 528 1289 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1261 m 512 1261 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1261 m 528 1261 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1232 m 512 1232 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1232 m 528 1232 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1176 m 512 1176 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1176 m 528 1176 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1147 m 512 1147 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1147 m 528 1147 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1119 m 512 1119 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1119 m 528 1119 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1091 m 512 1091 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1091 m 528 1091 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1034 m 512 1034 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1034 m 528 1034 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1005 m 512 1005 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1005 m 528 1005 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 977 m 512 977 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 977 m 528 977 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 949 m 512 949 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 949 m 528 949 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 892 m 512 892 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 892 m 528 892 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 863 m 512 863 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 863 m 528 863 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 835 m 512 835 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 835 m 528 835 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 807 m 512 807 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 807 m 528 807 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 750 m 512 750 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 750 m 528 750 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 722 m 512 722 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 722 m 528 722 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 693 m 512 693 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 693 m 528 693 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 665 m 512 665 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 665 m 528 665 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 608 m 512 608 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 608 m 528 608 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 580 m 512 580 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 580 m 528 580 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 551 m 512 551 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 551 m 528 551 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 523 m 512 523 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 523 m 528 523 l S
+GSE
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1346 m 520 1346 l S
+GSE
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1204 m 520 1204 l S
+GSE
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1062 m 520 1062 l S
+GSE
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 920 m 520 920 l S
+GSE
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 778 m 520 778 l S
+GSE
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 636 m 520 636 l S
+GSE
+0 0 10 3.2253 [3.2253 16.1265] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 494 m 520 494 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1318 m 1945 1318 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1318 m 1928 1318 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1289 m 1945 1289 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1289 m 1928 1289 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1261 m 1945 1261 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1261 m 1928 1261 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1232 m 1945 1232 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1232 m 1928 1232 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1176 m 1945 1176 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1176 m 1928 1176 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1147 m 1945 1147 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1147 m 1928 1147 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1119 m 1945 1119 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1119 m 1928 1119 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1091 m 1945 1091 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1091 m 1928 1091 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1034 m 1945 1034 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1034 m 1928 1034 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1005 m 1945 1005 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1005 m 1928 1005 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 977 m 1945 977 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 977 m 1928 977 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 949 m 1945 949 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 949 m 1928 949 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 892 m 1945 892 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 892 m 1928 892 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 863 m 1945 863 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 863 m 1928 863 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 835 m 1945 835 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 835 m 1928 835 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 807 m 1945 807 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 807 m 1928 807 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 750 m 1945 750 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 750 m 1928 750 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 722 m 1945 722 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 722 m 1928 722 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 693 m 1945 693 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 693 m 1928 693 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 665 m 1945 665 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 665 m 1928 665 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 608 m 1945 608 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 608 m 1928 608 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 580 m 1945 580 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 580 m 1928 580 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 551 m 1945 551 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 551 m 1928 551 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 523 m 1945 523 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 523 m 1928 523 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+NP
+520 494 m 1936 494 l 1936 1346 l 520 1346 l CP
+eoclip
+0.0039 0.0039 1 SC
+NP
+519 918 m 552 855 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+552 855 m 588 795 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+588 795 m 624 738 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+624 738 m 660 690 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+660 690 m 696 654 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+696 654 m 729 627 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+729 627 m 765 612 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+765 612 m 801 612 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+801 612 m 837 627 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+837 627 m 873 654 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+873 654 m 906 690 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+906 690 m 942 738 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+942 738 m 978 795 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+978 795 m 1014 855 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1014 855 m 1050 918 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1050 918 m 1083 981 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1083 981 m 1119 1044 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1119 1044 m 1155 1098 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1155 1098 m 1191 1146 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1191 1146 m 1227 1185 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1227 1185 m 1260 1209 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1260 1209 m 1296 1224 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1296 1224 m 1332 1224 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1332 1224 m 1368 1209 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1368 1209 m 1404 1185 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1404 1185 m 1440 1146 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1440 1146 m 1473 1098 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1473 1098 m 1509 1044 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1509 1044 m 1545 981 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1545 981 m 1581 918 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1581 918 m 1617 855 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1617 855 m 1650 795 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1650 795 m 1686 738 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1686 738 m 1722 690 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1722 690 m 1758 654 l S
+GSE
+0 GpPBeg
+NP
+520 494 m 1936 494 l 1936 1346 l 520 1346 l CP
+eoclip
+1 1 1 SC
+NP
+531 918 m 531 925 526 930 519 930 c 513 930 508 925 508 918 c 508 912 513 907 519 907 c 526 907 531 912 531 918 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+NP
+520 494 m 1936 494 l 1936 1346 l 520 1346 l CP
+eoclip
+0.0039 0.0039 1 SC
+NP
+531 918 m 531 925 526 930 519 930 c 513 930 508 925 508 918 c 508 912 513 907 519 907 c 526 907 531 912 531 918 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+564 855 m 564 862 559 867 552 867 c 546 867 541 862 541 855 c 541 849 546 844 552 844 c 559 844 564 849 564 855 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+564 855 m 564 862 559 867 552 867 c 546 867 541 862 541 855 c 541 849 546 844 552 844 c 559 844 564 849 564 855 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+600 795 m 600 802 595 807 588 807 c 582 807 577 802 577 795 c 577 789 582 784 588 784 c 595 784 600 789 600 795 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+600 795 m 600 802 595 807 588 807 c 582 807 577 802 577 795 c 577 789 582 784 588 784 c 595 784 600 789 600 795 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+636 738 m 636 745 631 750 624 750 c 618 750 613 745 613 738 c 613 732 618 727 624 727 c 631 727 636 732 636 738 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+636 738 m 636 745 631 750 624 750 c 618 750 613 745 613 738 c 613 732 618 727 624 727 c 631 727 636 732 636 738 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+672 690 m 672 697 667 702 660 702 c 654 702 649 697 649 690 c 649 684 654 679 660 679 c 667 679 672 684 672 690 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+672 690 m 672 697 667 702 660 702 c 654 702 649 697 649 690 c 649 684 654 679 660 679 c 667 679 672 684 672 690 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+708 654 m 708 661 703 666 696 666 c 690 666 685 661 685 654 c 685 648 690 643 696 643 c 703 643 708 648 708 654 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+708 654 m 708 661 703 666 696 666 c 690 666 685 661 685 654 c 685 648 690 643 696 643 c 703 643 708 648 708 654 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+741 627 m 741 634 736 639 729 639 c 723 639 718 634 718 627 c 718 621 723 616 729 616 c 736 616 741 621 741 627 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+741 627 m 741 634 736 639 729 639 c 723 639 718 634 718 627 c 718 621 723 616 729 616 c 736 616 741 621 741 627 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+777 612 m 777 619 772 624 765 624 c 759 624 754 619 754 612 c 754 606 759 601 765 601 c 772 601 777 606 777 612 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+777 612 m 777 619 772 624 765 624 c 759 624 754 619 754 612 c 754 606 759 601 765 601 c 772 601 777 606 777 612 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+813 612 m 813 619 808 624 801 624 c 795 624 790 619 790 612 c 790 606 795 601 801 601 c 808 601 813 606 813 612 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+813 612 m 813 619 808 624 801 624 c 795 624 790 619 790 612 c 790 606 795 601 801 601 c 808 601 813 606 813 612 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+849 627 m 849 634 844 639 837 639 c 831 639 826 634 826 627 c 826 621 831 616 837 616 c 844 616 849 621 849 627 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+849 627 m 849 634 844 639 837 639 c 831 639 826 634 826 627 c 826 621 831 616 837 616 c 844 616 849 621 849 627 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+885 654 m 885 661 880 666 873 666 c 867 666 862 661 862 654 c 862 648 867 643 873 643 c 880 643 885 648 885 654 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+885 654 m 885 661 880 666 873 666 c 867 666 862 661 862 654 c 862 648 867 643 873 643 c 880 643 885 648 885 654 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+918 690 m 918 697 913 702 906 702 c 900 702 895 697 895 690 c 895 684 900 679 906 679 c 913 679 918 684 918 690 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+918 690 m 918 697 913 702 906 702 c 900 702 895 697 895 690 c 895 684 900 679 906 679 c 913 679 918 684 918 690 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+954 738 m 954 745 949 750 942 750 c 936 750 931 745 931 738 c 931 732 936 727 942 727 c 949 727 954 732 954 738 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+954 738 m 954 745 949 750 942 750 c 936 750 931 745 931 738 c 931 732 936 727 942 727 c 949 727 954 732 954 738 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+990 795 m 990 802 985 807 978 807 c 972 807 967 802 967 795 c 967 789 972 784 978 784 c 985 784 990 789 990 795 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+990 795 m 990 802 985 807 978 807 c 972 807 967 802 967 795 c 967 789 972 784 978 784 c 985 784 990 789 990 795 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1026 855 m 1026 862 1021 867 1014 867 c 1008 867 1003 862 1003 855 c 1003 849 1008 844 1014 844 c 1021 844 1026 849 1026 855 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1026 855 m 1026 862 1021 867 1014 867 c 1008 867 1003 862 1003 855 c 1003 849 1008 844 1014 844 c 1021 844 1026 849 1026 855 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1062 918 m 1062 925 1057 930 1050 930 c 1044 930 1039 925 1039 918 c 1039 912 1044 907 1050 907 c 1057 907 1062 912 1062 918 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1062 918 m 1062 925 1057 930 1050 930 c 1044 930 1039 925 1039 918 c 1039 912 1044 907 1050 907 c 1057 907 1062 912 1062 918 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1095 981 m 1095 988 1090 993 1083 993 c 1077 993 1072 988 1072 981 c 1072 975 1077 970 1083 970 c 1090 970 1095 975 1095 981 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1095 981 m 1095 988 1090 993 1083 993 c 1077 993 1072 988 1072 981 c 1072 975 1077 970 1083 970 c 1090 970 1095 975 1095 981 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1131 1044 m 1131 1051 1126 1056 1119 1056 c 1113 1056 1108 1051 1108 1044 c 1108 1038 1113 1033 1119 1033 c 1126 1033 1131 1038 1131 1044 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1131 1044 m 1131 1051 1126 1056 1119 1056 c 1113 1056 1108 1051 1108 1044 c 1108 1038 1113 1033 1119 1033 c 1126 1033 1131 1038 1131 1044 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1167 1098 m 1167 1105 1162 1110 1155 1110 c 1149 1110 1144 1105 1144 1098 c 1144 1092 1149 1087 1155 1087 c 1162 1087 1167 1092 1167 1098 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1167 1098 m 1167 1105 1162 1110 1155 1110 c 1149 1110 1144 1105 1144 1098 c 1144 1092 1149 1087 1155 1087 c 1162 1087 1167 1092 1167 1098 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1203 1146 m 1203 1153 1198 1158 1191 1158 c 1185 1158 1180 1153 1180 1146 c 1180 1140 1185 1135 1191 1135 c 1198 1135 1203 1140 1203 1146 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1203 1146 m 1203 1153 1198 1158 1191 1158 c 1185 1158 1180 1153 1180 1146 c 1180 1140 1185 1135 1191 1135 c 1198 1135 1203 1140 1203 1146 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1239 1185 m 1239 1192 1234 1197 1227 1197 c 1221 1197 1216 1192 1216 1185 c 1216 1179 1221 1174 1227 1174 c 1234 1174 1239 1179 1239 1185 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1239 1185 m 1239 1192 1234 1197 1227 1197 c 1221 1197 1216 1192 1216 1185 c 1216 1179 1221 1174 1227 1174 c 1234 1174 1239 1179 1239 1185 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1272 1209 m 1272 1216 1267 1221 1260 1221 c 1254 1221 1249 1216 1249 1209 c 1249 1203 1254 1198 1260 1198 c 1267 1198 1272 1203 1272 1209 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1272 1209 m 1272 1216 1267 1221 1260 1221 c 1254 1221 1249 1216 1249 1209 c 1249 1203 1254 1198 1260 1198 c 1267 1198 1272 1203 1272 1209 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1308 1224 m 1308 1231 1303 1236 1296 1236 c 1290 1236 1285 1231 1285 1224 c 1285 1218 1290 1213 1296 1213 c 1303 1213 1308 1218 1308 1224 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1308 1224 m 1308 1231 1303 1236 1296 1236 c 1290 1236 1285 1231 1285 1224 c 1285 1218 1290 1213 1296 1213 c 1303 1213 1308 1218 1308 1224 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1344 1224 m 1344 1231 1339 1236 1332 1236 c 1326 1236 1321 1231 1321 1224 c 1321 1218 1326 1213 1332 1213 c 1339 1213 1344 1218 1344 1224 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1344 1224 m 1344 1231 1339 1236 1332 1236 c 1326 1236 1321 1231 1321 1224 c 1321 1218 1326 1213 1332 1213 c 1339 1213 1344 1218 1344 1224 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1380 1209 m 1380 1216 1375 1221 1368 1221 c 1362 1221 1357 1216 1357 1209 c 1357 1203 1362 1198 1368 1198 c 1375 1198 1380 1203 1380 1209 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1380 1209 m 1380 1216 1375 1221 1368 1221 c 1362 1221 1357 1216 1357 1209 c 1357 1203 1362 1198 1368 1198 c 1375 1198 1380 1203 1380 1209 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1416 1185 m 1416 1192 1411 1197 1404 1197 c 1398 1197 1393 1192 1393 1185 c 1393 1179 1398 1174 1404 1174 c 1411 1174 1416 1179 1416 1185 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1416 1185 m 1416 1192 1411 1197 1404 1197 c 1398 1197 1393 1192 1393 1185 c 1393 1179 1398 1174 1404 1174 c 1411 1174 1416 1179 1416 1185 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1452 1146 m 1452 1153 1447 1158 1440 1158 c 1434 1158 1429 1153 1429 1146 c 1429 1140 1434 1135 1440 1135 c 1447 1135 1452 1140 1452 1146 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1452 1146 m 1452 1153 1447 1158 1440 1158 c 1434 1158 1429 1153 1429 1146 c 1429 1140 1434 1135 1440 1135 c 1447 1135 1452 1140 1452 1146 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1485 1098 m 1485 1105 1480 1110 1473 1110 c 1467 1110 1462 1105 1462 1098 c 1462 1092 1467 1087 1473 1087 c 1480 1087 1485 1092 1485 1098 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1485 1098 m 1485 1105 1480 1110 1473 1110 c 1467 1110 1462 1105 1462 1098 c 1462 1092 1467 1087 1473 1087 c 1480 1087 1485 1092 1485 1098 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1521 1044 m 1521 1051 1516 1056 1509 1056 c 1503 1056 1498 1051 1498 1044 c 1498 1038 1503 1033 1509 1033 c 1516 1033 1521 1038 1521 1044 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1521 1044 m 1521 1051 1516 1056 1509 1056 c 1503 1056 1498 1051 1498 1044 c 1498 1038 1503 1033 1509 1033 c 1516 1033 1521 1038 1521 1044 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1557 981 m 1557 988 1552 993 1545 993 c 1539 993 1534 988 1534 981 c 1534 975 1539 970 1545 970 c 1552 970 1557 975 1557 981 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1557 981 m 1557 988 1552 993 1545 993 c 1539 993 1534 988 1534 981 c 1534 975 1539 970 1545 970 c 1552 970 1557 975 1557 981 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1593 918 m 1593 925 1588 930 1581 930 c 1575 930 1570 925 1570 918 c 1570 912 1575 907 1581 907 c 1588 907 1593 912 1593 918 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1593 918 m 1593 925 1588 930 1581 930 c 1575 930 1570 925 1570 918 c 1570 912 1575 907 1581 907 c 1588 907 1593 912 1593 918 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1629 855 m 1629 862 1624 867 1617 867 c 1611 867 1606 862 1606 855 c 1606 849 1611 844 1617 844 c 1624 844 1629 849 1629 855 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1629 855 m 1629 862 1624 867 1617 867 c 1611 867 1606 862 1606 855 c 1606 849 1611 844 1617 844 c 1624 844 1629 849 1629 855 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1662 795 m 1662 802 1657 807 1650 807 c 1644 807 1639 802 1639 795 c 1639 789 1644 784 1650 784 c 1657 784 1662 789 1662 795 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1662 795 m 1662 802 1657 807 1650 807 c 1644 807 1639 802 1639 795 c 1639 789 1644 784 1650 784 c 1657 784 1662 789 1662 795 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1698 738 m 1698 745 1693 750 1686 750 c 1680 750 1675 745 1675 738 c 1675 732 1680 727 1686 727 c 1693 727 1698 732 1698 738 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1698 738 m 1698 745 1693 750 1686 750 c 1680 750 1675 745 1675 738 c 1675 732 1680 727 1686 727 c 1693 727 1698 732 1698 738 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1734 690 m 1734 697 1729 702 1722 702 c 1716 702 1711 697 1711 690 c 1711 684 1716 679 1722 679 c 1729 679 1734 684 1734 690 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1734 690 m 1734 697 1729 702 1722 702 c 1716 702 1711 697 1711 690 c 1711 684 1716 679 1722 679 c 1729 679 1734 684 1734 690 c CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1770 654 m 1770 661 1765 666 1758 666 c 1752 666 1747 661 1747 654 c 1747 648 1752 643 1758 643 c 1765 643 1770 648 1770 654 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+1770 654 m 1770 661 1765 666 1758 666 c 1752 666 1747 661 1747 654 c 1747 648 1752 643 1758 643 c 1765 643 1770 648 1770 654 c CP
+S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+NP
+520 494 m 1936 494 l 1936 1346 l 520 1346 l CP
+eoclip
+1 0.0039 0.0039 SC
+NP
+519 918 m 552 870 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+552 870 m 588 825 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+588 825 m 624 786 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+624 786 m 660 750 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+660 750 m 696 723 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+696 723 m 729 702 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+729 702 m 765 693 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+765 693 m 801 693 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+801 693 m 837 702 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+837 702 m 873 723 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+873 723 m 906 750 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+906 750 m 942 786 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+942 786 m 978 825 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+978 825 m 1014 870 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1014 870 m 1050 918 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1050 918 m 1083 966 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1083 966 m 1119 1011 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1119 1011 m 1155 1053 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1155 1053 m 1191 1086 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1191 1086 m 1227 1116 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1227 1116 m 1260 1134 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1260 1134 m 1296 1143 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1296 1143 m 1332 1143 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1332 1143 m 1368 1134 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1368 1134 m 1404 1116 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1404 1116 m 1440 1086 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1440 1086 m 1473 1053 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1473 1053 m 1509 1011 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1509 1011 m 1545 966 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1545 966 m 1581 918 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1581 918 m 1617 870 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1617 870 m 1650 825 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1650 825 m 1686 786 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1686 786 m 1722 750 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1722 750 m 1758 723 l S
+GSE
+0 GpPBeg
+NP
+520 494 m 1936 494 l 1936 1346 l 520 1346 l CP
+eoclip
+1 1 1 SC
+NP
+519 907 m 531 918 l 519 930 l 508 918 l 519 907 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+NP
+520 494 m 1936 494 l 1936 1346 l 520 1346 l CP
+eoclip
+1 0.0039 0.0039 SC
+NP
+519 907 m 531 918 l 519 930 l 508 918 l 519 907 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+552 859 m 564 870 l 552 882 l 541 870 l 552 859 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+552 859 m 564 870 l 552 882 l 541 870 l 552 859 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+588 814 m 600 825 l 588 837 l 577 825 l 588 814 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+588 814 m 600 825 l 588 837 l 577 825 l 588 814 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+624 775 m 636 786 l 624 798 l 613 786 l 624 775 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+624 775 m 636 786 l 624 798 l 613 786 l 624 775 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+660 739 m 672 750 l 660 762 l 649 750 l 660 739 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+660 739 m 672 750 l 660 762 l 649 750 l 660 739 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+696 712 m 708 723 l 696 735 l 685 723 l 696 712 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+696 712 m 708 723 l 696 735 l 685 723 l 696 712 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+729 691 m 741 702 l 729 714 l 718 702 l 729 691 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+729 691 m 741 702 l 729 714 l 718 702 l 729 691 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+765 682 m 777 693 l 765 705 l 754 693 l 765 682 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+765 682 m 777 693 l 765 705 l 754 693 l 765 682 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+801 682 m 813 693 l 801 705 l 790 693 l 801 682 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+801 682 m 813 693 l 801 705 l 790 693 l 801 682 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+837 691 m 849 702 l 837 714 l 826 702 l 837 691 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+837 691 m 849 702 l 837 714 l 826 702 l 837 691 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+873 712 m 885 723 l 873 735 l 862 723 l 873 712 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+873 712 m 885 723 l 873 735 l 862 723 l 873 712 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+906 739 m 918 750 l 906 762 l 895 750 l 906 739 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+906 739 m 918 750 l 906 762 l 895 750 l 906 739 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+942 775 m 954 786 l 942 798 l 931 786 l 942 775 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+942 775 m 954 786 l 942 798 l 931 786 l 942 775 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+978 814 m 990 825 l 978 837 l 967 825 l 978 814 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+978 814 m 990 825 l 978 837 l 967 825 l 978 814 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1014 859 m 1026 870 l 1014 882 l 1003 870 l 1014 859 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1014 859 m 1026 870 l 1014 882 l 1003 870 l 1014 859 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1050 907 m 1062 918 l 1050 930 l 1039 918 l 1050 907 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1050 907 m 1062 918 l 1050 930 l 1039 918 l 1050 907 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1083 955 m 1095 966 l 1083 978 l 1072 966 l 1083 955 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1083 955 m 1095 966 l 1083 978 l 1072 966 l 1083 955 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1119 1000 m 1131 1011 l 1119 1023 l 1108 1011 l 1119 1000 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1119 1000 m 1131 1011 l 1119 1023 l 1108 1011 l 1119 1000 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1155 1042 m 1167 1053 l 1155 1065 l 1144 1053 l 1155 1042 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1155 1042 m 1167 1053 l 1155 1065 l 1144 1053 l 1155 1042 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1191 1075 m 1203 1086 l 1191 1098 l 1180 1086 l 1191 1075 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1191 1075 m 1203 1086 l 1191 1098 l 1180 1086 l 1191 1075 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1227 1105 m 1239 1116 l 1227 1128 l 1216 1116 l 1227 1105 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1227 1105 m 1239 1116 l 1227 1128 l 1216 1116 l 1227 1105 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1260 1123 m 1272 1134 l 1260 1146 l 1249 1134 l 1260 1123 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1260 1123 m 1272 1134 l 1260 1146 l 1249 1134 l 1260 1123 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1296 1132 m 1308 1143 l 1296 1155 l 1285 1143 l 1296 1132 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1296 1132 m 1308 1143 l 1296 1155 l 1285 1143 l 1296 1132 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1332 1132 m 1344 1143 l 1332 1155 l 1321 1143 l 1332 1132 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1332 1132 m 1344 1143 l 1332 1155 l 1321 1143 l 1332 1132 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1368 1123 m 1380 1134 l 1368 1146 l 1357 1134 l 1368 1123 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1368 1123 m 1380 1134 l 1368 1146 l 1357 1134 l 1368 1123 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1404 1105 m 1416 1116 l 1404 1128 l 1393 1116 l 1404 1105 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1404 1105 m 1416 1116 l 1404 1128 l 1393 1116 l 1404 1105 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1440 1075 m 1452 1086 l 1440 1098 l 1429 1086 l 1440 1075 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1440 1075 m 1452 1086 l 1440 1098 l 1429 1086 l 1440 1075 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1473 1042 m 1485 1053 l 1473 1065 l 1462 1053 l 1473 1042 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1473 1042 m 1485 1053 l 1473 1065 l 1462 1053 l 1473 1042 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1509 1000 m 1521 1011 l 1509 1023 l 1498 1011 l 1509 1000 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1509 1000 m 1521 1011 l 1509 1023 l 1498 1011 l 1509 1000 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1545 955 m 1557 966 l 1545 978 l 1534 966 l 1545 955 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1545 955 m 1557 966 l 1545 978 l 1534 966 l 1545 955 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1581 907 m 1593 918 l 1581 930 l 1570 918 l 1581 907 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1581 907 m 1593 918 l 1581 930 l 1570 918 l 1581 907 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1617 859 m 1629 870 l 1617 882 l 1606 870 l 1617 859 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1617 859 m 1629 870 l 1617 882 l 1606 870 l 1617 859 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1650 814 m 1662 825 l 1650 837 l 1639 825 l 1650 814 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1650 814 m 1662 825 l 1650 837 l 1639 825 l 1650 814 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1686 775 m 1698 786 l 1686 798 l 1675 786 l 1686 775 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1686 775 m 1698 786 l 1686 798 l 1675 786 l 1686 775 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1722 739 m 1734 750 l 1722 762 l 1711 750 l 1722 739 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1722 739 m 1734 750 l 1722 762 l 1711 750 l 1722 739 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+1758 712 m 1770 723 l 1758 735 l 1747 723 l 1758 712 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+1758 712 m 1770 723 l 1758 735 l 1747 723 l 1758 712 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1346 m 1936 1346 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1346 m 520 1362 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1346 m 520 1330 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 494 m 520 511 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0 0 scol 27978 VM?
+/TT368Cb00
+[45 0 0 0 0 0 ] 
+ 256 array 0 1 255 {1 index exch /.notdef put} for 
+[0 0 0 0 ] 
+[1 45 div 0 0 -1 45 div 0 0 ]
+/__TT368Cb00
+GreNewFont
+T32RsrcBegin
+
+1
+/zero [25 0 2 -32 23 0 ] 
+/zero [21 32 true [1 0 0 1 -2 32 ]  0 0]
+[<~!W2p&rr<T0J04g,56p+/"5nP-n9=s&GQ@5X!:]IXGjk]Xn,R_&!-mu5Gjk]X
+n,R_&!-mu5Gjk]Xn,R_&!-i_gn9=s&GQ@5\!Ur8Ti'.J)+90+us*t@S!!2ut
+~>
+ ]
+/TT368Cb00 AddT3T32Char
+T32RsrcEnd
+F /F1 0 /0 F /TT368Cb00 mF 
+/F1S2D F1 [45.051 0 0 -45.051 0 0 ] mFS
+F1S2D Ji 
+507 1419 M <01>S 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+874 1346 m 874 1362 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+874 1346 m 874 1330 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+874 494 m 874 511 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0 0 scol 978 VM?
+T32RsrcBegin
+
+2
+/five [25 0 2 -32 23 0 ] 
+/five [21 32 true [1 0 0 1 -2 32 ]  0 0]
+[<~&-(Pus54Ffi#i!W*WQ0]!!"&?!$2+?49,@D!!#-1!'U@45QANKs58A/i-YRp
+(]a%*!-eJDGQ7_g!!%6D!-eJDGjk]Xn,Vs&!:Y@:n9tW#5QAM@s*tX[!!2ut
+~>
+ ]
+/TT368Cb00 AddT3T32Char
+T32RsrcEnd
+848 1419 M <0201>[25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1228 1346 m 1228 1362 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1228 1346 m 1228 1330 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1228 494 m 1228 511 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0 0 scol 978 VM?
+T32RsrcBegin
+
+3
+/one [25 0 5 -32 17 0 ] 
+/one [12 32 true [1 0 0 1 -5 32 ]  0 0]
+[<~!,qr-!:U$Y"7Qij+7OdLr:'LNi:)9d!:U!X!:U!X!:U!X!:U!X!:U!X!:U!X
+!:U!X!:U!X!:U!X!:U!X~>
+ ]
+/TT368Cb00 AddT3T32Char
+T32RsrcEnd
+1190 1419 M <030101>[25 25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1582 1346 m 1582 1362 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1582 1346 m 1582 1330 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1582 494 m 1582 511 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0 0 scol 1544 1419 M <030201>[25 25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1346 m 1936 1362 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1346 m 1936 1330 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 494 m 1936 511 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0 0 scol 978 VM?
+T32RsrcBegin
+
+4
+/two [25 0 1 -32 22 0 ] 
+/two [21 32 true [1 0 0 1 -1 32 ]  0 0]
+[<~!WE'(s*tX[^`WU756LC=!UtI:pild`GQ;t*!-eJDGQ7_g!!)Kg!Up'ihuEl;
+!!g:>%tFXE!!%HJ!;lftp](ES!!g:>%tFX%!!#1_!.4bHJ,f<Ds7lWoq#CBh
+~>
+ ]
+/TT368Cb00 AddT3T32Char
+T32RsrcEnd
+1899 1419 M <040101>[25 25  0]xS 
+37368 VM?
+/TT368Db00
+[45 0 0 0 0 0 ] 
+ 256 array 0 1 255 {1 index exch /.notdef put} for 
+[0 0 0 0 ] 
+[1 45 div 0 0 -1 45 div 0 0 ]
+/__TT368Db00
+GreNewFont
+T32RsrcBegin
+
+1
+/T [29 0 2 -32 28 0 ] 
+/T [26 32 true [1 0 0 1 -2 32 ]  0 0]
+[<~s8W,7s8W,7s8W,7s8W,7s8W,7!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`
+!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`
+!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`!'^G`~>
+ ]
+/TT368Db00 AddT3T32Char
+
+2
+/i [12 0 3 -32 9 0 ] 
+/i [6 32 true [1 0 0 1 -3 32 ]  0 0]
+[<~r;?Kjqu?]s!;ucmr;?Kjr;?Kjr;?Kjr;?Kjr;?Kj~>
+ ]
+/TT368Db00 AddT3T32Char
+
+3
+/m [40 0 3 -24 37 0 ] 
+/m [34 24 true [1 0 0 1 -3 24 ]  0 0]
+[<~!'^J]!;QSHrW)iqa8Z/:s6ou<s8W-!JH(E(+2Ij\p`I<N"8EDBqucF!_#+<(
+&&A)Fn.3>4"7Qi:qucF!_#+<(&&A)Fn.3>4"7Qi:qucF!_#+<(&&A)Fn.3>4
+"7Qi:qucF!_#+<(&&A)Fn.3>4"7Qi:~>
+ ]
+/TT368Db00 AddT3T32Char
+
+4
+/e [25 0 1 -24 23 0 ] 
+/e [22 24 true [1 0 0 1 -1 24 ]  0 0]
+[<~!W2p&s*tX[^`WU75QC5&L[]`npjN8=quHZm!;ulsr;Zfps8W#ss8;cp!;lfs
+IK0@s!8r?Zr'15V+92*Hs6p9n^]=B7~>
+ ]
+/TT368Db00 AddT3T32Char
+
+5
+/comma [13 0 2 -6 9 7 ] 
+/comma [7 13 true [1 0 0 1 -2 6 ]  0 0]
+[<~IXZ`pIXVb:*^'4:?i~>
+ ]
+/TT368Db00 AddT3T32Char
+
+6
+/space [13 0 0 0 1 1 ] 
+/space [1 1 true [1 0 0 1 0 0 ]  0 0]
+[<~!!~>
+ ]
+/TT368Db00 AddT3T32Char
+
+7
+/D [32 0 3 -32 31 0 ] 
+/D [28 32 true [1 0 0 1 -3 32 ]  0 0]
+[<~s8Tk7s8Vios8W&us8W*!s8W+LquHbIqu@hSqu@8Cqu@8cqu?u[qu?u[qu?ig
+qu?igqu?igqu?igqu?igqu?igqu?igqu?igqu?igqu?igqu?u[qu?u[qu?u[
+qu@8Cqu@hSquD4ss8W+Ls8W*!s8Vuss8Vios8Tk7~>
+ ]
+/TT368Db00 AddT3T32Char
+
+8
+/a [25 0 1 -24 23 0 ] 
+/a [22 24 true [1 0 0 1 -1 24 ]  0 0]
+[<~!WE'0s*u3ki'78"5QC5&#Om3Fn.#Qi!!D]j&+BT!n.5Qg5QC5&oC.22nGECX
+qucHd#Oq^'nGiOXJ,f"frV.K0p^c<\~>
+ ]
+/TT368Db00 AddT3T32Char
+
+9
+/y [25 0 1 -23 24 9 ] 
+/y [23 32 true [1 0 0 1 -1 23 ]  0 0]
+[<~quD3D!.K@sr-eYDIK9:1!Vek[p`BP+++s&)KCBD(i"*ld&'*T5a1qrK^]X%U
+"7LaBs*t.M!!3*"!WN-"rVurt!!)os!;lftqu?io!'g5Y5O\Y;n,P]2!'bu6
+~>
+ ]
+/TT368Db00 AddT3T32Char
+
+10
+/s [25 0 1 -24 23 0 ] 
+/s [22 24 true [1 0 0 1 -1 24 ]  0 0]
+[<~"9&92s1f`Vi'782J,f"f"8I<G^jZ7`J%u%KquAt]J04g\#QOQ"s7cR9qu?cq
+*!#p9!;q<Ir."bA5QCL#s6pR!^]FH8~>
+ ]
+/TT368Db00 AddT3T32Char
+T32RsrcEnd
+F /F2 0 /0 F /TT368Db00 mF 
+/F2S2D F2 [45.051 0 0 -45.051 0 0 ] mFS
+F2S2D Ji 
+1108 1492 M <0102030405060708090A>[29 12 40 25 13 13 32 25 25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 494 m 520 1346 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1346 m 503 1346 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1346 m 536 1346 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.297 0 scol 1958 VM?
+T32RsrcBegin
+
+5
+/hyphen [15 0 1 -14 13 -10 ] 
+/hyphen [12 4 true [1 0 0 1 -1 14 ]  0 0]
+[<~s7$'Xs7$'X~>
+ ]
+/TT368Cb00 AddT3T32Char
+
+6
+/three [25 0 2 -32 23 0 ] 
+/three [21 32 true [1 0 0 1 -2 32 ]  0 0]
+[<~"8Dj,rW"&?J3X'aILj5A"5rqTi:$d*0EL)3!T3qYhuEkp!"XS[rr<&u!!*%L
+!<:sW"7Q9jn,NI`!!%6D!-g0tGjk]Xp],P`!:Y@:n9tW#5QBX`s1em>!!2ut
+~>
+ ]
+/TT368Cb00 AddT3T32Char
+T32RsrcEnd
+F1S2D Ji 
+414 1358 M <050601>[15 25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1204 m 503 1204 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1204 m 536 1204 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.297 0 scol 414 1216 M <050401>[15 25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1062 m 503 1062 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 1062 m 536 1062 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.297 0 scol 414 1074 M <050301>[15 25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 920 m 503 920 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 920 m 536 920 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.297 0 scol 453 932 M <01>S 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 778 m 503 778 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 778 m 536 778 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.297 0 scol 428 790 M <0301>[25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 636 m 503 636 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 636 m 536 636 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.297 0 scol 428 648 M <0401>[25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 494 m 503 494 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 494 m 536 494 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.297 0 scol 428 506 M <0601>[25  0]xS 
+28026 VM?
+/TT368Eb00
+[45 0 0 0 0 0 ] 
+ 256 array 0 1 255 {1 index exch /.notdef put} for 
+[0 0 0 0 ] 
+[1 45 div 0 0 -1 45 div 0 0 ]
+/__TT368Eb00
+GreNewFont
+T32RsrcBegin
+
+1
+/P [30 0 -32 -28 0 -3 ] 
+/P [32 25 true [1 0 0 1 32 28 ]  0 0]
+[<~"8Dir&,lP/+9-ik5QAM!J,d:aJ,eF,Ih1H;r!2]kqucEgp]9jap]9jap]9ja
+p]9jap]9jap]9jap]9jap]9jap]9jap]9jas8W-!s8W-!s8W-!s8W-!s8W-!
+s8W-!~>
+ ]
+/TT368Eb00 AddT3T32Char
+T32RsrcEnd
+F /F3 0 /0 F /TT368Eb00 mF 
+/F3S2D F3 [45.051 0 0 -45.051 0 0 ] mFS
+F3S2D Ji 
+373 1052 M <01>S 
+1026 VM?
+T32RsrcBegin
+
+2
+/a [25 0 -24 -23 0 -1 ] 
+/a [24 22 true [1 0 0 1 24 23 ]  0 0]
+[<~!!!$"!!a&7s$-P`5QCb5s8RTKr;Zflr-3VaGWtmb*r%i>pcKYn4<OPB++G=r
+Iin]?+9+M8rZ2UJ"pb&+!Up~>
+ ]
+/TT368Eb00 AddT3T32Char
+T32RsrcEnd
+373 1022 M <02>S 
+1026 VM?
+T32RsrcBegin
+
+3
+/r [18 0 -24 -19 0 -3 ] 
+/r [24 16 true [1 0 0 1 24 19 ]  0 0]
+[<~?iU1S!!)os!;lfsqu?`p!!)os!.FnJIfKI5^]4oFs*t(KJ,fOus8RTKs*t(K
+~>
+ ]
+/TT368Eb00 AddT3T32Char
+T32RsrcEnd
+373 997 M <03>S 
+373 979 M <02>S 
+1026 VM?
+T32RsrcBegin
+
+4
+/m [40 0 -24 -37 0 -3 ] 
+/m [24 34 true [1 0 0 1 24 37 ]  0 0]
+[<~#QOfGs8P=`s*t(Ks8W-!s8W&u!;HNop](<h!!%6D!.4bH49,@'!!!Q0ru_:@
+5QCb5s8RTKs8W-!rVurn!!)co!;HNoGQ7_k!!#+]!'^G`&-)ZZs8RTKs*t(K
+J,fOus8N~>
+ ]
+/TT368Eb00 AddT3T32Char
+T32RsrcEnd
+373 954 M <04>S 
+1026 VM?
+T32RsrcBegin
+
+5
+/e [25 0 -24 -23 0 -1 ] 
+/e [24 22 true [1 0 0 1 24 23 ]  0 0]
+[<~!;mrAr&>5b4<OKK5Q#t[r-j,X5C>RXr&c(r4<O>\+8@r?pcKYr4?ra+5(>]o
+J,fL4s83u=p^dDo#QN]^rr<~>
+ ]
+/TT368Eb00 AddT3T32Char
+T32RsrcEnd
+373 914 M <05>S 
+1026 VM?
+T32RsrcBegin
+
+6
+/t [15 0 -32 -14 0 0 ] 
+/t [32 14 true [1 0 0 1 32 14 ]  0 0]
+[<~!.4c1!.4bg!.4bg!.4bg!.4bgs8W-!J,fQK5QCc`5QCc_+92B?&-)\)!.4bH
+!.4bH!.4bH~>
+ ]
+/TT368Eb00 AddT3T32Char
+T32RsrcEnd
+373 889 M <06>S 
+373 874 M <05>S 
+373 849 M <03>S 
+1026 VM?
+T32RsrcBegin
+
+7
+/space [13 0 0 0 1 1 ] 
+/space [1 1 true [1 0 0 1 0 0 ]  0 0]
+[<~!!~>
+ ]
+/TT368Eb00 AddT3T32Char
+T32RsrcEnd
+373 831 M <07>S 
+1026 VM?
+T32RsrcBegin
+
+8
+/A [33 0 -32 -31 0 0 ] 
+/A [32 31 true [1 0 0 1 32 31 ]  0 0]
+[<~!!!!"!!!!0!!!"K!!!'"!!!Q0!!%NK!!3-!!"],)!.Y$a"98CO&-)Z[J,bR[
+s83CXs54E<rr<R[p](hTrr<R[s54E<s83CXJ,bR[&-)Z["98CO!.Y$a!"],)
+!!E9$!!%NK!!!Q0!!!'"!!!"K!!!!0!!!!"~>
+ ]
+/TT368Eb00 AddT3T32Char
+T32RsrcEnd
+373 818 M <08>S 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1346 m 1936 494 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 920 m 520 920 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1346 m 1953 1346 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1346 m 1920 1346 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.105 0 scol F1S2D Ji 
+1977 1358 M <05060101>[15 25 25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1204 m 1953 1204 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1204 m 1920 1204 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.105 0 scol 1977 1216 M <05040101>[15 25 25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1062 m 1953 1062 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 1062 m 1920 1062 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.105 0 scol 1977 1074 M <05030101>[15 25 25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 920 m 1953 920 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 920 m 1920 920 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.105 0 scol 1976 932 M <01>S 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 778 m 1953 778 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 778 m 1920 778 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.105 0 scol 1977 790 M <030101>[25 25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 636 m 1953 636 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 636 m 1920 636 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.105 0 scol 1977 648 M <040101>[25 25  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 494 m 1953 494 l S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+1936 494 m 1920 494 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0.105 0 scol 1977 506 M <060101>[25 25  0]xS 
+F3S2D Ji 
+2135 1053 M <01>S 
+2135 1023 M <02>S 
+2135 998 M <03>S 
+2135 980 M <02>S 
+2135 955 M <04>S 
+2135 915 M <05>S 
+2135 890 M <06>S 
+2135 875 M <05>S 
+2135 850 M <03>S 
+2135 832 M <07>S 
+1026 VM?
+T32RsrcBegin
+
+9
+/B [33 0 -32 -31 0 -3 ] 
+/B [32 28 true [1 0 0 1 32 31 ]  0 0]
+[<~!!!PF#N.i9&,:YL+8l0:5QCc_J,fQJJ,f:mrZC&_r"%^Mp^b.^p]nSVp]nSV
+p]nSVp]nSVp]nSVp]nSVp]nSVp]nSVp]nSVp]nSVp]nSVp]nSVs8W-!s8W-!
+s8W-!s8W-!s8W-!s8W-!~>
+ ]
+/TT368Eb00 AddT3T32Char
+T32RsrcEnd
+2135 819 M <09>S 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 494 m 1936 494 l 1936 1346 l 520 1346 l CP
+S
+GSE
+: N 
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+520 427 M 1019 427 I 1019 472 I 769 472 I 520 472 I C 
+eoclip /DeviceGray dup setcolorspace /colspABC exch def
+: : N 518 425 503 49 irp C 
+0 0 scol O ; 503 1 1 0 503 49 518 425 F F 3 [ 0 ] F 
+X
+1 0 Y
+_>j~> Z
+; ; /DeviceGray dup setcolorspace /colspABC exch def
+0 0 scol 30789 VM?
+/TT368Fb00
+[39 0 0 0 0 0 ] 
+ 256 array 0 1 255 {1 index exch /.notdef put} for 
+[0 0 0 0 ] 
+[1 39 div 0 0 -1 39 div 0 0 ]
+/__TT368Fb00
+GreNewFont
+T32RsrcBegin
+
+1
+/A [26 0 1 -28 26 0 ] 
+/A [25 28 true [1 0 0 1 -1 28 ]  0 0]
+[<~!'UA_!'UA_!'UA_!-\DC!-\DC!;D!D!98S0!98S0!PuPO!PuPO"2Wmq"+];0
+"+];0#Cu:D#68]C#68]C&-)D)&-)D)+926=)uprY)uprY2ujEg2ujEg2ujEg
+Du^+CDu^+Cn,N]DhuEk0~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+2
+/l [9 0 3 -28 6 0 ] 
+/l [3 28 true [1 0 0 1 -3 28 ]  0 0]
+[<~i8EPOi8EPOi8EPOi8EPOi8EPOi8EPOi8EPO~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+3
+/p [22 0 3 -21 21 8 ] 
+/p [18 29 true [1 0 0 1 -3 21 ]  0 0]
+[<~j7!'3quH3b!<+&?p]l?="+]kCJD^IDhuUXO!PmUo^u,7/huUXO!Pn1,JFEYk
+p]l?K*ru??!:Tgcj7!',!!(pW!8mhWhuEc8!!(pW!8mhWhuE`~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+4
+/h [22 0 3 -28 19 0 ] 
+/h [16 28 true [1 0 0 1 -3 28 ]  0 0]
+[<~huM[8huM[8huM[8huMg,n,34br#YVDn-@kVi!80Fi!80Fi!80Fi!80Fi!80F
+i!80Fi!80F~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+5
+/a [22 0 2 -21 20 0 ] 
+/a [18 21 true [1 0 0 1 -2 21 ]  0 0]
+[<~#P\9@rW#1_!-f$)n-=L%"+U@RJ,f\%!"XS^s*u3kJ3WXUHinog"+];3JD^Z_
+i"(A55Ce7\J3WXU&&H$~>
+ ]
+/TT368Fb00 AddT3T32Char
+T32RsrcEnd
+F /F4 0 /0 F /TT368Fb00 mF 
+/F4S27 F4 [39.063 0 0 -39.063 0 0 ] mFS
+F4S27 Ji 
+649 460 M <0102030405>[26 9 22 22  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+531 447 m 621 447 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+573 436 m 585 447 l 573 459 l 562 447 l 573 436 l AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+1 0.0039 0.0039 SC
+NP
+573 436 m 585 447 l 573 459 l 562 447 l 573 436 l S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0 0 scol 2273 VM?
+T32RsrcBegin
+
+6
+/B [26 0 3 -28 24 0 ] 
+/B [21 28 true [1 0 0 1 -3 28 ]  0 0]
+[<~s8E#us+(.L^u,=QhuM]n!-$irE8U_8huI`S!-$iri8=^Qs8RWLs1n[7i8=Y*
+huI`S!-mE%38acrhuGap!'&m:Gi/R@huW?Is5<qW_#OB6~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+7
+/e [22 0 2 -21 20 0 ] 
+/e [18 21 true [1 0 0 1 -2 21 ]  0 0]
+[<~"7Q:$qu@i<!'CblGR&b<"+Xb[^u,7/s8Tn7s1n[7^u,1mhuEc8!!)Kg!,qtS
+GQWI[%tGc%!"]&/"8Di~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+8
+/t [11 0 0 -28 10 0 ] 
+/t [10 28 true [1 0 0 1 0 28 ]  0 0]
+[<~"98i1)uprY)uprY*!$#Ss1nZM)uprY)uprY)uprY)uprY)uprY)uprY)uprY
+*WR:t&&8Fc~>
+ ]
+/TT368Fb00 AddT3T32Char
+T32RsrcEnd
+899 460 M <06070805>[26 22 11  0]xS 
+30000 VM?
+Pscript_WinNT_Compat begin /$x mysetup def end
+Pscript_WinNT_Incr dup /suspend get exec
+Pscript_WinNT_Compat dup /initialize get exec
+%%BeginDocument: Pscript_Win_PassThrough
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+781 447 m 871 447 l S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+837 447 m 837 454 832 459 825 459 c 819 459 814 454 814 447 c 814 441 819 436 825 436 c 832 436 837 441 837 447 c CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 1 SC
+NP
+837 447 m 837 454 832 459 825 459 c 819 459 814 454 814 447 c 814 441 819 436 825 436 c 832 436 837 441 837 447 c CP
+S
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+520 427 m 1019 427 l 1019 472 l 520 472 l CP
+S
+GSE
+0 GpPBeg
+1 1 1 SC
+NP
+590 1165 m 1082 1165 l 1082 1303 l 590 1303 l CP
+AF
+GSE
+0 0 10 3.2253 [] 0 1 GpPBeg
+0.0039 0.0039 0.0039 SC
+NP
+590 1165 m 1082 1165 l 1082 1303 l 590 1303 l CP
+S
+GSE
+
+%%EndDocument
+
+Pscript_WinNT_Compat dup /suspend get exec
+Pscript_WinNT_Incr dup /resume get exec
+/DeviceGray dup setcolorspace /colspABC exch def
+0 0 scol 9093 VM?
+T32RsrcBegin
+
+9
+/Z [24 0 1 -28 23 0 ] 
+/Z [22 28 true [1 0 0 1 -1 28 ]  0 0]
+[<~5QCLCs7ehYp](;=!!)Kg!T3qY^]4Ie!!e#S%fcSN!!!u=!&srYGQ7a5!!2!X
+!Pe[;J,fh)!"T&0*WQ0[!!"tY!-eJDn,NIgs8;osr;Zfp~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+10
+/o [22 0 2 -21 20 0 ] 
+/o [18 21 true [1 0 0 1 -2 21 ]  0 0]
+[<~"7Q:$qu@i<!'VJ)GR&b<"+]kC^u,7/huUXO!PmUo^u,7/huUXO!Pn1,^i0C+
+GR&a_*rmD^!"\u-"7Q9~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+11
+/m [33 0 3 -21 30 0 ] 
+/m [27 21 true [1 0 0 1 -3 21 ]  0 0]
+[<~j7#85kP5(-n,<:%r'/*7p`BOpn.,NWi!obFi!obFi!obFi!obFi!obFi!obF
+i!obFi!obFi!obFi!obFi!obFi!obFi!obFi!obFi!obF~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+12
+/colon [11 0 3 -21 6 0 ] 
+/colon [3 21 true [1 0 0 1 -3 21 ]  0 0]
+[<~i8EMnzzz!!(s8hu~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+13
+/space [11 0 0 0 1 1 ] 
+/space [1 1 true [1 0 0 1 0 0 ]  0 0]
+[<~!!~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+14
+/f [12 0 1 -28 12 0 ] 
+/f [11 28 true [1 0 0 1 -1 28 ]  0 0]
+[<~#N--N+5e1?)uprY*!$#Ss1nZM)uprY)uprY)uprY)uprY)uprY)uprY)uprY
+)uprY)uprY~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+15
+/u [22 0 3 -21 19 0 ] 
+/u [16 21 true [1 0 0 1 -3 21 ]  0 0]
+[<~i!80Fi!80Fi!80Fi!80Fi!80Fi!80Fi!80Fi!80Nn/lm>J+l1j&'"~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+16
+/s [19 0 1 -21 18 0 ] 
+/s [17 21 true [1 0 0 1 -1 21 ]  0 0]
+[<~&)[FPquD6G!-fObi"#hG#6<Z^!;HNoIt.NKp])E8!!E6$!'bu6#Ct_7JD^N[
+E!Lo@%fein!$D+=#Oh]~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+17
+/ampersand [26 0 2 -28 25 0 ] 
+/ampersand [23 28 true [1 0 0 1 -2 28 ]  0 0]
+[<~!VcX"rW!K/!"TS?*X@38"+V?nJ/eZA%L2tE*rlQF!!Dur#N,RmhuFkg!'GKK
+GW[tT*-gBOnDFiHi!8c0"5rYNi-5LrHlr,Js#ptk*!>[9~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+18
+/d [22 0 1 -28 19 0 ] 
+/d [18 28 true [1 0 0 1 -1 28 ]  0 0]
+[<~!!0k8!Pe[9^]4DN!!0k8!Pe[9^]X,B&,j9cs1g`=^j$+"E!*mp"2Ngq^u,7/
+huUXO!PmUo^u,7/huUW4"2JjX^j$+"4s.Q^s1f0D^]X,B~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+19
+/r [13 0 3 -21 13 0 ] 
+/r [10 21 true [1 0 0 1 -3 21 ]  0 0]
+[<~kJ6Q%s+'kEn,VqXhuM[8huM[8huM[8huM[8huM[8huM[8huM[8huE~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+20
+/g [22 0 1 -21 19 8 ] 
+/g [18 29 true [1 0 0 1 -1 21 ]  0 0]
+[<~"7a/;q7n*P^cijUGR)$'"2JjX^u,7/huUXO!PmUo^u,7/huUXO!PiXV^i0Ck
+GR)#J+2Auu^^pCZ"7a/,!PmUo^u,<Fn-=Jk%fh+Z!$D+=#Oh]~>
+ ]
+/TT368Fb00 AddT3T32Char
+T32RsrcEnd
+597 1200 M <090A0A0B0C0D02070E080D0B0A0F10070D110D12130514>[24 22 22 33 11 11 9 22 12 11 11 33 22 22 19 22 11 26 11 22 13 22  0]xS 
+2273 VM?
+T32RsrcBegin
+
+21
+/P [26 0 3 -28 24 0 ] 
+/P [21 28 true [1 0 0 1 -3 28 ]  0 0]
+[<~s8N*!s1n[7i8=Y*huI`S!-mE%38acrhuGap!'&m:Gi/R@huW?Is5<qW_#OB6
+huEc8!!(pW!8mhWhuEc8!!(pW!8mhWhuEc8!!(pW!8mhW~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+22
+/n [22 0 3 -21 19 0 ] 
+/n [16 21 true [1 0 0 1 -3 21 ]  0 0]
+[<~j7)O8s8Mp;p^cj!i!80Fi!80Fi!80Fi!80Fi!80Fi!80Fi!80Fi!0~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+23
+/i [9 0 3 -28 6 0 ] 
+/i [3 28 true [1 0 0 1 -3 28 ]  0 0]
+[<~i8EMn!!!#Wi8EPOi8EPOi8EPOi8EPOi8EPO~>
+ ]
+/TT368Fb00 AddT3T32Char
+T32RsrcEnd
+597 1245 M <1505160C0D0B17121202070D0B0A0F10070D110D12130514>[26 22 22 11 11 33 9 22 22 9 22 11 33 22 22 19 22 11 26 11 22 13 22  0]xS 
+2273 VM?
+T32RsrcBegin
+
+24
+/C [28 0 2 -28 26 0 ] 
+/C [24 28 true [1 0 0 1 -2 28 ]  0 0]
+[<~!.OtNs1em>n.1'E*WURM!'E4@*cM)hDu^15!!(pW!8mhWhuEc8!!(pW!8mhW
+huEc8!!$s<"E4>GDu^D.!"M*k*Zb;D%tOE[s6p-jhuJ6,~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+25
+/x [18 0 0 -21 19 0 ] 
+/x [19 21 true [1 0 0 1 0 21 ]  0 0]
+[<~n,^=L"+W?9J34>B*Y&/[*WQ^5!!g"6"7Q9kn,NLI!!2!X"7Q9qp](O]!"KtK
+*Zb;D%feQo!-ea!n,pH~>
+ ]
+/TT368Fb00 AddT3T32Char
+
+26
+/M [33 0 4 -28 29 0 ] 
+/M [25 28 true [1 0 0 1 -4 28 ]  0 0]
+[<~p](hTqu@ghqu@ghqu@ghrW#05mJo>!mJo>!mJo>!k5]RRk5]RRk5]RRj+-0?
+j+-0?j+-0?iPEE^iPEE^iPEE^i8]H?i8]H?i8]H?i9,`Ci-,9Ri-,9Ri-,9R
+i'%6ni'%6ni'%6ni#DiL~>
+ ]
+/TT368Fb00 AddT3T32Char
+T32RsrcEnd
+597 1289 M <180A16080719080D1A07160F0C0D13171404080D0B0A0F1007>[28 22 22 11 22 18 11 11 33 22 22 22 11 11 13 9 22 22 11 11 33 22 22 19  0]xS 
+LH
+(%%[Page: 1]%%) = 
+%%PageTrailer
+
+%%Trailer
+%%BoundingBox: 18 23 577 819
+%%DocumentNeededResources: 
+%%DocumentSuppliedResources: 
+%%+ procset Pscript_WinNT_ErrorHandler 5.0 0
+%%+ procset Pscript_FatalError 5.0 0
+%%+ procset Pscript_Win_Basic 5.0 0
+%%+ procset Pscript_Win_Utils_L2 5.0 0
+%%+ procset Pscript_WinNT_Compat 5.0 0
+%%+ procset Pscript_T3Hdr 5.0 0
+%%+ procset Pscript_Text 5.0 0
+%%+ procset Pscript_Win_GdiObject 5.0 0
+%%+ procset Pscript_Win_GdiObject_L2 5.0 0
+%%+ procset Pscript_Win_Dib_L2 5.0 0
+Pscript_WinNT_Incr dup /terminate get exec
+ehsave restore
+%%Pages: 1
+(%%[LastPage]%%) = 
+%%EOF
+

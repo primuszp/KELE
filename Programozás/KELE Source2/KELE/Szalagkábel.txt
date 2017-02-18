@@ -1,0 +1,22 @@
+Szalagkábel bekötések:
+
+Motor:
+Barna   -  Step-
+Piros   -  Step+
+Narancs -  Dir-
+Sárga   -  Dir+
+
+Inclinometer:
+Lila    - +12V
+Szürke  - Incl. X
+Fehér   - Incl. Y
+Fekete  - Incl. GND
+
+Kocsi:
+1+2     - +12V
+3       - +5V
+4       - TX
+5       - OptoA
+6       - OptoB
+7+8     - Laser GND
+9+10    - GND

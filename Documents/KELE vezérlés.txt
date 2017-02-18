@@ -1,0 +1,25 @@
+KELE felépítése (modulok):
+- Mérõgerenda.
+  Sín 3,00 m hosszú. Két párhuzamos tartó között fut a kocsi, amit csavarorsó hajt meg.
+  Egyik végén motor, akkumulátor (24 V), motorvezérlõ egység.
+  A motorvezérlõ és a fõ vezérlõ között rádiós kapcsolat. Az adás egyirányú, két csatornán folyik (egyiken STEP, másikon DIR).
+  A kocsi futópálya mindkét végén 1-1 optokapu van. Ezeket túlfutás esetén a kocsin lévõ nyelv zárja, ez automatikusan leállítja a motort. (Enabled off.)
+  A kocsi két végén is van 1-1 optokapu. Ezek jelölik a normál viszonyok közötti START és END állást. Ezeket a gerendán lévõ nyelvek zárják el.
+  Gerenda motor felõli végén 3 kapcsoló van.
+    1: Manuál kapcsoló. Ha be van nyomva, elektronikus motorléptetés letilt és iránygombok engedélyez.
+    2: <-- Kocsi elõre nyomógomb. Kocsi vezérlõtõl el halad, amíg nyomva tartom.
+    3: --> Kocsi hátra nyomógomb. Kocsi vezérlõ felé halad, amíg nyomva tartom.
+- Mozgó kocsi.
+    - Lézerszenzor.
+      - Soros (RS232) adását MAX 232 IC konvertálja 0-5 V-ra.
+      - A TTL jelet a PIC egyik bemeneti lába kapja meg, amin keresztül szoftveres soros port értelmezi. (Fix 9600 baud rate.)
+      - 1 mérés 2 Byte-on jön. 1 Word tárolja az utolsó mérést.
+    - Dõlésmérõ.
+      - Analóg (4-20 mA) jelet ad ki két csatornán (X, Y tengely).
+      - Az áramerõsséget egy 220 Ohm elennállás kapj meg. Az ellenálláson esõ feszültséget (0-5 V) mérem.
+      - A 0-5 V feszültséget a PIC egyik analóg bemeneti lába kapja meg, amit A/D konverter értelmez.
+      - A dõlésmérõ alaphelyzetben nem kap tápot, és ki van kapcsolva az A/D konverzió is.
+      - Ha soros porton 'I' parancs jön a PIC-nek, akkor kap tápot.
+    - KELE fõ vezérlõ egység (PIC).
+      - UART periférián kommunikál a Bluetooth egységgel.
+    - 12 V akkumulátor. 5.0 V stabil táp áramkör (PIC). 3.3 V stabil táp áramkör (Bluetooth egység).
