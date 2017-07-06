@@ -1,0 +1,9 @@
+On the Arduino UNO, there are three such ports:
+
+    Digital Pins D0-D07 - Port D - PCINT2
+    Digital Pins D8-D13 - Port B - PCINT0
+     Analog Pins A0-A5  - Port C - PCINT1
+	 
+	 
+https://github.com/EnviroDIY/Arduino-SDI-12/issues/8
+http://platformio.org/lib/show/725/PinChangeInterrupt/

@@ -1,0 +1,13 @@
+﻿Arduino
+Input Voltage (recommended) 	7-12V
+Input Voltage (limit) 			6-20V
+
+ODSL 8/D
+Input Voltage					10-30V
+
+NEMA 23 Stepper Motor
+
+Küble Inclinometer
+Input Voltage					10-30V
+
+0,6 inch
