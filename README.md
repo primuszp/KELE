@@ -2,9 +2,13 @@
 
 **English summary:** KELE is an archived hardware and software project for a road or track cross-section scanning device. The repository contains Arduino sketches for sensors and motion-control experiments, a C# Windows Forms desktop application for serial communication and measurement handling, plus mechanical, wiring, PCB, photo and video documentation.
 
+**Demo video:** [KELE prototype in operation](https://www.youtube.com/watch?v=7qt-DjLZIYU)
+
 ## Áttekintés
 
 A KELE projekt egy keresztmetszeti egyenetlenség letapogató eszköz dokumentációja és forráskód-gyűjteménye. A rendszer egy mérőgerendára épített mozgó kocsival dolgozik: a kocsi lézeres távolságmérővel és dőlésmérővel mér, a mozgást léptetőmotoros hajtás végzi, az adatok pedig soros/Bluetooth kapcsolaton keresztül jutnak a vezérlő vagy kiértékelő szoftverhez.
+
+A prototípust a Soproni Egyetem Erdőmérnöki Kar Erdőfeltárási Kutatócsoportja készítette. Közreműködők: Markó Gergely, Primusz Péter és Péterfalvi József.
 
 A repository nem egyetlen modern, készre csomagolt alkalmazás, hanem egy fejlesztési archívum: tartalmaz kísérleti Arduino kódokat, C# desktop alkalmazásokat, hardverrajzokat, bekötési jegyzeteket, mérési fájlokat, fotókat és videót is.
 
