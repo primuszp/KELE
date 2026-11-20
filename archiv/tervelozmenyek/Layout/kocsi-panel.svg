@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220mm" height="158mm" viewBox="0 0 220 158">
+<title>KELE kocsi és Rev A.3 hordozópanel – felülnézeti illesztés</title>
+<rect width="220" height="158" fill="white"/>
+<g transform="translate(10 24)" stroke-width=".5">
+<rect width="200" height="100" fill="none" stroke="#8045a0" stroke-dasharray="2 1"/><path d="M42 0 H158 V20.5 H200 V79.5 H158 V100 H42 V79.5 H0 V20.5 H42 Z" fill="#e0e7ed" stroke="#344550"/>
+<g transform="translate(44.2 2.5)" fill="none" stroke="#6d7882">
+<rect width="111.3" height="95"/>
+<path d="M21 0 V17 H0 M90.3 0 V17 H111.3 M36.15 95 V79 H75.15 V95"/>
+<g fill="white"><circle cx="11.3" cy="10.5" r="2"/><circle cx="100.8" cy="10.5" r="2"/><circle cx="6.3" cy="87.5" r="2"/><circle cx="105.3" cy="87.5" r="2"/><circle cx="45.65" cy="87.5" r="2"/><circle cx="65.65" cy="87.5" r="2"/><circle cx="48.05" cy="25" r="2"/><circle cx="72.05" cy="25" r="2"/><circle cx="36.3" cy="25" r="7.5"/></g>
+<g stroke="#9e651d"><rect x="28.55" y="17.5" width="48" height="15"/><rect x="48.25" y="21.3" width="7.4" height="7.4"/><circle cx="63.95" cy="25" r="3"/></g></g>
+<g transform="translate(30.5 -10)" stroke="#006b71"><rect width="139" height="120" fill="#3eafa3" fill-opacity=".10" stroke-width=".8" stroke-dasharray="3 1"/><g fill="white"><circle cx="7" cy="84" r="1.6"/><circle cx="127" cy="84" r="1.6"/><circle cx="7" cy="114" r="1.6"/><circle cx="127" cy="114" r="1.6"/></g></g></g>
+<g font-family="sans-serif" fill="#23313d" font-size="4"><text x="10" y="8" font-weight="bold">KELE • A Rev A.3 hordozópanel túlnyúlása a lemezen</text><text x="10" y="141">Szürke: DWG Kontur és Perem • okker: Leuz ODSL • zöld: NYÁK és furatai</text><text x="10" y="148">Lila szaggatott keret: feltételezett 200 × 100 mm-es felső lemez. Alatta a dőlésmérő.</text><text x="10" y="155">1:1 (100%). Oldalsó túlnyúlás tilos. A megengedett beépítési magasság még tisztázandó.</text></g></svg>

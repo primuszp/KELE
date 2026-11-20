@@ -279,3 +279,12 @@ $RECYCLE.BIN/
 
 # Windows shortcuts
 *.lnk
+# Preserved contents of the historical Windows projects (including shipped binaries and samples)
+!/archiv/prototipus/Programozás/**
+
+# Local CAD and routing sessions
+/acad.err
+/logs/
+/elektronika/kicad/*.kicad_prl
+/elektronika/kicad/~*.lck
+/elektronika/kicad/*-backups/

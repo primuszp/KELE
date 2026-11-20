@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 445" width="790" height="445">
+<title>A kocsi érzékelői és a két kábel útja a hordozópanelig</title>
+<rect width="790" height="445" fill="white"/>
+<g font-family="sans-serif" fill="#183441">
+<text x="22" y="32" font-size="22">KELE • Az érzékelők helye és kábelútja</text>
+<rect x="120" y="54" width="642" height="115" rx="7" fill="#e5f4f0" stroke="#36756b"/>
+<text x="140" y="80" font-size="17">Doboz az ezüst platformon • C.1 egypaneles vezérlő</text>
+<text x="160" y="117">J1  Leuze → MAX3232 → UART1</text><text x="455" y="117">J2  Kübler → 180 Ω tengelyenként → ADC</text>
+<path d="M25 187H320 M390 187H763" stroke="#929ca3" stroke-width="12"/>
+<text x="425" y="215">Ezüst platform • közös kábelnyílás</text>
+<rect x="469" y="249" width="260" height="46" rx="5" fill="#fff0c9"/><text x="489" y="277">Dőlésmérő az alváz tetején</text>
+<path d="M25 307H256 M289 307H763" stroke="#808c93" stroke-width="10"/>
+<text x="385" y="337">Kocsialváz • átvezetés a lézer kábelének</text>
+<rect x="40" y="350" width="199" height="46" rx="5" fill="#e3eff9"/><text x="57" y="378">Lézer az alváz alján</text>
+<path d="M239 373H273V269Q273 256 286 248L341 214V174L284 151V127" fill="none" stroke="#286a9d" stroke-width="4"/>
+<path d="M469 272H394Q365 272 365 246V172L490 150V127" fill="none" stroke="#a26917" stroke-width="4"/>
+<text x="24" y="429" font-size="14">Elvi metszet. A színek a két kábelköteget jelölik. A nyílások helye és mérete bemérendő.</text>
+</g></svg>

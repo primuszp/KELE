@@ -1,0 +1,6 @@
+(footprint "TP1" (version 20221018) (generator pcbnew) (layer "F.Cu") 
+    
+    (fp_text reference "REF**" (at 0 -2.5) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+    (fp_text value "TILT FAULT" (at 0 2.5) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.13))))
+    (pad "1" smd rect (at 0 0) (size 1.5 1.5) (layers "F.Cu" "F.Mask") )
+  )
