@@ -1,7 +1,7 @@
 (footprint "U3" (version 20221018) (generator pcbnew) (layer "F.Cu") 
     
     (fp_text reference "REF**" (at 0 -2.3) (layer "F.SilkS") (effects (font (size 0.9 0.9) (thickness 0.15))))
-    (fp_text value "SN74HCT125D" (at 0 2) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.13))))
+    (fp_text value "MC74VHCT125ADR2G" (at 0 2) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.13))))
     (fp_rect (start -1.950 -4.325) (end 1.950 4.325) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab"))
     (fp_rect (start -3.725 -4.575) (end 3.725 4.575) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
     (fp_circle (center -2.7 -4.630) (end -2.550 -4.630) (stroke (width 0.15) (type solid)) (fill solid) (layer "F.SilkS"))
@@ -19,4 +19,5 @@
     (pad "12" smd rect (at 2.7 -1.27) (size 1.55 0.6) (layers "F.Cu" "F.Paste" "F.Mask") )
     (pad "13" smd rect (at 2.7 -2.54) (size 1.55 0.6) (layers "F.Cu" "F.Paste" "F.Mask") )
     (pad "14" smd rect (at 2.7 -3.81) (size 1.55 0.6) (layers "F.Cu" "F.Paste" "F.Mask") )
-  )
+    (model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-14_3.9x8.7mm_P1.27mm.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

@@ -29,9 +29,11 @@ A KiCad-kapcsolásból kiolvasott 72 villamos pozíció azonos érték szerint c
 | TP1 | 1 | TILT FAULT |
 | U1 | 1 | MAX3232ESE+ |
 | U2 | 1 | MB85RC256V |
-| U3 | 1 | SN74HCT125D |
+| U3 | 1 | MC74VHCT125ADR2G |
 | U4 | 1 | ADG7421FBCPZ-RL7 |
 | U5 | 1 | ATmega1284P-PU |
 | Y1 | 1 | 16 MHz CSTLS16M0X53-B0 |
 
 **Beszerzési részletek.** J1–J3 Phoenix Contact 1803442, J7 1803468. U2 kivitele MB85RC256VPNF-G-JNERE1. U5-höz a 15,24 mm sortávú DIP-40 foglalat külön szerelési tétel. A két 180 Ω-os sönt egyenként kilenc 180 Ω, 0,1%, legalább 1 W-os, 2512 méretű ellenállásból áll. A lézer és a dőlésmérő, a HM-10 modul és adaptere, a motor és meghajtó, a tápegységek, a védőkör, a dugók, a kábelkötegek és a doboz külön rendszeralkatrészek.
+
+A külön építendő [P1 panel alkatrészjegyzéke](tap-radio/README.md) és a [rendszer táp- és kábeljegyzéke](../docs/akkumulator-es-kabelkoteg.md) tartalmazza a helyi 5 V-os és 3,3 V-os fokozatot, a 24 V-os telepet és a gerendavégi ágvédelmeket.

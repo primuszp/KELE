@@ -5,4 +5,5 @@
     (fp_rect (start -1 -0.625) (end 1 0.625) (stroke (width 0.12) (type default)) (fill none) (layer "F.Fab"))
     (pad "1" smd rect (at -0.95 0) (size 1.1 1.2) (layers "F.Cu" "F.Paste" "F.Mask") )
     (pad "2" smd rect (at 0.95 0) (size 1.1 1.2) (layers "F.Cu" "F.Paste" "F.Mask") )
-  )
+    (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

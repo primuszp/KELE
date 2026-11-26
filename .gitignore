@@ -285,6 +285,9 @@ $RECYCLE.BIN/
 # Local CAD and routing sessions
 /acad.err
 /logs/
-/elektronika/kicad/*.kicad_prl
-/elektronika/kicad/~*.lck
-/elektronika/kicad/*-backups/
+/elektronika/*/*.kicad_prl
+/elektronika/*/~*.lck
+/elektronika/*/*-backups/
+/mechanika/kocsi-3d/*.kicad_prl
+/mechanika/kocsi-3d/~*.lck
+/mechanika/kocsi-3d/*-backups/

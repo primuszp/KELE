@@ -8,7 +8,7 @@
 | U5 ATmega1284P-PU | [Mikrovezérlő](atmega1284p.pdf) · [Lábkiosztás](atmega1284p-labkiosztas.pdf) |
 | U1 MAX3232ESE+ | [RS-232 adó-vevő](max3232.pdf) |
 | U2 MB85RC256V | [I²C FRAM](mb85rc256v.pdf) |
-| U3 SN74HCT125D | [Logikai puffer](sn74hct125.pdf) |
+| U3 MC74VHCT125ADR2G | [5 V-os puffer, kikapcsolt tápnál is védett bemenetekkel](https://www.onsemi.com/download/data-sheet/pdf/mc74vhct125a-d.pdf) |
 | U4 ADG7421F | [Gyártói adatlap a túlfeszültség ellen védett analóg kapcsolóhoz](https://www.analog.com/media/en/technical-documentation/data-sheets/adg7421f.pdf) |
 | HM-10 | [A kiválasztott modulcsalád V303 dokumentációja](hm-10-v303.pdf) |
 | J1–J3, J7 és a tüskesorok | [Phoenix 1803442](https://www.phoenixcontact.com/en-us/products/pcb-header-mcv-15-4-g-381-1803442?type=pdf) · [Phoenix 1803468](https://www.phoenixcontact.com/en-de/products/pcb-header-mcv-15-6-g-381-1803468?type=pdf) · [Samtec TSW](https://suddendocs.samtec.com/catalog_english/tsw_th.pdf) |
