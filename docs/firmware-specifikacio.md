@@ -58,7 +58,7 @@ A K1 bontása, a túlfutás és a vészleállító a hardveres védőkörben til
 
 A HOME nyitóérintkező: nyitott érintkező és szakadt ér egyformán magas szintet ad. Az S5 és az S2 görgője 42 mm-re van egymástól, ezért a gyors közelítés sebessége csak akkora lehet, amelynél a teljes megállási út a kapcsolási úttal és tartalékkal együtt jóval 42 mm alatt marad.
 
-1. Ha induláskor a HOME magas, a kocsi lassan jobbra indul, legfeljebb `HOME_RELEASE_MAX` = 60 mm-t. Ha a jel nem vált alacsonyra, `FAULT: HOME_OPEN` (szakadás vagy beragadt rámpa).
+1. Ha induláskor a HOME magas, a kocsi lassan jobbra indul, legfeljebb `HOME_RELEASE_MAX` = 60 mm-t. Ennek nagyobbnak kell lennie annál a hossznál, amelyen a kocsi rámpája az S5-öt nyitva tartja (a bal ütközőtől mérve), különben a bal szélen álló kocsi téves hibát kap; a gépen mérendő és szükség szerint növelendő. Ha a jel nem vált alacsonyra, `FAULT: HOME_OPEN` (szakadás vagy beragadt rámpa).
 2. Gyors közelítés balra `V_HOME_FAST` sebességgel, lépéskorlát: gerendahossz + 100 mm. Magas élnél lassítás és megállás.
 3. Elhagyás jobbra, amíg a jel alacsony nem lesz, plusz 3 mm.
 4. Lassú közelítés `V_HOME_SLOW` sebességgel; az él pillanatában a lépésszámláló értéke lesz a nullpont.
@@ -73,9 +73,32 @@ A HOME nyitóérintkező: nyitott érintkező és szakadt ér egyformán magas s
 4. Lézer: a 27 ms alatt beérkezett érvényes értékek mediánja (5 ms-onként frissül, kb. 5 érték). Legalább 3 érvényes érték kell.
 5. A teljes ablak legfeljebb `T_WINDOW` = 50 ms; a lézer és az ADC középidejének eltérése a rekordba kerül.
 
-**ADC-számítás.** `U = code · 4,096 V / 1024`, azaz `code = 250 · U` (U voltban). A dőlés tengelyenként `szög = k · (code − code_0)`, a névleges `k = 0,125°/kód`, `code_0 = 540`. A sávrés-csatorna névleges kódja 1,1 V-nál kb. 275; ha a hosszabb idejű átlag ettől a gyári sávrés-tűrésen túl tér el, vagy hirtelen változik, az AREF hibás (`AREF_FAULT`).
+**ADC-számítás.** `U = code · 4,096 V / 1024`, azaz `code = 250 · U` (U voltban). A dőlés tengelyenként `szög = k · (code − code_0)`, a névleges `k = 2 · TILT_RANGE_DEG / 720` °/kód és `code_0 = 540`; a beépített ±45°-os változatnál `k = 0,125°/kód`, a javasolt ±10°-osnál `k = 0,02778°/kód`. A kalibrált `k` és `code_0` tengelyenként az EEPROM-ban van. A sávrés-csatorna névleges kódja 1,1 V-nál kb. 275; ha a hosszabb idejű átlag ettől a gyári sávrés-tűrésen túl tér el, vagy hirtelen változik, az AREF hibás (`AREF_FAULT`).
 
 **Érvényesség.** Áramtartomány 3,6–21 mA (≈ 162–945 kód), a PC2-n olvasott `TILT_FAULT_N` a teljes ablakban magas, és nincs `AREF_FAULT`. Ha bármelyik feltétel nem teljesül, a pont rekordot kap, de érvénytelen jelzéssel.
+
+## Profilszámítás és dőléskorrekció
+
+A kocsi pontonként nyers adatot és tengelyenként kalibrált szöget naplóz. A profilt a kiértékelő (telefon vagy utófeldolgozás) a teljes menet rekordjaiból számítja, mert a gerenda dőléséhez a menet összes pontja kell.
+
+**Jelölések és előjelek.** `s` a kocsi helye a HOME-tól a gerenda mentén, jobbra pozitív (a rekord 20. bájtja). `d` a kalibrált lézertáv (`d = LASER_D0 + LASER_K · raw · 0,1 mm`), a sínre merőlegesen lefelé mérve. `α` az X tengely szöge: a gerenda hossztengelyének dőlése, pozitív, ha a jobb vég magasabb. `β` az Y tengely szöge: a kocsi billenése a gerenda tengelye körül. A Kübler X tengelyét a gerendával párhuzamosan kell rögzíteni; ha a beépítés ettől eltér, a firmware `TILT_AXIS_SWAP` és `TILT_X_SIGN`/`TILT_Y_SIGN` állandóval igazítja, és ezt a próba rögzíti (jobb vég emelésére X növekedjen).
+
+**Merev gerenda modell.** A menet dőlése az érvényes pontok X szögének átlaga, `ᾱ = átlag(α_i)`; a β-t pontonként használjuk. Az i. pont vízszintes helye és magassága a HOME-pont sínmagasságához képest:
+
+```
+x_i = s_i · cos ᾱ + d_i · sin ᾱ
+z_i = s_i · sin ᾱ − d_i · cos ᾱ · cos β_i + Δh_sín(s_i)
+```
+
+A `d · sin ᾱ` tag nem hanyagolható el: 2°-os dőlésnél és 200 mm-es lézertávnál a pont 7 mm-rel kerül oldalra. A helyenkénti lejtések összegzése (integrálás) helyett az átlag a szenzorzajt √N arányban csökkenti, és nem halmozza fel a gerenda hosszán. Az `α_i − ᾱ` szórása minőségjelző: ha meghaladja a `TILT_SPREAD_MAX` értéket, a gerenda csavarodott, rezgett vagy nem merev, és a menet gyanús.
+
+**Sínkorrekciós táblázat (`Δh_sín`).** A sín egyenetlenségét és a gerenda belógását egyszer, a mérési alátámasztással azonos módon felfektetett gerendán kell felvenni, szintezőműszerrel ellenőrzött sík felület (padló, mérőlap) fölött, 10 mm-es lépésközzel. Az ott számított `z` profilra illesztett egyenes maradéka lesz a `Δh_sín(s)`; a felület síkfekvési hibáját le kell vonni. A táblázat a kalibrációverzióhoz tartozik, és a kiértékelőben tárolódik.
+
+**Dőlésnullpont megfordítással.** A Kübler 0,5°-os abszolút hibája egyenesen a keresztesés hibája (0,5° = 0,87%). Ezért a nullpontot gerendahelyzetben kell meghatározni: ugyanazt a megjelölt szelvényt ugyanazon alátámasztási pontokon kétszer kell megmérni, másodszor a gerendát 180°-kal megfordítva. A valós dőlés előjelet vált, a nullponthiba nem, így a nullpont-korrekció `e = (ᾱ₁ + ᾱ₂) / 2`. Egyenértékű megoldás a gerendára tett, legalább 0,02 mm/m pontosságú precíziós vízmérték melletti vízszintes leolvasás. A meredekséget ismert dőlésű (pl. mérőhasábokkal emelt végű) gerendán kell ellenőrizni.
+
+**Lézer-kalibráció.** A `LASER_D0` (a lézer nullpontja a sínhez képest) és a `LASER_K` (skálatényező) ismert magasságú mérőhasábokon, a használt üzemi távolság két végén mért értékekből számolható. Az üzemi távolság 200 mm alatt maradjon (a Leuze abszolút hibája ott ±1%).
+
+**Ellenőrzés.** A teljes láncot ismert dőlésű síkon és lépcsős próbatesten, oda-vissza menettel kell igazolni. A keresztesés és a lépcsőmagasság eltérése a kalibrációs jegyzőkönyvbe kerül.
 
 ## FRAM-napló, bájtkiosztás
 
@@ -145,6 +168,11 @@ A küldési sorban `STATUS`, `EVENT` és `REJECT` megelőzi a `RECORD`-ot. Élet
 | `T_WINDOW` | 50 ms | |
 | `V_HOME_FAST`, `V_HOME_SLOW` | mérendő | A 42 mm-es S5–S2 távolságon belüli megállás feltétele |
 | `HOME_REPEAT_TOL` | 0,2 mm | |
+| `HOME_RELEASE_MAX` | 60 mm | Nagyobb legyen, mint a rámpa S5-öt nyitva tartó hossza |
+| `TILT_RANGE_DEG` | 45 | A beépített 8.IS40.22121; ±10°-os szenzornál 10 |
+| `TILT_AXIS_SWAP`, `TILT_X_SIGN`, `TILT_Y_SIGN` | 0, +1, +1 | Beépítési próbán rögzítendő |
+| `TILT_SPREAD_MAX` | 0,3° | A pontonkénti X szög szórásának határa egy meneten belül |
+| `LASER_D0`, `LASER_K` | 0 mm, 1,000 | Mérőhasábos kalibrációból |
 | `STEPS_PER_MM` | mérendő | Végleges mikrolépés-beállítással, ismert hosszon |
 | Életjel-határ | 1,0 s | |
 | UART-gyűrű | 2 × 128 bájt | |
@@ -156,4 +184,4 @@ A hibakeretet a [rendszerterv](rendszerterv.md#pontossági-keret) táblázata é
 - Lézerkód csak 200–4000 között érvényes; a 10 perces bemelegedés előtti mérés a 6. állapotbitet kapja.
 - A dőlésmérő gyári abszolút pontossága 0,5°, hődriftje 0,03°/K, ismétlési pontossága 30 perc után kb. 0,09°. Ezért tengelyenkénti nullpont és meredekség az EEPROM-ban, a kalibráció hőmérsékletével együtt; a menet elején és végén ugyanazon a referencián nullpont-ellenőrző mérés (eltérés a záró rekordba), hiánya esetén a 7. állapotbit.
 - A szürke teach-ér véletlen 0 V-ra érése a szenzor nullpontját észrevétlenül átállítja; a menet eleji és végi nullpont-ellenőrzés ezt is felfedi.
-- A dőlésmérő 0,125°/kód lépését a túlmintavétel finomítja; 1 m-es gerendaszakaszon 0,1° dőléshiba kb. 1,7 mm magassághibát okoz.
+- A ±45°-os dőlésmérőnél egy ADC-kód (0,125°) 1 m-en 2,2 mm, a 4 m-es gerenda végén 8,7 mm magasságot jelent. A 256 konverziós túlmintavétel és a menetátlag ezt csökkenti, de a szenzor saját felbontása (≤ 0,1°) határt szab. A ±10°-os változat (8.IS40.21121) 0,028°/kód lépéssel, 0,3° abszolút pontossággal és 0,01°/K hődrifttel ezt kb. négyszeresen javítja; a kapcsolás változatlan, csak a `TILT_RANGE_DEG` és a kalibráció változik.

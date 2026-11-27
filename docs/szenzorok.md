@@ -31,7 +31,7 @@ Az alváz tetején, az ezüst platform alatt rögzített 60 × 30 × 20 mm-es ME
 | --- | --- | --- |
 | Táp | 10–30 V DC, ≤ 20 mA üresjárásban, fordítottpolaritás-védelem | A +24S szenzorágról, F2 után. Árammérleg: 20 mA + 2 × 20 mA. |
 | Kimenet | 4–20 mA, terhelés ≤ 200 Ω tengelyenként | 180 Ω sönt, 20 Ω marad a kábelre. 20 mA-nél 3,60 V, 4,096 V-os AREF mellett 900 kód. |
-| Felbontás | ≤ 0,1° (±45°-os változat) | Az ADC 0,125°/kód lépése ennél alig durvább; a túlmintavétel finomít. |
+| Felbontás | ≤ 0,1° (±45°-os változat), ≤ 0,05° (±10°-os változat) | Az ADC lépése ±45°-nál 0,125°/kód: 1 m-en 2,2 mm, a 4 m-es gerenda végén 8,7 mm magasság. A túlmintavétel és a menetátlag csökkenti, de a mérés legnagyobb hibaforrása marad. |
 | Abszolút pontosság | 0,5° | Gyári állandókkal 1 m-en ±8,7 mm. **Saját nullpont- és meredekségkalibráció kötelező.** |
 | Ismétlési pontosság | ≤ 0,2% a méréstartományra, ≤ 0,1% 30 perc bemelegedés után | A 90°-os tartományra kb. 0,18°, illetve 0,09° (1 m-en kb. 1,6 mm). Mérés csak 30 perc bemelegedés után. |
 | Hőmérsékleti drift | 0,03°/K | 10 K változás 0,3°, 1 m-en 5,2 mm. A menet elején és végén nullpont-ellenőrzés, a menetnyitó rekordban a környezeti hőmérséklet. |
@@ -50,5 +50,9 @@ Az alváz tetején, az ezüst platform alatt rögzített 60 × 30 × 20 mm-es ME
 | +45° | 20 mA | 3,60 V | 900 |
 
 A névleges képlet mindkét tengelyre fokban **0,125 × ADC − 67,5** (rev A, 5 V-os AVCC-referencia mellett 0,15258789 × ADC − 67,5 volt). 3,6 mA alatti (≈ 162 kód) vagy 21 mA feletti (≈ 945 kód) jel hibás. A végleges kalibrációhoz 30 perc bemelegedés után, vízszintes állásban rögzítsd az X és Y nyers nullpontját. Ismert pozitív és negatív szögnél számold külön a két meredekséget az ismert szögkülönbség és a mért kódkülönbség hányadosaként. Tengelyenként a korrigált szög a saját meredekség és a nullponttól vett kódeltérés szorzata. Köztes szöggel, mindkét irányból ellenőrizd a pontosságot, és jegyezd fel a kalibráció hőmérsékletét. A rekord tartalmazza a kalibráció verzióját. A régi 220 Ω-os próbához illesztett állandók kizárólag az archív mérésre érvényesek.
+
+**Javasolt csere: ±10°-os változat (8.IS40.21121).** Útfelületen a gerenda dőlése ±10°-on belül marad, a ±45°-os tartomány nagy része kihasználatlan. A ±10°-os változat ugyanazon a 4–20 mA-es illesztésen 0,028°/kód lépést, ≤ 0,05° felbontást, 0,3° abszolút pontosságot és tipikusan 0,01°/K hődriftet ad. A C.1 kapcsolása változatlan; a firmware-ben `TILT_RANGE_DEG = 10`, a névleges képlet **0,02778 × ADC − 15**, a 3,6 mA-es és 21 mA-es NAMUR-határ −10,5°, illetve +11,25°. A ±10° feletti dőlés túlvezérlés, ilyenkor a pont érvénytelen.
+
+**Tengelyirány és korrekció.** A Kübler X tengelye a gerenda hossztengelyével párhuzamos legyen; jobb vég emelésére az X szög nőjön. A geometriai korrekció képlete, a sínkorrekciós táblázat és a megfordításos nullpont-kalibráció a [firmware-specifikációban](firmware-specifikacio.md#profilszámítás-és-dőléskorrekció) található.
 
 [A két szenzor kábelútja](../mechanika/kocsi-szenzorkabelek.svg)

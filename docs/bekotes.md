@@ -1,6 +1,6 @@
 # C.1 · Bekötés és jelszintek
 
-A sorszámok a panel 1-es padjától indulnak. Az M12 betét számozását a szenzor csatlakozórajza adja meg. A Leuze színei a KELE eredeti kábelének kézzel feljegyzett erei. A kábelt csatlakoztatás előtt érintkezőről érintkezőre ellenőrizni kell. [Kapcsolási rajz](../elektronika/kicad/kele-c1.pdf)
+A sorszámok a panel 1-es padjától indulnak. Az M12 betét számozását a szenzor csatlakozórajza adja meg. A Leuze színei a KELE eredeti kábelének kézzel feljegyzett erei. **A bekötés kizárólag az M12 lábszáma szerint történjen.** A gyári Leuze KB-448 kábel színei mások (1 fehér, 2 barna, 3 zöld, 4 sárga, 5 szürke, 6 rózsaszín, 7 kék, 8 piros): ilyen kábellel a „piros = +24 V” szabály a tápot az RS-485 Tx− érre kötné. A színeket csak folytonosságméréssel szabad a lábszámokhoz rendelni. [Kapcsolási rajz](../elektronika/kicad/kele-c1.pdf)
 
 | Panel | Kábel és funkció érintkezősorrendben | Illesztés |
 | --- | --- | --- |
@@ -9,7 +9,7 @@ A sorszámok a panel 1-es padjától indulnak. Az M12 betét számozását a sze
 | J3 táp | 1 biztosított +24S · 2 közös 0 V · 3 szabályozott +5L · 4 szabályozott +3V3 | A rövid táphám a kocsi P1.J2 csatlakozójáról érkezik. A 24 V a szenzorokhoz, az 5 V a logikához, a 3,3 V a rádióhoz kerül. A motor tápja külön ágon fut. |
 | J5 BLE | 1 +3V3 · 2 GND · 3 modul TX · 4 modul RX · 5 PIO1 | TX és PIO1 → 5 V-os VHCT125A → PD0 és PB3. PD1 → 1 kΩ/2 kΩ osztó → P1 U3, 3,3 V-os LVC puffer → modul RX. A kiosztás a KELE-adapteré. |
 | J7 meghajtó | 1 PUL+ · 2 PUL− · 3 DIR+ · 4 DIR− · 5 ENA+ · 6 ENA− | A páratlan kapcsok a +5D sínen vannak, amelyet az RT1 PTC (100 mA tartóáram) választ el a +5L logikai tápról. PD5, PD6, PD7 MOSFET-en át húzza le a megfelelő negatív kapcsot. Az 5 V-os közös anódos üzem, a bemeneti áram és az ENA polaritása a konkrét meghajtón igazolandó. |
-| J8 üzemi visszajelzések | 1 HOME · 2 GND · 3–4 üres a dugóban · 5 K1 visszajelzés · 6 GND | Potenciálmentes érintkezők, csatlakozóoldalon 2,2 kΩ felhúzással (kb. 2,3 mA érintkezőáram) és BAV99 bilincsdiódával. 4,7 kΩ soros ellenállás és 10 nF szűrés után HOME a PB4/DIP5, K1 a PB2/DIP3 bemeneten. A panel PB1/DIP2 bemenete tartalék. A helyi STOP külön hardveres ágon tiltja a hajtást. |
+| J8 üzemi visszajelzések | 1 HOME · 2 GND · 3–4 üres a dugóban · 5 K1 visszajelzés · 6 GND | Potenciálmentes érintkezők, csatlakozóoldalon 2,2 kΩ felhúzással (kb. 2,3 mA érintkezőáram) és BAV99 bilincsdiódával. 4,7 kΩ soros ellenállás és 10 nF szűrés után HOME a PB4/DIP5, K1 a PB2/DIP3 bemeneten. A panel PB1/DIP2 bemenete tartalék; a J8/3 közvetlenül, bilincsdióda és RC-szűrő nélkül jut rá, ezért külső vezeték csak a HOME-éval azonos védelem beépítése után köthető rá. A helyi STOP külön hardveres ágon tiltja a hajtást. |
 | J9 ISP | 1 MISO · 2 +5L · 3 SCK · 4 MOSI · 5 RESET · 6 GND | A programozó a célpanel 5 V-os szintjéhez igazodik. Egyszerre egy forrás táplálja az 5 V-os sínt. |
 
 J1, J2 és J3 azonos pólusszámú Phoenix Contact csatlakozók. A végleges kábelkötegekhez felirat és egymást kizáró mechanikai kódolás szükséges. A 2 × 3 pólusú ISP-tüskesoron az 1-es érintkezőt kell a programozókábellel egyeztetni. A motor nyolc erének soros vagy párhuzamos kötését a választott fázisáram és a [motoradatlap](../elektronika/adatlapok/23lc064-025-8w-f10.pdf) határozza meg.

@@ -59,6 +59,23 @@ Javaslat rev C-re: hőmérséklet-érzékelő a kocsin (a dőlésmérő hődrift
 | D4 | rendszerterv.md, átvétel | A pontossági cél hiányzik, pedig a lézer határozza meg: abszolút hiba ±1% 200 mm-ig, ±2% 200–400 mm között; ismételhetőség ±0,25%, illetve ±1%. 300 mm-en ez ±6 mm abszolút és ±3 mm ismétlési hiba. | Hibakeret-bekezdés hozzáadva: a lézer–felület távolság lehetőleg 200 mm alatt legyen, és az eszközt ismert lépcsőn kalibrálni kell. |
 | D5 | szenzorok.md | Az ADC kvantálási lépése 0,153°/kód; egyszeri mintával ez durva. | A firmware-specifikáció túlmintavételt ír elő (2 × 128 konverzió, ×16 átlag tárolva). |
 
+## Rendszerszintű jelút-ellenőrzés (2026. november 27.)
+
+A C.1 és a P1 netlistáját lábról lábra vetettük össze a Leuze 4.3. ábrájával, a Kübler csatlakozókiosztásával, az ATmega1284P lábfunkcióival és a rendszer-kapocsrajzzal. A villamos lánc helyes; az alábbi pontok a dokumentációba és a firmware-specifikációba kerültek.
+
+| Jel | Súly | Megállapítás | Rendezés |
+| --- | --- | --- | --- |
+| R1 | Rendben | Leuze: M12/1 +UB → J1/1 (+24S, F2 után), M12/3 GND és M12/5 teach → J1/2 (a kézikönyv szerint a „teach in on GND” az üzemi állapot), M12/6 TxD → MAX3232 R1IN → R1OUT → PD2/RXD1 (DIP16), PD3/TXD1 → T1IN → T1OUT → JP1 → M12/2 RxD. A MAX3232 kondenzátorai a gyártói minimum felettiek, a T2IN földelve. | – |
+| R2 | Fontos | A gyári Leuze KB-448 kábel színkódja (1 fehér … 8 piros) eltér a KELE-kábel feljegyzett színeitől; gyári kábelnél a „piros = +24 V” szabály a tápot az RS-485 Tx− érre kötné. | `bekotes.md`, `akkumulator-es-kabelkoteg.md` és a kapcsolási rajz megjegyzése: bekötés kizárólag lábszám szerint. |
+| R3 | Rendben | Kübler: 1 BN +, 2 WH Y, 3 BU −, 4 BK X, 5 GY teach – egyezik a J2-vel. Tengelyenként 3 × 3 × 180 Ω = 180 Ω sönt (≤ 200 Ω terhelés), 22 mA-nél 3,96 V < 4,096 V AREF. ADG7421F → PA0/PA1 (DIP40/39), FF# → PC2. A föld-eltolás az áramhurkot nem érinti. | – |
+| R4 | Fontos | A ±45°-os IS40 mellett egy ADC-kód 0,125°, ami 1 m-en 2,2 mm, a 4 m-es gerenda végén 8,7 mm magasság; a szenzor abszolút pontossága 0,5°. | A ±10°-os változat (8.IS40.21121) javasolt; `TILT_RANGE_DEG` paraméter, új névleges képlet a `szenzorok.md`-ben. A kapcsolás változatlan. |
+| R5 | Fontos | A dőléskorrekció képlete és kalibrációja nem volt specifikálva; a dőlésmérő nullponthibája egyenesen a keresztesés hibája (0,5° = 0,87%), a `d · sin α` oldaleltolás 2°-nál 200 mm-en 7 mm. | Új fejezet a firmware-specifikációban: merev gerenda modell menetátlagolt α-val, sínkorrekciós táblázat, megfordításos nullpont, mérőhasábos lézerkalibráció, tengely- és előjelállandók. |
+| R6 | Rendben | Hajtás: PD5/OC1A, PD6, PD7 → 100 Ω → 2N7002 (47 kΩ lehúzás, resetkor nincs lépés) → J7 negatív kapcsok; pozitív kapcsok a +5D-n, RT1 0805L010 (Rmax 6 Ω, 60 °C-on kb. 70 mA tartóáram). 270 Ω-os bemenetet feltételezve kb. 13 mA/bemenet, összesen kb. 40 mA. A szalagon nincs föld, a kocsi és a hajtás földje nem kötődik össze. | Az ENA polaritása, a bemeneti áram és az aktív él a meghajtón mérendő (változatlan). |
+| R7 | Közepes | A meghajtó 20 V alatt leállhat; lemerült ólomakkunál, motorterhelés alatt a buszfeszültség ide eshet, ilyenkor lépésvesztés és érvénytelen pozíció lehet. | Az A1 alsó küszöbe a hajtás 20 V-os határához és a kábelesésekhez igazítandó (az akkumulátoros leírás feszültséghatárai szerint). |
+| R8 | Rendben | Védőkör: S1, S2, S3 kényszernyitású NC → SR1 két csatorna → K1 bontja a hajtás betápját; kézi nyugtázás, tükörérintkezős visszaellenőrzés. HOME (S5, NC) és K1 segédérintkező (NO) szakadásnál a biztonságos irányba dől. Lefagyott processzornál az OC1A tovább léptethet, a 250 ms-os watchdog és a túlfutáskapcsolók ezt lefedik. | – |
+| R9 | Közepes | A `HOME_RELEASE_MAX` (60 mm) csak akkor működik, ha nagyobb, mint az a hossz, amelyen a rámpa az S5-öt nyitva tartja; különben a bal szélen álló kocsi indításkor `HOME_OPEN` hibát kap. A K1 bontása után a lejtős gerendán a kocsi tartónyomaték nélkül elgurulhat. | Paraméter-megjegyzés a firmware-specifikációban; a fékutat dőlt gerendával is mérni kell (rendszerterv, integrációs átvétel). |
+| R10 | Kicsi | A PB1 (END) bemenetre a J8/3 bilincsdióda és RC-szűrő nélkül jut. Most nincs bekötve. | `bekotes.md`: külső vezeték csak a HOME-éval azonos védelemmel köthető rá. |
+
 ## Ellenőrzött és rendben lévő pontok
 
 - MAX3232 5 V-on: C1 = 100 nF, C2–C4 = 1 µF (a gyári 0,047/0,33 µF minimumnál nagyobb), T2IN a 0 V-on, a fel nem használt kimenetek nyitva.
