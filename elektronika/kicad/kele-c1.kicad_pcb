@@ -5003,7 +5003,7 @@
 				)
 			)
 		)
-		(property "Value" "0805L010SL"
+		(property "Value" "0805L010YR"
 			(at 0 2.5 0)
 			(layer "F.Fab")
 			(uuid "72320d2a-7f59-4d2b-9809-fc444ecde556")
@@ -10925,6 +10925,12 @@
 				(thickness 0.18)
 			)
 		)
+	)
+	(gr_text "J8 DRY CONTACT ONLY"
+		(at 116 54 0)
+		(layer "F.SilkS")
+		(uuid "825ba457-2308-4d81-9308-68da7f68fd76")
+		(effects (font (size 1 1) (thickness 0.15)))
 	)
 	(gr_text "DRIVE / LIMIT"
 		(at 104 75 0)

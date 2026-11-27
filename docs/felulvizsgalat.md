@@ -11,12 +11,12 @@ A H1–H7 pontokat a KiCad-tervekben átvezettük: a C.1 és a P1 kapcsolási ra
 | H1 | `TILT_FAULT_N` → **PC2 (DIP 24)**. A PB0 a panel bal alsó sarkában, a szalagrés mögött lenne elérhetetlen; a PC2 a lézerablak és a szalagrés közötti átjárónál van. A JTAG-ot biztosítékbittel tiltani kell (`hfuse 0xD1`). |
 | H2 | U6 LM4040AIM3-4.1 (4,096 V, 0,1%) + R38 1 kΩ az AREF-en; FB1 BLM18PG221SN1 ferrit a +5L és az AVCC között, C15 az AVCC oldalán. Az ADC csak külső referenciával használható. |
 | H3 | R15/R17 2,2 kΩ felhúzó és D1/D2 BAV99 a csatlakozó felőli `HOME_IN`/`K1_IN` hálózaton; R39/R40 4,7 kΩ soros ellenállás és C17/C18 10 nF a processzor felőli oldalon. |
-| H4 | RT1 Littelfuse 0805L010SL PTC (100 mA tartóáram) a J7 páratlan kapcsait tápláló új `+5D` sínben. |
+| H4 | RT1 Littelfuse 0805L010YR PTC (100 mA tartóáram) a J7 páratlan kapcsait tápláló új `+5D` sínben. |
 | H5 | R41 100 kΩ (BT_TX → +3V3) és R42 100 kΩ (PIO1 → GND) a C.1-en. |
 | H6 | P1 D2 SMBJ28A TVS a D1 után, a VPROT és a 0V között. |
 | H7 | P1-en a rádió tápja (korábban VRAD) közvetlenül az U2 3,3 V-os kimenetére csatlakozik; a C.1 J5/1 párhuzamos ér maradt. |
 
-Nyitott: a mechanikai 3D-összeállítás (`mechanika/kocsi-3d`) és a `docs/rendszerterv.pdf` még a rev A állapotot mutatja; az új alkatrészek adatlapjait be kell gyűjteni.
+A [mechanikai KiCad-összeállítás](../mechanika/kocsi-3d/README.md) mindkét panel rev B beültetését tartalmazza. A `docs/rendszerterv.pdf` még a rev A állapotot mutatja; az új alkatrészek adatlapjait be kell gyűjteni.
 
 ## Szenzoradatlapok összevetése a rev B tervvel
 

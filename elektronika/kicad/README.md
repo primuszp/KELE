@@ -24,7 +24,7 @@ A 155 × 84 mm-es, kétoldalas panelen a foglalatos ATmega1284P-PU végzi a Sang
 | C14, C15, C16 | Egyenként 100 nF kerámia. C14 a digitális VCC, C15 az AVCC, C16 az AREF helyi kondenzátora. |
 | U6, R38 | Rev B. LM4040AIM3-4.1 (SOT-23, 0,1%) 4,096 V-os sönt-referencia az AREF-en, 1 kΩ előtétellenállással a +5L-ről (kb. 0,9 mA). Az U6 3-as lába szabadon marad. |
 | FB1 | Rev B. BLM18PG221SN1 0603 ferrit a +5L és az AVCC között; C15 az AVCC oldalán. |
-| RT1 | Rev B. Littelfuse 0805L010SL, 100 mA tartóáramú PTC a J7 optobemeneteinek +5D tápjában. |
+| RT1 | Rev B. Littelfuse 0805L010YR, 100 mA tartóáramú PTC a J7 optobemeneteinek +5D tápjában. |
 | R39–R42, C17–C18, D1–D2 | Rev B. J8-bemenetvédelem és UART0 nyugalmi szintek, lásd a fenti táblázatot. R15 és R17 értéke 2,2 kΩ. |
 | J9 | Egyenes, kulcsolatlan 2 × 3 tüskesor, 2,54 mm osztással. Az 1-es jelölést a programozókábelen is azonosítani kell. |
 

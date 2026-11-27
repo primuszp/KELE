@@ -1,7 +1,8 @@
 # A KELE mérőkocsi beépítése
 
-A [KiCad-összeállítás](kele-kocsi.kicad_pro) paneljét a NYÁK-szerkesztőben megnyitva a **Nézet → 3D megjelenítő** paranccsal forgatható a kocsi. A beépítési projekt a huzalozott C.1 panelt, a teljes P1 KiCad STEP-exportját és a mozgó kocsi mechanikáját tartalmazza. A fedél alaphelyzetben rejtett. A MECH5 footprint 3D-modelljén a megjelenítést bekapcsolva zárható a doboz. A normál alkatrészmodelleket a KiCad 10 3D-könyvtára biztosítja.
+A [KiCad-összeállítás](kele-kocsi.kicad_pro) paneljét a NYÁK-szerkesztőben megnyitva a **Nézet → 3D megjelenítő** paranccsal forgatható a kocsi. A beépítési projekt a huzalozott C.1 rev B panelt, a P1 rev B alkatrészekkel, padokkal és feliratokkal exportált STEP-modelljét és a mozgó kocsi mechanikáját tartalmazza. A fedél alaphelyzetben rejtett. A MECH5 footprint 3D-modelljén a megjelenítést bekapcsolva zárható a doboz. A normál alkatrészmodelleket a KiCad 10 3D-könyvtára biztosítja.
 
+- [Rev B panelszendvics a nyitott kocsin](kocsi-rev-b.png) · [Az alsó C.1 rev B önálló beültetése](c1-rev-b.png). A korábbi képek, az interaktív térkép és a hétoldalas PDF a rev A beépítését dokumentálják.
 - [A teljes gerenda, a két túlfutáskapcsoló, a HOME és a kocsi rámpája](gerenda-vegallasok.png)
 - [A nyitott kocsi KiCad-felülnézete a kábelcsatlakozásokkal és a MAX3232 helyével](csatlakozok-felulnezet.png)
 - [Felülnézet, térbeli összeállítás, teljes beültetés, pozíciójegyzék és belső végkonzolok, 7 oldal](kocsi-es-beultetes.pdf)

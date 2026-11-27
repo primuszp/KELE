@@ -1939,7 +1939,7 @@
 (text "Táphám" (at 22.86 346.71 0) (effects (font (size 2.2 2.2)) (justify left)) (uuid 93b39673-fe9e-447d-a80c-00000000028f))
 (text "Bluetooth LE  |  UART0" (at 303.53 15.24 0) (effects (font (size 2.2 2.2)) (justify left)) (uuid 93b39673-fe9e-447d-a80c-000000000290))
 (text "Hajtás  |  5 V-os közös anód" (at 303.53 134.62 0) (effects (font (size 2.2 2.2)) (justify left)) (uuid 93b39673-fe9e-447d-a80c-000000000291))
-(text "S5 HOME és K1 állapot • J8/3–4 üres a kábeloldalon" (at 303.53 238.76 0) (effects (font (size 2.2 2.2)) (justify left)) (uuid 93b39673-fe9e-447d-a80c-000000000292))
+(text "J8: csak szárazkontaktus • 1–2 HOME, 5–6 K1 • 3–4 üres" (at 303.53 238.76 0) (effects (font (size 2.2 2.2)) (justify left)) (uuid 93b39673-fe9e-447d-a80c-000000000292))
 (text "J2/3 és J2/4 tartós +24 V DC félrekötésre méretezve. A söntök külön Kelvin-visszavezetést kapnak." (at 303.53 326.39 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid 93b39673-fe9e-447d-a80c-000000000293))
 (text "U4 S1/S2 a kábel felé. A TP1 és a PC2 (DIP 24) alacsony szintje bemeneti hibát jelez." (at 303.53 336.55 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid 93b39673-fe9e-447d-a80c-000000000294))
 (text "J3 külső, szabályozott tápokat fogad. A teljesítménymeghajtó és K1 a panelen kívül van." (at 303.53 346.71 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid 93b39673-fe9e-447d-a80c-000000000295))
@@ -2228,7 +2228,7 @@
 (label "+5L" (at 46.99 459.74 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 4512e352-0761-4ad1-9111-c763c2a4baa1))
 (wire (pts (xy 66.04 459.74) (xy 74.93 459.74)) (stroke (width 0) (type default)) (uuid 57f26337-f06e-4976-a9ec-be4f3cce535b))
 (label "AVCC" (at 74.93 459.74 180) (effects (font (size 1 1)) (justify right bottom)) (uuid 7121ef96-5c74-4533-9f88-b98915df7a29))
-(symbol (lib_id "KELE:PTC") (at 160.02 419.1 0) (unit 1) (in_bom yes) (on_board yes) (uuid 004547e3-dd28-5e85-942c-aaa4f8dbb1d9) (property "Reference" "RT1" (at 160.02 412.75 0) (effects (font (size 1 1))))(property "Value" "0805L010SL" (at 160.02 415.29 0) (effects (font (size 1 1))))(property "Footprint" "KELE:R34" (at 0 0 0) (effects (font (size 1 1)) hide))
+(symbol (lib_id "KELE:PTC") (at 160.02 419.1 0) (unit 1) (in_bom yes) (on_board yes) (uuid 004547e3-dd28-5e85-942c-aaa4f8dbb1d9) (property "Reference" "RT1" (at 160.02 412.75 0) (effects (font (size 1 1))))(property "Value" "0805L010YR" (at 160.02 415.29 0) (effects (font (size 1 1))))(property "Footprint" "KELE:R34" (at 0 0 0) (effects (font (size 1 1)) hide))
 		(property "Manufacturer" "Littelfuse" (at 0 0 0)
 			(effects
 				(font

@@ -12,6 +12,8 @@ A sorszámok a panel 1-es padjától indulnak. Az M12 betét számozását a sze
 | J8 üzemi visszajelzések | 1 HOME · 2 GND · 3–4 üres a dugóban · 5 K1 visszajelzés · 6 GND | Potenciálmentes érintkezők, csatlakozóoldalon 2,2 kΩ felhúzással (kb. 2,3 mA érintkezőáram) és BAV99 bilincsdiódával. 4,7 kΩ soros ellenállás és 10 nF szűrés után HOME a PB4/DIP5, K1 a PB2/DIP3 bemeneten. A panel PB1/DIP2 bemenete tartalék; a J8/3 közvetlenül, bilincsdióda és RC-szűrő nélkül jut rá, ezért külső vezeték csak a HOME-éval azonos védelem beépítése után köthető rá. A helyi STOP külön hardveres ágon tiltja a hajtást. |
 | J9 ISP | 1 MISO · 2 +5L · 3 SCK · 4 MOSI · 5 RESET · 6 GND | A programozó a célpanel 5 V-os szintjéhez igazodik. Egyszerre egy forrás táplálja az 5 V-os sínt. |
 
+A J8-ra kizárólag potenciálmentes érintkező csatlakozhat. Az üzembe helyezéskor a leválasztott W08 dugón ellenőrizni kell, hogy az 1–2 és 5–6 pár külső feszültségtől mentes. A D1/D2 felső diódája a +5L sínre vezet, így a külső 24 V a teljes logikai tápra visszajuthat.
+
 J1, J2 és J3 azonos pólusszámú Phoenix Contact csatlakozók. A végleges kábelkötegekhez felirat és egymást kizáró mechanikai kódolás szükséges. A 2 × 3 pólusú ISP-tüskesoron az 1-es érintkezőt kell a programozókábellel egyeztetni. A motor nyolc erének soros vagy párhuzamos kötését a választott fázisáram és a [motoradatlap](../elektronika/adatlapok/23lc064-025-8w-f10.pdf) határozza meg.
 
 A fix tápszekrény, az új P1, a rádiómodul és a két végükön azonosított kábelek a [rendszer bekötési lapján](akkumulator-es-kabelkoteg.md) találhatók.
