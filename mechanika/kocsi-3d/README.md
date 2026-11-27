@@ -2,11 +2,11 @@
 
 A [KiCad-összeállítás](kele-kocsi.kicad_pro) paneljét a NYÁK-szerkesztőben megnyitva a **Nézet → 3D megjelenítő** paranccsal forgatható a kocsi. A beépítési projekt a huzalozott C.1 rev B panelt, a P1 rev B alkatrészekkel, padokkal és feliratokkal exportált STEP-modelljét és a mozgó kocsi mechanikáját tartalmazza. A fedél alaphelyzetben rejtett. A MECH5 footprint 3D-modelljén a megjelenítést bekapcsolva zárható a doboz. A normál alkatrészmodelleket a KiCad 10 3D-könyvtára biztosítja.
 
-- [Rev B panelszendvics a nyitott kocsin](kocsi-rev-b.png) · [Az alsó C.1 rev B önálló beültetése](c1-rev-b.png). A korábbi képek, az interaktív térkép és a hétoldalas PDF a rev A beépítését dokumentálják.
+- [Rev B panelszendvics a nyitott kocsin](kocsi-rev-b.png) · [Az alsó C.1 rev B önálló beültetése](c1-rev-b.png). A korábbi állóképek a rev A beépítését dokumentálják.
 - [A teljes gerenda, a két túlfutáskapcsoló, a HOME és a kocsi rámpája](gerenda-vegallasok.png)
 - [A nyitott kocsi KiCad-felülnézete a kábelcsatlakozásokkal és a MAX3232 helyével](csatlakozok-felulnezet.png)
-- [Felülnézet, térbeli összeállítás, teljes beültetés, pozíciójegyzék és belső végkonzolok, 7 oldal](kocsi-es-beultetes.pdf)
-- [Kereshető alkatrésztérkép a két rézréteggel és lábankénti hálózatkiemeléssel](aramkori-elrendezes.html)
+- [Rev B beépítési PDF, a 4. oldalon a J9 ISP tüskesorral és az 1-es láb jelölésével](kocsi-es-beultetes.pdf)
+- [Rev B alkatrésztérkép rétegenkénti réznézettel és közvetlen J9 / MISO kijelöléssel](aramkori-elrendezes.html)
 - [C.1 villamos forrásprojekt](../../elektronika/kicad/kele-c1.kicad_pro) és [P1 villamos forrásprojekt](../../elektronika/tap-radio/kele-p1.kicad_pro). A villamos módosítások és a gyártási export ezekből készülnek. A beépítési projekt a két panel jelen állapotának pillanatfelvétele.
 - [Rendszer-kapocsrajz](../../elektronika/rendszer/kele-rendszer.pdf) és [kábelkötegek, csatlakozók, érkiosztások](../../docs/akkumulator-es-kabelkoteg.md).
 
