@@ -1,0 +1,508 @@
+{
+  "schematic": "kele-c1.kicad_sch",
+  "last_sync": "2026-11-27T07:46:21.710971+00:00",
+  "parts": {
+    "GRM188R71H104KA93D": {
+      "manufacturer": "Murata",
+      "description": "",
+      "value": "100n",
+      "references": [
+        "C10",
+        "C14",
+        "C15",
+        "C16",
+        "C9"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'GRM188R71H104KA93D'",
+      "last_attempt": "2026-11-27T07:45:17.507449+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "GRM21BR61E106KA73L": {
+      "manufacturer": "Murata",
+      "description": "",
+      "value": "10u",
+      "references": [
+        "C13"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'GRM21BR61E106KA73L'",
+      "last_attempt": "2026-11-27T07:45:17.507449+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "GRM21BR71H104KA01L": {
+      "manufacturer": "Murata",
+      "description": "",
+      "value": "100n",
+      "references": [
+        "C1",
+        "C12",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'GRM21BR71H104KA01L'",
+      "last_attempt": "2026-11-27T07:45:17.506451+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "GRM188R61E475KE11D": {
+      "manufacturer": "Murata",
+      "description": "",
+      "value": "4u7",
+      "references": [
+        "C11"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'GRM188R61E475KE11D'",
+      "last_attempt": "2026-11-27T07:45:17.507449+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "GRM188R71H103KA01D": {
+      "manufacturer": "Murata",
+      "description": "",
+      "value": "10n",
+      "references": [
+        "C17",
+        "C18"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'GRM188R71H103KA01D'",
+      "last_attempt": "2026-11-27T07:45:18.321878+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "GRM21BR71H105KA12L": {
+      "manufacturer": "Murata",
+      "description": "",
+      "value": "1u",
+      "references": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'GRM21BR71H105KA12L'",
+      "last_attempt": "2026-11-27T07:45:18.758851+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "BAV99,215": {
+      "manufacturer": "Nexperia",
+      "description": "",
+      "value": "BAV99",
+      "references": [
+        "D1",
+        "D2"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'BAV99,215'",
+      "last_attempt": "2026-11-27T07:45:19.092698+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "IS40": {
+      "manufacturer": "Phoenix Contact",
+      "description": "",
+      "value": "IS40",
+      "references": [
+        "J2"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'IS40'",
+      "last_attempt": "2026-11-27T07:45:19.482225+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "TSW-105-07-G-S": {
+      "manufacturer": "Samtec",
+      "description": "",
+      "value": "HM10 adapter",
+      "references": [
+        "J5"
+      ],
+      "status": "not_found",
+      "error": "No matching LCSC result for 'TSW-105-07-G-S' (closest: 'X1004WRS-06AHF-4TSW', a different part)",
+      "last_attempt": "2026-11-27T07:45:19.934647+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "BLM18PG221SN1D": {
+      "manufacturer": "Murata",
+      "description": "",
+      "value": "BLM18PG221SN1",
+      "references": [
+        "FB1"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:46:08.134097+00:00"
+    },
+    "TSW-106-07-G-S": {
+      "manufacturer": "Samtec",
+      "description": "",
+      "value": "Dry contacts",
+      "references": [
+        "J8"
+      ],
+      "status": "not_found",
+      "error": "No matching LCSC result for 'TSW-106-07-G-S' (closest: 'X1004WRS-06AHF-4TSW', a different part)",
+      "last_attempt": "2026-11-27T07:45:20.275491+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "TSW-103-07-G-D": {
+      "manufacturer": "Samtec",
+      "description": "",
+      "value": "AVR ISP",
+      "references": [
+        "J9"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'TSW-103-07-G-D'",
+      "last_attempt": "2026-11-27T07:45:20.678201+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "CRCW2512180RFKEG": {
+      "manufacturer": "Vishay Dale",
+      "description": "",
+      "value": "180R 1% 1W",
+      "references": [
+        "R1",
+        "R18",
+        "R19",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R28",
+        "R29",
+        "R3",
+        "R30",
+        "R31",
+        "R32",
+        "R33"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'CRCW2512180RFKEG'",
+      "last_attempt": "2026-11-27T07:45:21.508327+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "RC0603FR-0747KL": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "47k",
+      "references": [
+        "R10",
+        "R12",
+        "R14"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0603FR-0747KL'",
+      "last_attempt": "2026-11-27T07:45:21.726319+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "RC0603FR-07100RL": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "100R",
+      "references": [
+        "R11",
+        "R13",
+        "R9"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0603FR-07100RL'",
+      "last_attempt": "2026-11-27T07:45:21.844883+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "2N7002,215": {
+      "manufacturer": "Nexperia",
+      "description": "",
+      "value": "2N7002",
+      "references": [
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:46:10.846562+00:00"
+    },
+    "RC0603FR-072K2L": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "2k2",
+      "references": [
+        "R15",
+        "R17"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0603FR-072K2L'",
+      "last_attempt": "2026-11-27T07:45:22.683211+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "RC0603FR-0710KL": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "10k",
+      "references": [
+        "R16"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0603FR-0710KL'",
+      "last_attempt": "2026-11-27T07:45:22.891458+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "RC0805FR-071KL": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "1k",
+      "references": [
+        "R2",
+        "R36",
+        "R4"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0805FR-071KL'",
+      "last_attempt": "2026-11-27T07:45:22.983121+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "RC0603FR-071KL": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "1k",
+      "references": [
+        "R38",
+        "R7"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0603FR-071KL'",
+      "last_attempt": "2026-11-27T07:45:24.004748+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "RC0805FR-071ML": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "1M",
+      "references": [
+        "R34",
+        "R35"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:46:13.510742+00:00"
+    },
+    "RC0805FR-0710KL": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "10k",
+      "references": [
+        "R37"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0805FR-0710KL'",
+      "last_attempt": "2026-11-27T07:45:23.854629+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "RC0603FR-074K7L": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "4k7",
+      "references": [
+        "R39",
+        "R40"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0603FR-074K7L'",
+      "last_attempt": "2026-11-27T07:45:24.137134+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "RC0603FR-07100KL": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "100k",
+      "references": [
+        "R41",
+        "R42"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0603FR-07100KL'",
+      "last_attempt": "2026-11-27T07:45:24.679502+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "RC0805FR-074K7L": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "4k7",
+      "references": [
+        "R5",
+        "R6"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0805FR-074K7L'",
+      "last_attempt": "2026-11-27T07:45:24.949234+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "RC0603FR-072KL": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "2k",
+      "references": [
+        "R8"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0603FR-072KL'",
+      "last_attempt": "2026-11-27T07:45:24.983415+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "MAX3232ESE+": {
+      "manufacturer": "Analog Devices (Maxim)",
+      "description": "",
+      "value": "MAX3232ESE+",
+      "references": [
+        "U1"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'MAX3232ESE+'",
+      "last_attempt": "2026-11-27T07:45:25.870836+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "0805L010YR": {
+      "manufacturer": "Littelfuse",
+      "description": "",
+      "value": "0805L010SL",
+      "references": [
+        "RT1"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:46:16.251295+00:00"
+    },
+    "MB85RC256VPNF-G-JNERE1": {
+      "manufacturer": "Fujitsu (RAMXEED)",
+      "description": "",
+      "value": "MB85RC256V",
+      "references": [
+        "U2"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'MB85RC256VPNF-G-JNERE1'",
+      "last_attempt": "2026-11-27T07:45:26.148009+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "MC74VHCT125ADR2G": {
+      "manufacturer": "onsemi",
+      "description": "",
+      "value": "MC74VHCT125ADR2G",
+      "references": [
+        "U3"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'MC74VHCT125ADR2G'",
+      "last_attempt": "2026-11-27T07:45:26.190040+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "ADG7421FBCPZ-RL7": {
+      "manufacturer": "Analog Devices",
+      "description": "",
+      "value": "ADG7421FBCPZ-RL7",
+      "references": [
+        "U4"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:46:18.985122+00:00"
+    },
+    "CSTLS16M0X53-B0": {
+      "manufacturer": "Murata",
+      "description": "",
+      "value": "16 MHz CSTLS16M0X53-B0",
+      "references": [
+        "Y1"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'CSTLS16M0X53-B0'",
+      "last_attempt": "2026-11-27T07:45:27.367497+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "LM4040AIM3-4.1/NOPB": {
+      "manufacturer": "Texas Instruments",
+      "description": "",
+      "value": "LM4040AIM3-4.1",
+      "references": [
+        "U6"
+      ],
+      "status": "not_found",
+      "error": "No matching LCSC result for 'LM4040AIM3-4.1/NOPB' (closest: 'LM4040AIM3X-2.5/NOPB', a different part)",
+      "last_attempt": "2026-11-27T07:45:27.359486+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "ATMEGA1284P-PU": {
+      "manufacturer": "Microchip",
+      "description": "",
+      "value": "ATmega1284P-PU",
+      "references": [
+        "U5"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:46:21.710971+00:00"
+    }
+  }
+}

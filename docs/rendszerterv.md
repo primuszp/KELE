@@ -2,7 +2,7 @@
 
 A mérőkocsi fogasszíjhajtással halad a gerendán, és kijelölt pontokban megáll az útfelület fölött. Minden ponthoz a referenciahelytől számított keresztirányú hely, a lézerrel mért távolság és a kocsi két dőlésszöge tartozik. A cél a kalibrált útkeresztszelvény előállítása úgy, hogy a nyers adatok és az érvénytelen minták utólag is visszakereshetők legyenek.
 
-A terv két huzalozott KiCad-panelt, rendszer-kapocsrajzot és gépészeti beépítési modellt tartalmaz. A mérési ciklus, a telefonos kezelés és a hibakezelés alább leírt működése fejlesztési specifikáció. A beültetett gép működését, pontosságát és megállási útját méréssel kell igazolni. [Fejlesztési állapot](allapot.md)
+A terv két huzalozott KiCad-panelt, rendszer-kapocsrajzot és gépészeti beépítési modellt tartalmaz. A mérési ciklus, a telefonos kezelés és a hibakezelés alább leírt működése fejlesztési specifikáció. A beültetett gép működését, pontosságát és megállási útját méréssel kell igazolni. [Fejlesztési állapot](allapot.md) · [Felülvizsgálat és rev B javaslatok](felulvizsgalat.md) · [Firmware-specifikáció](firmware-specifikacio.md)
 
 ## A gerenda és a mérőkocsi
 
@@ -21,7 +21,7 @@ Az archív vázrajz szerinti gerendahossz **4000 mm**. A hasznos mérési hossz 
 
 A fix BT1 egy névlegesen 24 V-os akkumulátor, vagy két, soros üzemre alkalmas 12 V-os egység. A pozitív sarutól az út F0 főbiztosítón, A1 telepvédelmen és S0 főkapcsolón át az elosztásig vezet. **F1 → K1 → A3** a hajtás ága. Az A3-tól a négy fázisvezeték közvetlenül a motorhoz megy. **F4 → W01 → P1.J1** a műszerág. Ez K1 bontásakor tovább táplálja az elektronikát. A két ág saját visszavezetője a fix RET0 csillagpontban találkozik.
 
-A P1-en a D1 után az F2-vel védett szenzortáp követi a telepfeszültséget. Az F3 ágban a TSR 1-2450 állítja elő az 5 V-ot, az MCP1700 ebből a rádió 3,3 V-ját. A tápkapcsokon a teljes teleptartományban ellenőrizni kell a hajtás 20–50 V-os, a Leuze 18–30 V-os és a Kübler 10–30 V-os üzemi tartományát. A1 határértékei, a biztosítók végleges méretezése és a K1 utáni fékegység (A2) kivitele a választott telephez és a tényleges hajtáshoz igazítandó. [Tápelosztás és kábeljegyzék](akkumulator-es-kabelkoteg.md) · [Rendszer-kapocsrajz](../elektronika/rendszer/kele-rendszer.pdf)
+A P1-en a D1 után a D2 TVS (SMBJ28A) vágja a tranzienseket, az F2-vel védett szenzortáp pedig követi a telepfeszültséget. Az F3 ágban a TSR 1-2450 állítja elő az 5 V-ot, az MCP1700 ebből a rádió 3,3 V-ját. A tápkapcsokon a teljes teleptartományban ellenőrizni kell a hajtás 20–50 V-os, a Leuze 18–30 V-os és a Kübler 10–30 V-os üzemi tartományát. A1 határértékei, a biztosítók végleges méretezése és a K1 utáni fékegység (A2) kivitele a választott telephez és a tényleges hajtáshoz igazítandó. [Tápelosztás és kábeljegyzék](akkumulator-es-kabelkoteg.md) · [Rendszer-kapocsrajz](../elektronika/rendszer/kele-rendszer.pdf)
 
 | A fix és a mozgó rész között | Bevezetés és végpont |
 | --- | --- |
@@ -35,15 +35,15 @@ A kocsin belül W02 köti a P1.J2 tápkimenetét a C.1.J3-hoz. W03 a Leuze kábe
 
 ## Mérőjelek, kommunikáció és hajtás
 
-A C.1 főpanelen foglalatos, 5 V-ról működő, 16 MHz-es ATmega1284P-PU látja el a Sanguino szerepét. A két hardveres soros port külön szolgálja ki a lézert és a rádiót. [C.1 kapcsolási rajz](../elektronika/kicad/kele-c1.pdf) · [P1 kapcsolási rajz](../elektronika/tap-radio/kele-p1.pdf)
+A C.1 rev B főpanelen foglalatos, 5 V-ról működő, 16 MHz-es ATmega1284P-PU látja el a Sanguino szerepét. A két hardveres soros port külön szolgálja ki a lézert és a rádiót. [C.1 kapcsolási rajz](../elektronika/kicad/kele-c1.pdf) · [P1 kapcsolási rajz](../elektronika/tap-radio/kele-p1.pdf)
 
 | Funkció | A jel útja |
 | --- | --- |
-| Leuze ODSL 8 • UART1 | C.1.J1 → a főpanelre beültetett U1 MAX3232 → PD2/RXD1. A parancsirány PD3/TXD1-ről az illesztőn át jut a lézerre, JP1 beállítása szerint. A szenzoroldal RS-232, a processzoroldal 5 V-os logika. |
-| Kübler IS40 • ADC0 és ADC1 | A C.1.J2-n beérkező két 4–20 mA-es jel külön 180 Ω eredőjű söntön 0,72–3,60 V-ot ad. Tengelyenként 1 kΩ, ADG7421F bemenetvédelem és az ADC oldalán 100 nF-os szűrés vezet a PA0 (X), illetve PA1 (Y) lábra. Mindkét csatorna saját nullpontot és meredekséget kap. |
+| Leuze ODSL 8 • UART1 | C.1.J1 → a főpanelre beültetett U1 MAX3232 → PD2/RXD1. Az ODSL 8 parancs nélkül, folyamatosan küldi a kétbájtos 14 bites értéket (0,1 mm); a PD3/TXD1 → JP1 parancsirány csak tartalék, JP1 alaphelyzetben nyitott. A szenzoroldal RS-232, a processzoroldal 5 V-os logika. |
+| Kübler IS40 • ADC0 és ADC1 | A C.1.J2-n beérkező két 4–20 mA-es jel külön 180 Ω eredőjű söntön 0,72–3,60 V-ot ad. Tengelyenként 1 kΩ, ADG7421F bemenetvédelem és az ADC oldalán 100 nF-os szűrés vezet a PA0 (X), illetve PA1 (Y) lábra. Az ADC referenciája az U6 4,096 V-os sönt-referenciája, az ADG7421F hibajele a PC2 bemenetre fut. Mindkét csatorna saját nullpontot és meredekséget kap. |
 | HM-10 • UART0 | A rádió TX-je az 5 V-os VHCT125A-n át PD0/RXD0-ra jut. PD1/TXD0 egy 1 kΩ / 2 kΩ osztón és a P1 3,3 V-os pufferén át hajtja a rádió RX-ét. PIO1 külön kapcsolatjel a PB3 bemeneten. |
-| Motorvezérlés • J7 | PD5/OC1A adja a STEP-et, PD6 az irányt, PD7 az üzemi engedélyt. A Q1–Q3 kimeneti fokozatok a meghajtó három optobemenetének negatív ágát kapcsolják, a páratlan kapcsok +5 V-on vannak. |
-| Helyzet és napló | S5 HOME → PB4, K1 visszajelzés → PB2. Az U2 MB85RC256V FRAM a PC0/SCL és PC1/SDA I²C buszon tárolja a rekordokat. A J9 ISP szolgál a vezérlő programozására. |
+| Motorvezérlés • J7 | PD5/OC1A adja a STEP-et, PD6 az irányt, PD7 az üzemi engedélyt. A Q1–Q3 kimeneti fokozatok a meghajtó három optobemenetének negatív ágát kapcsolják, a páratlan kapcsok az RT1 PTC-vel leválasztott +5D sínen vannak. |
+| Helyzet és napló | S5 HOME → PB4, K1 visszajelzés → PB2, mindkettő 2,2 kΩ felhúzással, BAV99 bilinccsel és 4,7 kΩ + 10 nF szűréssel. Az U2 MB85RC256V FRAM a PC0/SCL és PC1/SDA I²C buszon tárolja a rekordokat. A J9 ISP szolgál a vezérlő programozására. |
 
 ![A két panel teljes beültetése, alkatrészoldali nézet](../mechanika/kocsi-3d/teljes-beultetes.png)
 
@@ -65,7 +65,7 @@ A kapcsolás pontjától a mechanikus ütközőig rendelkezésre álló út mind
 
 ## Tervezett mérési ciklus
 
-1. **Indítás.** Reset után tiltott léptetés, ismeretlen pozíció. A Sanguino beolvassa K1 segédérintkezőjének állapotát, a naplót, a szenzorok frissességét és a kalibráció azonosítóját. HOME közben irányonkénti lépés- és időkorlát, majd lassú ismételt ráállás szükséges. Új SCAN csak ismert nullponttal, engedélyezett kezelővel és elegendő naplóhellyel indulhat.
+1. **Indítás.** Reset után tiltott léptetés, ismeretlen pozíció. A Leuze bekapcsolás után legfeljebb 300 ms múlva ad értéket, a megadott pontosságot 10 perc üzem után éri el; a Kübler ismétlési pontossága 30 perc bemelegedés után érvényes. A firmware a tápfelfutás óta eltelt időt figyeli, és ennél korábbi menetet „bemelegedés alatt” jelzéssel rögzít. A Sanguino beolvassa K1 segédérintkezőjének állapotát, a naplót, a szenzorok frissességét és a kalibráció azonosítóját. HOME közben irányonkénti lépés- és időkorlát, majd lassú ismételt ráállás szükséges. Új SCAN csak ismert nullponttal, engedélyezett kezelővel és elegendő naplóhellyel indulhat.
 2. **Mozgás.** Timer1 állítja elő az impulzusokat. A számláló az átadott STEP-éleket számolja; gyorsítás, lassítás és irányváltás közben is kötelező a meghajtó DIR-beállási ideje. Mozgás közben is folyamatosan fogadni kell a két soros port adatait. A pozíció nyílt hurkú: beragadás vagy elvesztett lépés külön útadó nélkül rejtve maradhat. Véghelyzeti eltérésnél a menet minősítése hibás.
 3. **Megállás és mintavétel.** A célpozíció elérésekor rögzítsd az utolsó STEP idejét. A mechanikán bemért nyugalmi idő után fogadj új teljes lézer-bájtpárt, és ugyanabban a mérési ablakban olvasd az ADC0 és ADC1 csatornát. A lézer saját válaszideje legfeljebb 20 ms, az IS40 90%-os beállása 0,1 s. Első próbára 300 ms nyugalmi idő, majd legfeljebb 50 ms közös mintaablak javasolt; vibrációval és billentési próbával igazolandó. Korábbi szűrt értéket vagy állás előtti fél bájtpárt ne vegyél át. Tárold az adat korát, a minták közti időeltérést és a hibajelzőket.
 4. **Mérési rekord.** Minden tervezett helyhez egy sorszám tartozik, az érvénytelen méréshez is. Mezők: menetazonosító, sorszám, monotonikus idő a menet elejétől, lépésszámláló, számított hely, nyers lézerkód, ADC X/Y, mm-ben mért lézertáv, X/Y dőlés, kalibrációverzió, állapot és CRC. A fogasszíjas hajtás lépés/mm értékét a végleges mikrolépés-beállítás mellett, ismert hosszúságú elmozduláson kell bemérni. A magassági profilhoz a lézer irányát és eltolását a sínhez képest kalibrálni kell. A dőlés két komponenséből adódó geometriai korrekció ismert próbatesten ellenőrizhető.
@@ -76,8 +76,8 @@ A kapcsolás pontjától a mechanikus ütközőig rendelkezésre álló út mind
 | Határfelület | Megállapítás és tervezési döntés |
 | --- | --- |
 | Leuze → MAX3232 → UART1 | Külön 24 V-os szenzortáp és 5 V-os logika. A sárga M12/6 ér a J1/3-ra, a MAX3232 logikai vevőkimenete PD2/RXD1-re jut. 9600 baud, 8N1 mellett a vonali felső határ 960 bájt/s. A katalógus szerinti 200 mérés/s és két bájt/minta 400 bájt/s hasznos adat. A bejövő folyam mozgás közben is ürítendő. Hibás bájtsorrend, UART framing/overrun vagy időtúllépés után dobd el a fél párt; a következő szabályos pártól lehet újraszinkronizálni. |
-| IS40 → ADC0/1 | X és Y külön 180 Ω-os eredő söntön, a C.1 panelen 1 kΩ után ADG7421F túl­feszültség-leválasztón és ADC-oldali szűrésen át az 5 V referenciájú ADC-re érkezik. Névleg 147–737 kód, nulla körül 442. A szakadás és tartományhiba kapjon külön hibajelzést; a küszöbökhöz a szenzor és a referencia tűrése szükséges. Az X és Y meredeksége és nullpontja külön tárolandó. Motorindításkor és tartóáramnál is mérni kell az AVCC és az analóg 0 V zaját. [Kalibrálás](szenzorok.md) · [Kapcsolási rajz](../elektronika/kicad/kele-c1.kicad_sch) |
-| UART0 ↔ HM-10 | PD1 → 1 kΩ/2 kΩ osztó → P1 U3, 3,3 V-os puffer → modul RX. TX és PIO1 → két 5 V-os VHCT125A csatorna → PD0 és PB3. Ellenőrizni kell a feszültségosztó legnagyobb kimenetét, valamint az eltérő tápbekapcsolási sorrend melletti visszatáplálást. A modul PIO1 állapota és egy alkalmazási életjel együtt figyelendő: a rádiókapcsolat aktív maradhat befagyott telefonnál is. ISP használható az UART0 felszabadítására; soros feltöltésnél a HCT125 → RXD0 ágat jumperrel le kell választani a programozó TX-ről. |
+| IS40 → ADC0/1 | X és Y külön 180 Ω-os eredő söntön, a C.1 panelen 1 kΩ után ADG7421F túl­feszültség-leválasztón és ADC-oldali szűrésen át a 4,096 V-os külső referenciájú ADC-re érkezik. Névleg 180–900 kód, nulla körül 540. A szakadás és tartományhiba kapjon külön hibajelzést; a küszöbökhöz a szenzor és a referencia tűrése szükséges. Az X és Y meredeksége és nullpontja külön tárolandó. Motorindításkor és tartóáramnál is mérni kell az AREF, a ferrittel szűrt AVCC és az analóg 0 V zaját. Az ADG7421F hibajelét (PC2) a firmware minden mintaablakban olvassa. [Kalibrálás](szenzorok.md) · [Kapcsolási rajz](../elektronika/kicad/kele-c1.kicad_sch) |
+| UART0 ↔ HM-10 | PD1 → 1 kΩ/2 kΩ osztó → P1 U3, 3,3 V-os puffer → modul RX. TX és PIO1 → két 5 V-os VHCT125A csatorna → PD0 és PB3; kihúzott W05 mellett R41 és R42 rögzíti a nyugalmi szintet. Ellenőrizni kell a feszültségosztó legnagyobb kimenetét, valamint az eltérő tápbekapcsolási sorrend melletti visszatáplálást. A modul PIO1 állapota és egy alkalmazási életjel együtt figyelendő: a rádiókapcsolat aktív maradhat befagyott telefonnál is. ISP használható az UART0 felszabadítására; soros feltöltésnél a VHCT125A → RXD0 ágat (JP2) jumperrel le kell választani a programozó TX-ről. |
 | STEP/DIR/ENA és hajtás | PD5/OC1A, PD6 és PD7 külön illesztőkön megy a meghajtóra. Az ENA polaritását, az optobemenetek áramát és időzítését igazolni kell. A meghajtó tartóárama és a nyugalmi várakozás befolyásolja az ADC zaját és a kocsi rezgését. Túláram vagy tiltás után a számolt pozíció elveszti érvényességét. |
 | Táp és leállítás | F1 és K1 a hajtást, F2 a szenzorokat, F3 a logikát és a naplót táplálja. A K1 bontásakor a vezérlő működésben maradhat. A motoráram saját vezetőn tér vissza a RET0 csillagpontra. A söntök és a MAX3232 a W01 műszerági visszavezetéséhez csatlakoznak. A tényleges kábelhossz melletti földeltolást, túlfeszültséget és fékutat mérni kell. Az AVR brown-out és watchdog resetje mozgástiltott állapotba vezessen. |
 
@@ -93,6 +93,22 @@ A C.1 U2 pozíciójában **MB85RC256V** szerepel, 32 KiB nem felejtő I²C FRAM,
 - BLE-kerethez hossz, típus, menet/sorszám és CRC szükséges. A vevő újraépíti a darabolva érkező kereteket. A tervezési plafon 5 pont/s és pontonként legfeljebb 80 vonali bájt, azaz 400 bájt/s a 960 bájt/s UART0 határból. A tényleges BLE-sebességet és késleltetést a céltelefonnal kell megmérni. Legyen elsőbbsége a STOP-nak és az állapotnak a napló újrajátszásával szemben.
 - Rádióvesztés, életjel lejárta vagy szabad hely hiánya esetén szabályozott megállás és szünet következik. A kezelő explicit parancsára, érvényes pozícióval folytatható; reset vagy mechanikai tiltás után ismételt HOME és új menetszakasz kell. Helyi STOP/túlfutás a hardveres védőkörben közvetlenül tilt. Tárolóhibánál nincs új pont vagy újabb lépéscél; a régi rekordokat meg kell őrizni.
 
+## Pontossági keret
+
+A két szenzor gyártói adatai együtt adják a hibakeretet. [Szenzoradatok és kalibrálás](szenzorok.md) · [Felülvizsgálat](felulvizsgalat.md) · [Firmware-specifikáció](firmware-specifikacio.md)
+
+| Hibaforrás | Gyártói adat | Hatás a profilra |
+| --- | --- | --- |
+| Lézer, abszolút | ±1% 200 mm-ig, ±2% 200–400 mm között (6–90% reflexió) | 150 mm-en ±1,5 mm, 300 mm-en ±6 mm. Üzemi távolság 200 mm alatt, lépcsős próbatestes kalibrálás. |
+| Lézer, ismételhetőség | ±0,25% 200 mm-ig | 150 mm-en ±0,4 mm |
+| Dőlésmérő, abszolút | 0,5° | Gyári állandókkal 1 m-en ±8,7 mm; ezért tengelyenkénti saját nullpont és meredekség kötelező. |
+| Dőlésmérő, ismétlés | 0,2% a tartományra, 30 perc bemelegedés után 0,1% (kb. 0,09°) | 1 m-en kb. 1,6 mm |
+| Dőlésmérő, hődrift | 0,03°/K | 10 K-en 0,3°, 1 m-en 5,2 mm. Nullpont-ellenőrzés a menet elején és végén, hőmérséklet a menetnyitó rekordban. |
+| Dőlésmérő, kereszt-érzékenység | 3% | Kalibrálás a beépítési helyzet közelében |
+| ADC | 0,125°/kód a 4,096 V-os U6 referenciával (0,1%) | Túlmintavétellel a szenzor 0,1°-os felbontása alatt marad; a +5L ingadozása nem hat. |
+
+A gerenda dőlése a teljes 4 m-es hosszon összegződik: a dőlésmérő hibája ezért nagyobb lehet, mint a lézeré. Mindkét szenzor bemelegedést igényel (Leuze 10 perc, Kübler 30 perc), és a lézer csak ≤ 10 kLux idegenfényig, −20…+50 °C között specifikált. A mérőfolt környékét napfény ellen árnyékolni kell.
+
 ## Integrációs átvétel
 
 | Próba | Rögzítendő eredmény |
@@ -103,4 +119,5 @@ A C.1 U2 pozíciójában **MB85RC256V** szerepel, 32 KiB nem felejtő I²C FRAM,
 | BLE bontása, elnémuló alkalmazás, elveszett nyugta és többször küldött SCAN | A motor a bemért határidőn belül megáll, nincs második indítás; helyreállítás után a telefonon minden lezárt rekord pontosan egyszer szerepel. |
 | FRAM megtöltése, I²C-vonal beragadása, táp megszakítása írás és nyugtázás közben | Nincs nyugtázatlan felülírás. Az ép rekordok sorszám és CRC szerint exportálhatók, a menet megszakítottnak látszik, reset után nincs automatikus mozgás. |
 | Lézer kihúzása, hibás bájt beszúrása, egy ADC-ág bontása, K1 bontása | Elavult minta nem kaphat érvényes jelzést. A hibaforrás és a sorszám látható; a motor visszatérése csak az előírt helyreállítással lehetséges. |
+| Napfény és hőmérséklet | Árnyékolt és árnyékolatlan mérőfolttal, napos időben a lézer érvénytelen mintáinak aránya; a dőlésmérő nullpontja a menet elején és végén, a hőmérséklettel együtt. |
 | Ismert sík és lépcsős profil oda-vissza | Dokumentált hely-, magasság- és ismétlési hiba. A végleges pontossági cél, a géphez tartozó lépés/mm, a megengedett időeltérés, életjelhatár és fékút a próbán rögzítendő. |

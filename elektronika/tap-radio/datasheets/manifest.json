@@ -1,0 +1,200 @@
+{
+  "schematic": "kele-p1.kicad_sch",
+  "last_sync": "2026-11-27T07:47:06.472454+00:00",
+  "parts": {
+    "EEU-FC1H220": {
+      "manufacturer": "Panasonic",
+      "description": "",
+      "value": "22 \u00b5F / 50 V",
+      "references": [
+        "C1"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'EEU-FC1H220'",
+      "last_attempt": "2026-11-27T07:46:22.473021+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "GRM31MR71C225KA35L": {
+      "manufacturer": "Murata",
+      "description": "",
+      "value": "2,2 \u00b5F / 16 V X7R",
+      "references": [
+        "C2",
+        "C3"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'GRM31MR71C225KA35L'",
+      "last_attempt": "2026-11-27T07:46:25.175101+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "GRM31MR71H104KA01L": {
+      "manufacturer": "Murata",
+      "description": "",
+      "value": "100 nF / 16 V",
+      "references": [
+        "C4"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:46:31.251541+00:00"
+    },
+    "1N5819-T": {
+      "manufacturer": "Diodes Inc.",
+      "description": "",
+      "value": "1N5819",
+      "references": [
+        "D1"
+      ],
+      "status": "not_found",
+      "error": "No matching LCSC result for '1N5819-T' (closest: 'K1N5819HW-7-F', a different part)",
+      "last_attempt": "2026-11-27T07:46:31.253541+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "SMBJ28A": {
+      "manufacturer": "Littelfuse",
+      "description": "",
+      "value": "SMBJ28A",
+      "references": [
+        "D2"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'SMBJ28A'",
+      "last_attempt": "2026-11-27T07:46:34.181961+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "T250 mA": {
+      "manufacturer": "Littelfuse",
+      "description": "",
+      "value": "T250 mA",
+      "references": [
+        "F2"
+      ],
+      "status": "not_found",
+      "error": "No matching LCSC result for 'T250 mA' (closest: 'T2501PS-2', a different part)",
+      "last_attempt": "2026-11-27T07:46:36.910890+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "T315 mA": {
+      "manufacturer": "Littelfuse",
+      "description": "",
+      "value": "T315 mA",
+      "references": [
+        "F3"
+      ],
+      "status": "not_found",
+      "error": "No matching LCSC result for 'T315 mA' (closest: '2010T315mA250V', a different part)",
+      "last_attempt": "2026-11-27T07:46:39.771546+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "B2P-VH(LF)(SN)": {
+      "manufacturer": "JST",
+      "description": "",
+      "value": "24 V a l\u00e1ncb\u00f3l",
+      "references": [
+        "J1"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:46:45.816726+00:00"
+    },
+    "B4B-XH-A(LF)(SN)": {
+      "manufacturer": "JST",
+      "description": "",
+      "value": "C.1 J3 t\u00e1p",
+      "references": [
+        "J2"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:46:49.039469+00:00"
+    },
+    "B5B-XH-A(LF)(SN)": {
+      "manufacturer": "JST",
+      "description": "",
+      "value": "C.1 J5 r\u00e1di\u00f3",
+      "references": [
+        "J3"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:46:52.206273+00:00"
+    },
+    "B5B-PH-K-S(LF)(SN)": {
+      "manufacturer": "JST",
+      "description": "",
+      "value": "HM-10 adapter",
+      "references": [
+        "J4"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:46:55.511468+00:00"
+    },
+    "RC0805FR-0747KL": {
+      "manufacturer": "Yageo",
+      "description": "",
+      "value": "47 k\u03a9",
+      "references": [
+        "R1",
+        "R2"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'RC0805FR-0747KL'",
+      "last_attempt": "2026-11-27T07:46:55.513467+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "TSR 1-2450": {
+      "manufacturer": "TRACO Power",
+      "description": "",
+      "value": "TSR 1-2450",
+      "references": [
+        "U1"
+      ],
+      "status": "error",
+      "error": "lcsc sync failed: AttributeError: 'NoneType' object has no attribute 'strip'",
+      "last_attempt": "2026-11-27T07:47:01.467722+00:00"
+    },
+    "MCP1700-3302E/TO": {
+      "manufacturer": "Microchip",
+      "description": "",
+      "value": "MCP1700-3302E/TO",
+      "references": [
+        "U2"
+      ],
+      "status": "not_found",
+      "error": "No matching LCSC result for 'MCP1700-3302E/TO' (closest: 'TPMCP1700T-3302E/TT', a different part)",
+      "last_attempt": "2026-11-27T07:47:01.469722+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    },
+    "SN74LVC1G17DBVR": {
+      "manufacturer": "Texas Instruments",
+      "description": "",
+      "value": "SN74LVC1G17DBVR",
+      "references": [
+        "U3"
+      ],
+      "status": "not_found",
+      "error": "No LCSC results for 'SN74LVC1G17DBVR'",
+      "last_attempt": "2026-11-27T07:47:04.279722+00:00",
+      "failed_providers": [
+        "lcsc"
+      ]
+    }
+  }
+}

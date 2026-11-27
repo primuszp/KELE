@@ -7,10 +7,10 @@ A 155 × 84 mm-es, kétoldalas panelen a foglalatos ATmega1284P-PU végzi a Sang
 | Egység | Közvetlen kapcsolat az U5 foglalatával |
 | --- | --- |
 | J1 Leuze, U1 MAX3232 | Lézer Tx → U1 → PD2/RXD1 (16). A parancsirány PD3/TXD1 (17) → U1 → J1. |
-| J2 Kübler, U4 ADG7421F | X és Y külön 180 Ω-os söntön és védett bemeneten át PA0 (40) és PA1 (39). Az ADC referenciáját AVCC-re kell választani. |
-| J5 BLE | PD1 (15) osztón át ad, PD0 (14) a VHCT125A-ról vesz. PB3 (4) a kapcsolatjel. |
-| J7 hajtás | PD5/OC1A (19), PD6 (20), PD7 (21) vezérli a STEP, DIR és ENA kimeneti fokozatokat. |
-| J8 érintkezők | S5 HOME → PB4 (5), K1 → PB2 (3). A W08 dugóban a 3–4. hely üres, PB1 (2) tartalék. |
+| J2 Kübler, U4 ADG7421F | X és Y külön 180 Ω-os söntön és védett bemeneten át PA0 (40) és PA1 (39). Az ADC referenciája rev B-től az U6 LM4040 4,096 V-os sönt-referenciája az AREF (32) lábon, ezért a firmware csak külső referenciát (REFS = 00) választhat. Az U4 hibajele (TILT_FAULT_N) a PC2 (24) bemenetre fut. Az AVCC (30) FB1 ferriten át kap tápot. |
+| J5 BLE | PD1 (15) osztón át ad, PD0 (14) a VHCT125A-ról vesz. PB3 (4) a kapcsolatjel. Kihúzott W05 mellett R41 (100 kΩ, +3V3) tartja magas nyugalmi szinten a rádió TX-et, R42 (100 kΩ, GND) alacsonyan a PIO1-et. |
+| J7 hajtás | PD5/OC1A (19), PD6 (20), PD7 (21) vezérli a STEP, DIR és ENA kimeneti fokozatokat. A páratlan kapcsok +5D sínje az RT1 PTC-n (100 mA tartóáram) át kapcsolódik a +5L-re. |
+| J8 érintkezők | S5 HOME → PB4 (5), K1 → PB2 (3). A csatlakozó felőli oldalon R15/R17 2,2 kΩ felhúzó és D1/D2 BAV99 kettős dióda, a láb felé R39/R40 4,7 kΩ soros ellenállás és C17/C18 10 nF szűrő (τ ≈ 47 µs). A W08 dugóban a 3–4. hely üres, PB1 (2) tartalék. |
 | U2 FRAM | PC0/SCL (22), PC1/SDA (23). |
 | J9 AVR ISP | 1 MISO (PB6/7), 2 +5L célfeszültség, 3 SCK (PB7/8), 4 MOSI (PB5/6), 5 RESET (9), 6 GND. A zárójelben a port és a DIP lábszáma szerepel. |
 
@@ -22,6 +22,10 @@ A 155 × 84 mm-es, kétoldalas panelen a foglalatos ATmega1284P-PU végzi a Sang
 | Y1 | Murata CSTLS16M0X53-B0, 16 MHz, három kivezetés, 2,5 mm osztás. Az 1-es és 3-as láb az oszcillátorhoz, a középső GND-re csatlakozik. A terhelőkapacitások a rezonátorban vannak. |
 | R37 | 10 kΩ resetfelhúzó +5L-re. |
 | C14, C15, C16 | Egyenként 100 nF kerámia. C14 a digitális VCC, C15 az AVCC, C16 az AREF helyi kondenzátora. |
+| U6, R38 | Rev B. LM4040AIM3-4.1 (SOT-23, 0,1%) 4,096 V-os sönt-referencia az AREF-en, 1 kΩ előtétellenállással a +5L-ről (kb. 0,9 mA). Az U6 3-as lába szabadon marad. |
+| FB1 | Rev B. BLM18PG221SN1 0603 ferrit a +5L és az AVCC között; C15 az AVCC oldalán. |
+| RT1 | Rev B. Littelfuse 0805L010SL, 100 mA tartóáramú PTC a J7 optobemeneteinek +5D tápjában. |
+| R39–R42, C17–C18, D1–D2 | Rev B. J8-bemenetvédelem és UART0 nyugalmi szintek, lásd a fenti táblázatot. R15 és R17 értéke 2,2 kΩ. |
 | J9 | Egyenes, kulcsolatlan 2 × 3 tüskesor, 2,54 mm osztással. Az 1-es jelölést a programozókábelen is azonosítani kell. |
 
 A panel szabályozott 5 V-ot és 3,3 V-ot, valamint külön 24 V-os szenzorágat fogad J3-on. Az ISP-programozó a bekapcsolt célpanel feszültségét érzékelje. Egyszerre egy forrás táplálja az 5 V-os sínt. Első programozáskor lassú ISP órajellel olvasd ki az eszközazonosítót és mentsd el a biztosítékbitek értékeit. A kiválasztott 16 MHz-es rezonátorhoz állítsd be az órajelforrást, az indulási késleltetést és az osztást, majd ellenőrizd a tényleges frekvenciát és az UART-időzítést. A panel használható ISP-ről betöltött firmware-rel.
@@ -32,8 +36,8 @@ Az eredeti NYC Resistor Sanguino v1.0 közepén DIP-40 foglalat van, a hosszú s
 
 | Próba | Bekötés az ATmega1284P-PU foglalatán |
 | --- | --- |
-| Táp és reset | J3/3-ról szabályozott +5 V a VCC (10) és AVCC (30) lábra. J3/2 a két GND (11, 31). Üres foglalattal itt mérhető a táp. A RESET (9) lábat R37, 10 kΩ húzza fel. |
-| Órajel és referencia | A készlet próbapanelrajza 16 MHz-es kvarcot és 2 × 22 pF-ot mutat. A C.1 Y1 háromlábú, beépített kapacitású rezonátor. Két széle a 12/13-as lábra, közepe GND-re megy. A próbapanelrajzon AREF és AVCC össze van kötve. A C.1-en a 32-es AREF lábra C16 (100 nF) kerül GND felé, a firmware az AVCC referenciát választja. |
+| Táp és reset | J3/3-ról szabályozott +5 V a VCC (10), FB1-en át az AVCC (30) lábra. J3/2 a két GND (11, 31). Üres foglalattal itt mérhető a táp. A RESET (9) lábat R37, 10 kΩ húzza fel. |
+| Órajel és referencia | A készlet próbapanelrajza 16 MHz-es kvarcot és 2 × 22 pF-ot mutat. A C.1 Y1 háromlábú, beépített kapacitású rezonátor. Két széle a 12/13-as lábra, közepe GND-re megy. A próbapanelrajzon AREF és AVCC össze van kötve. A C.1 rev B-n a 32-es AREF lábon U6 4,096 V-os referencia és C16 (100 nF) van, ezért a firmware csak külső referenciát választhat; a próbapanel AREF–AVCC kötését nem szabad átvenni. |
 | Programozás és első jelpróba | A processzor behelyezése után J9-en olvasható az ISP-eszközazonosító. A lézer UART1-en (D10/RX1, D11/TX1), a dőlésmérő a két sönt és a védelem után A0/A1-en próbálható. |
 | Hajtás | Sanguino D13/D14/D15 = PD5/PD6/PD7 = DIP 19/20/21. A próbapadon ezek a STEP/DIR/ENA logikai jelek. A C.1-en Q1–Q3 illeszti őket a J7 páros sorszámú kapcsaira. A dugóba a szalag hat azonosított ere kerül. A párok sorrendje az 1-es jelöléstől PUL+/−, DIR+/−, ENA+/−. |
 
@@ -60,4 +64,4 @@ A tervezett, középre helyezett 196 × 96 mm-es, 3 mm falú doboz belmérete 19
 
 A lemez felső síkjától számítva **15 mm-es NYÁK-alsósíkot** vettem fel szerelési célméretként. Legfeljebb 3 mm-es alsó forrasztási vagy lábkinyúlás mellett így legalább 4 mm marad a 8 mm-re kiálló kötések fölött. Ez különösen J1 és J9 alatt fontos. A szerelt állapoton ellenőrizni kell a tényleges lábhosszt és az anya helyét. A fedélmagasságot a bedugott csatlakozók, az ISP-kábel, a BLE-adapter és a két kábel hajlítási sugara alapján kell véglegesíteni. A teljes kocsiúton ellenőrizendő a kábel húzása és a doboz szabad mozgása.
 
-A mechanikai módosítás után KiCad 10.0.8 alatt az ERC, a DRC és a kapcsolási rajz–NYÁK összevetés egyaránt nulla hibát jelzett, bekötetlen pad nélkül. A rezonátor két aktív vezetéke az alsó rétegen körülbelül 5 és 6 mm hosszú. A működési átvételhez a tápfeszültségek, az ISP és az órajel után a két szenzort hajtás nélkül kell ellenőrizni. Ezt követi a félrekötés hőpróbája áramkorlátozott táppal, a mérési zaj vizsgálata mozgó motor mellett és a teljes úton végzett kábelpróba. [ERC](C1-ERC.rpt) · [DRC](C1-DRC.rpt) · [Mérési és átvételi folyamat](../../docs/rendszerterv.md)
+A rev B módosítás után (2026. november) KiCad 10.0.8 alatt az ERC, a DRC és a kapcsolási rajz–NYÁK összevetés egyaránt nulla hibát jelzett, bekötetlen pad nélkül. A kicad-happy ellenőrzés nyomán a nyitott maszkú padokba eső nyolc via (Q2, Q3, R9, R34, R35, R40, U2, U3) a padok mellé került, a `+5D` sín PWR_FLAG-et kapott. Minden BOM-pozíció rejtett `MPN` és `Manufacturer` mezőt kapott a kapcsolási rajzon és a lábnyomon is (lásd [alkatrészjegyzék](../alkatreszjegyzek.md)); a TP1 nincs a BOM-ban. [kicad-happy ellenőrzés](../../docs/kicad-happy-felulvizsgalat.md) Az új alkatrészek a meglévő huzalozás megtartásával kerültek be; a TILT_FAULT_N a lézerablak és a szalagrés közötti átjárón, részben az alsó rétegen fut. A rezonátor két aktív vezetéke az alsó rétegen körülbelül 5 és 6 mm hosszú. A működési átvételhez a tápfeszültségek, az ISP és az órajel után a két szenzort hajtás nélkül kell ellenőrizni. Ezt követi a félrekötés hőpróbája áramkorlátozott táppal, a mérési zaj vizsgálata mozgó motor mellett és a teljes úton végzett kábelpróba. [ERC](C1-ERC.rpt) · [DRC](C1-DRC.rpt) · [Mérési és átvételi folyamat](../../docs/rendszerterv.md)

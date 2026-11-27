@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "project": "kele-c1.kicad_pro",
+  "current": "2026-11-27_0847",
+  "runs": {
+    "2026-11-27_0819": {
+      "source_hashes": {
+        "kele-c1.kicad_sch": "sha256:44d85731cc3913e4d2663c854b3ede3abd66bea34c644bc40edca063e06fa509",
+        "kele-c1.kicad_pcb": "sha256:3980cda6529a85e131d2ddd6c6633ec485032e3d0169162ba242e12e821a1b4d",
+        "schematic.json": "sha256:0d7f7fe76a87fcea18825ea8923f482c4f5460dea724fbaf1deaed34d1c74bfb",
+        "pcb.json": "sha256:1e9125fbf914279fdc6459c221e4411571a5ee02e5d0dd356d66684918cb980e"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json",
+        "cross_analysis": "cross_analysis.json",
+        "emc": "emc.json",
+        "thermal": "thermal.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py kele-c1.kicad_sch"
+      },
+      "generated": "2026-11-27T08:19:22+01:00",
+      "pinned": false
+    },
+    "2026-11-27_0824": {
+      "source_hashes": {
+        "kele-c1.kicad_sch": "sha256:2bc460e2556d45cdd44ba51484c9bbe28dfa3f9dd452caa4ca000fc1ebfd5a40",
+        "kele-c1.kicad_pcb": "sha256:3980cda6529a85e131d2ddd6c6633ec485032e3d0169162ba242e12e821a1b4d"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py kele-c1.kicad_sch"
+      },
+      "generated": "2026-11-27T08:24:37+01:00",
+      "pinned": false
+    },
+    "2026-11-27_0824-2": {
+      "source_hashes": {
+        "kele-c1.kicad_sch": "sha256:2bc460e2556d45cdd44ba51484c9bbe28dfa3f9dd452caa4ca000fc1ebfd5a40",
+        "kele-c1.kicad_pcb": "sha256:fac7d87bac0a316ecf025ed5aba77672323cb57d8428fe1c748771206244fcb3",
+        "schematic.json": "sha256:6f49536b56f6cbce3209e05fc31f14950ff4a00b18cff09021e7a43dbc217035",
+        "pcb.json": "sha256:1e9125fbf914279fdc6459c221e4411571a5ee02e5d0dd356d66684918cb980e"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json",
+        "cross_analysis": "cross_analysis.json",
+        "emc": "emc.json",
+        "thermal": "thermal.json"
+      },
+      "scripts": {
+        "pcb": "analyze_pcb.py kele-c1.kicad_pcb"
+      },
+      "generated": "2026-11-27T08:25:01+01:00",
+      "pinned": false
+    },
+    "2026-11-27_0825": {
+      "source_hashes": {
+        "kele-c1.kicad_sch": "sha256:2bc460e2556d45cdd44ba51484c9bbe28dfa3f9dd452caa4ca000fc1ebfd5a40",
+        "kele-c1.kicad_pcb": "sha256:fac7d87bac0a316ecf025ed5aba77672323cb57d8428fe1c748771206244fcb3",
+        "schematic.json": "sha256:6f49536b56f6cbce3209e05fc31f14950ff4a00b18cff09021e7a43dbc217035",
+        "pcb.json": "sha256:f6980e1b3cda97be418efe757216a71a23b5e9f4e26857b58183c291f237a0e5"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json",
+        "cross_analysis": "cross_analysis.json",
+        "emc": "emc.json",
+        "thermal": "thermal.json",
+        "gerber": "gerber.json"
+      },
+      "scripts": {
+        "emc": "analyze_emc.py"
+      },
+      "generated": "2026-11-27T08:25:29+01:00",
+      "pinned": false
+    },
+    "2026-11-27_0841": {
+      "source_hashes": {
+        "kele-c1.kicad_sch": "sha256:eafde8ae4f591433dbaa7194147500bd8e8b188c069a036941e4931ead775834",
+        "kele-c1.kicad_pcb": "sha256:fac7d87bac0a316ecf025ed5aba77672323cb57d8428fe1c748771206244fcb3"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json",
+        "gerber": "gerber.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py kele-c1.kicad_sch"
+      },
+      "generated": "2026-11-27T08:41:52+01:00",
+      "pinned": false
+    },
+    "2026-11-27_0847": {
+      "source_hashes": {
+        "kele-c1.kicad_sch": "sha256:eafde8ae4f591433dbaa7194147500bd8e8b188c069a036941e4931ead775834",
+        "kele-c1.kicad_pcb": "sha256:fac7d87bac0a316ecf025ed5aba77672323cb57d8428fe1c748771206244fcb3"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json",
+        "gerber": "gerber.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py kele-c1.kicad_sch"
+      },
+      "generated": "2026-11-27T08:47:31+01:00",
+      "pinned": false
+    }
+  }
+}
