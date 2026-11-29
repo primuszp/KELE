@@ -1,5 +1,7 @@
 # Archívum
 
+A [Sanguino rendszerleírása](tervelozmenyek/hardware/sanguino/README.md) mellett találhatók a régi elektronika saját adatlapjai és az A.3/B.1 hordozópanel tervei. Az [aktuális C.1 és P1 dokumentációja](../README.md) a projekt főoldaláról érhető el.
+
 | Gyűjtemény | Tartalom |
 | --- | --- |
 | [Windows-alkalmazások és források](prototipus/Programozás/) | KELE Source1, Source2, desktop kiadás, kapcsolódó formátumok és korabeli buildtermékek. |

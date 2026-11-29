@@ -1,5 +1,7 @@
 # A KELE mérőkocsi beépítése
 
+[A mozgó mérőkocsi önálló STEP-összeállítása, rev B](KELE-kocsi-rev-B.step) tartalmazza az alvázat, a görgőket, az érzékelőket, a kábeleket és a fedeles elektronikadobozt a két panellel. A 4 m-es sínpár és a gerendára rögzített szerelvények a teljes KiCad-összeállításban tekinthetők meg. A rajzi és a próbabeépítési méretek eredetét alább részletezzük.
+
 A [KiCad-összeállítás](kele-kocsi.kicad_pro) paneljét a NYÁK-szerkesztőben megnyitva a **Nézet → 3D megjelenítő** paranccsal forgatható a kocsi. A beépítési projekt a huzalozott C.1 rev B panelt, a P1 rev B alkatrészekkel, padokkal és feliratokkal exportált STEP-modelljét és a mozgó kocsi mechanikáját tartalmazza. A fedél alaphelyzetben rejtett. A MECH5 footprint 3D-modelljén a megjelenítést bekapcsolva zárható a doboz. A normál alkatrészmodelleket a KiCad 10 3D-könyvtára biztosítja.
 
 - [Rev B panelszendvics a nyitott kocsin](kocsi-rev-b.png) · [Az alsó C.1 rev B önálló beültetése](c1-rev-b.png). A korábbi állóképek a rev A beépítését dokumentálják.

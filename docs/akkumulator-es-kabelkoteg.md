@@ -6,7 +6,7 @@ A gerenda motor felőli végén egy 24 V névleges feszültségű telep táplál
 
 A PIC-es prototípus leírása a gerenda motor felőli végén 24 V-os akkumulátort, a mozgó kocsin 12 V-os akkumulátort, 5 V-os PIC-tápot és 3,3 V-os Bluetooth-tápot sorol fel. Egy építési képen két akkumulátor látszik sorba kötve, az egyik negatív és a másik pozitív saruja között átkötéssel. A képen az egyes akkuk névleges feszültsége nem olvasható. A szalagkábel külön feljegyzésében +12 V és +5 V is szerepel. Ezek különböző terv- és építési állapotok. [Prototípusleírás](../archiv/prototipus/Documents/KELE%20vezérlés.txt) · [Akkumulátorok és átkötés](../archiv/prototipus/Képek/Építés%20(2017)/20170123_161040188_iOS.jpg) · [Eredeti érlista](../archiv/prototipus/Programozás/KELE%20Source2/KELE/Szalagkábel.txt)
 
-A Sanguino v1.0 készlet szerelési leírásában az IC2 egy **7805 lineáris 5 V-os stabilizátor** (2. és 10. oldal). [Készlet szerelési rajza](../elektronika/adatlapok/sanguino-v10-szereles.pdf)
+A Sanguino v1.0 készlet szerelési leírásában az IC2 egy **7805 lineáris 5 V-os stabilizátor** (2. és 10. oldal). [Készlet szerelési rajza](../archiv/tervelozmenyek/hardware/sanguino/adatlapok/sanguino-v10-szereles.pdf)
 
 A későbbi KELE Sanguino-hordozóhoz **24 → 5 V DC/DC** és **5 → 3,3 V stabilizátor** szerepel a jegyzékben. A J3 csatlakozó mindhárom pozitív sínt fogadta. Az átalakítók típusa és terhelhetősége nyitott maradt. Az áttekintett előzményekben nem azonosítható beépített 12 → 24 V feszültségnövelő. [Sanguino alkatrészjegyzék](../archiv/tervelozmenyek/hardware/sanguino/alkatreszjegyzek.md) · [A hordozó J3 bekötése](../archiv/tervelozmenyek/hardware/sanguino/hordozopanel/README.md)
 

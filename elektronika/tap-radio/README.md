@@ -1,5 +1,7 @@
 # P1 · Kocsitáp és rádióillesztés
 
+[Rev B alkatrész-adatlapok pozíció és cikkszám szerint](../adatlapok/p1.md)
+
 A P1 kétoldalas, 155 × 84 × 1,6 mm-es panel. A lánc kéteres kábelén érkező 24 V-ból állítja elő a C.1 J3 csatlakozója számára a védett szenzortápot, az 5 V-ot és a 3,3 V-ot. A P1 másik két csatlakozója a C.1 UART0 portját köti a HM-10 adapterhez. [KiCad-projekt](kele-p1.kicad_pro) · [Kapcsolási rajz](kele-p1.pdf) · [Panel](kele-p1.kicad_pcb) · [Rendszerbekötés](../../docs/akkumulator-es-kabelkoteg.md)
 
 | Pozíció | Alkatrész és szerep |

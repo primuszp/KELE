@@ -1,5 +1,7 @@
 # Sanguino mérőkocsi · elektronikai előterv
 
+[Sanguino v1.0 szerelési útmutató](adatlapok/sanguino-v10-szereles.pdf) · [A korábbi U3 puffer adatlapja (TI SN74HCT125)](adatlapok/sn74hct125.pdf)
+
 **Archív tervdokumentum.** Az aktuális változat a [KELE C.1](../../../../elektronika/kicad/README.md).
 
 

@@ -1,5 +1,7 @@
 # KELE C.1 · A mérőkocsi főpanelje
 
+[Rev B alkatrész-adatlapok pozíció és cikkszám szerint](../adatlapok/c1.md)
+
 A 155 × 84 mm-es, kétoldalas panelen a foglalatos ATmega1284P-PU végzi a Sanguino feladatát. A C.1-re közvetlenül beültetett processzorhoz az érzékelők és a hajtás illesztői tartoznak. A fölé szerelt P1 adja a tápsíneket és a rádió csatlakozását. Az érzékelők és a külső motorhajtás csatlakozóazonosítói megmaradnak. [KiCad-projekt](kele-c1.kicad_pro) · [Kapcsolás PDF-ben](kele-c1.pdf) · [Felülnézeti beültetési rajz](beultetes.svg)
 
 ## Vezérlő és jelutak
@@ -32,7 +34,7 @@ A panel szabályozott 5 V-ot és 3,3 V-ot, valamint külön 24 V-os szenzorágat
 
 ## Építés a Sanguino próbapaneljétől a C.1-ig
 
-Az eredeti NYC Resistor Sanguino v1.0 közepén DIP-40 foglalat van, a hosszú széleken kivezetett portokkal, a programozóhoz külön ICSP csatlakozóval. A Breakout v1.0 kapcsolásán az egyes portok két párhuzamos csatlakozósorra jutnak. A készletpanel a dugaszolós próbapanelen alkalmas az egyes KELE-jelutak kipróbálására. A C.1-en a szenzorok és a hajtás saját, feliratozott csatlakozót kapnak. [Készletpanel szerelési rajza](../adatlapok/sanguino-v10-szereles.pdf) · [A meglévő Sanguino és MAX3232 próbapadi bekötése](../../archiv/tervelozmenyek/hardware/sanguino/lezer-rs232/README.md)
+Az eredeti NYC Resistor Sanguino v1.0 közepén DIP-40 foglalat van, a hosszú széleken kivezetett portokkal, a programozóhoz külön ICSP csatlakozóval. A Breakout v1.0 kapcsolásán az egyes portok két párhuzamos csatlakozósorra jutnak. A készletpanel a dugaszolós próbapanelen alkalmas az egyes KELE-jelutak kipróbálására. A C.1-en a szenzorok és a hajtás saját, feliratozott csatlakozót kapnak. [Készletpanel szerelési rajza](../../archiv/tervelozmenyek/hardware/sanguino/adatlapok/sanguino-v10-szereles.pdf) · [A meglévő Sanguino és MAX3232 próbapadi bekötése](../../archiv/tervelozmenyek/hardware/sanguino/lezer-rs232/README.md)
 
 | Próba | Bekötés az ATmega1284P-PU foglalatán |
 | --- | --- |

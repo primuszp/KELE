@@ -53,7 +53,7 @@ Javaslat rev C-re: hőmérséklet-érzékelő a kocsin (a dőlésmérő hődrift
 
 | # | Hol | Probléma | Állapot |
 | --- | --- | --- | --- |
-| D1 | rendszerterv.md | „HCT125 → RXD0”: a beültetett alkatrész MC74VHCT125A. Az `adatlapok/sn74hct125.pdf` nem a beültetett típus adatlapja (a README helyesen az onsemi MC74VHCT125A-ra mutat). | Szöveg javítva. A PDF-et cserélni vagy törölni kell. |
+| D1 | rendszerterv.md | „HCT125 → RXD0”: a beültetett alkatrész MC74VHCT125A. Az `adatlapok/sn74hct125.pdf` nem a beültetett típus adatlapja (a README helyesen az onsemi MC74VHCT125A-ra mutat). | Szöveg javítva. A [TI adatlap](../archiv/tervelozmenyek/hardware/sanguino/adatlapok/sn74hct125.pdf) a Sanguino archívumába került. |
 | D2 | rendszerterv.md, szenzorok.md | Az ODSL 8 soros kimenete a kézikönyv 3.3.2 pontja szerint **folyamatos adatfolyam, parancsfogadás nélkül** (parancsinterfésze csak az ODSL 30-nak van). A „parancsirány” ezért csak tartalék. A jelölőbit a bájtok **0. bitje**, az érték 14 bites, egysége 0,1 mm. | Pontosítva. JP1 alaphelyzete nyitott. |
 | D3 | rendszerterv.md, mérési ciklus | A Leuze bekapcsolás utáni késleltetése legfeljebb 300 ms, a mért érték csak 10 perc üzemidő után éri el a megadott pontosságot. Az indulási lépésből ez hiányzott. | Kiegészítve. |
 | D4 | rendszerterv.md, átvétel | A pontossági cél hiányzik, pedig a lézer határozza meg: abszolút hiba ±1% 200 mm-ig, ±2% 200–400 mm között; ismételhetőség ±0,25%, illetve ±1%. 300 mm-en ez ±6 mm abszolút és ±3 mm ismétlési hiba. | Hibakeret-bekezdés hozzáadva: a lézer–felület távolság lehetőleg 200 mm alatt legyen, és az eszközt ismert lépcsőn kalibrálni kell. |
