@@ -1,0 +1,81 @@
+﻿Jel;Érték;Gyártó;MPN;Foglalat;Lábnyom;Adatlap
+C5;100n;Vishay;K104K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+C14;100n;Vishay;K104K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+C15;100n;Vishay;K104K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+C16;100n;Vishay;K104K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+C17;10n;Vishay;K103K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+C18;10n;Vishay;K103K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+C20;22µ / 50V;Panasonic;EEU-FC1H220;;KELE_C:CP_Radial_D5.0mm_P2.00mm_KELE;${KIPRJMOD}/../adatlapok/panel/panasonic-fc.pdf
+C21;100n;Vishay;K104K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+C22;100n;Vishay;K104K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+C23;22µ / 50V;Panasonic;EEU-FC1H220;;KELE_C:CP_Radial_D5.0mm_P2.00mm_KELE;${KIPRJMOD}/../adatlapok/panel/panasonic-fc.pdf
+CA1;100n;Vishay;K104K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+CA2;100n;Vishay;K104K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+CA3;100n;Vishay;K104K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+CA4;100n;Vishay;K104K15X7RF5TH5;;KELE_C:C_Disc_D5.1mm_W3.2mm_P5.00mm_KELE;${KIPRJMOD}/adatlapok/vishay-k.pdf
+D1;1N4148;Vishay;1N4148;;KELE_C:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp_KELE;${KIPRJMOD}/adatlapok/1n4148.pdf
+D2;1N4148;Vishay;1N4148;;KELE_C:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp_KELE;${KIPRJMOD}/adatlapok/1n4148.pdf
+D3;1N4148;Vishay;1N4148;;KELE_C:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp_KELE;${KIPRJMOD}/adatlapok/1n4148.pdf
+D4;1N4148;Vishay;1N4148;;KELE_C:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp_KELE;${KIPRJMOD}/adatlapok/1n4148.pdf
+D20;1N5819;Diodes Inc.;1N5819-T;;Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal;${KIPRJMOD}/../adatlapok/panel/diodes-1n5817-1n5819.pdf
+D21;P6KE33A;Littelfuse;P6KE33A;;Diode_THT:D_DO-15_P12.70mm_Horizontal;${KIPRJMOD}/adatlapok/p6ke.pdf
+F2;T 250mA;Littelfuse;37202500411;56000001009;KELE_C:TR5_Littelfuse_560;${KIPRJMOD}/adatlapok/littelfuse-372-dc.pdf
+F3;T 315mA;Littelfuse;37203150411;56000001009;KELE_C:TR5_Littelfuse_560;${KIPRJMOD}/adatlapok/littelfuse-372-dc.pdf
+F5;62mA FF;Littelfuse;0251.062MXL;;KELE_C:PICO_251_P12.70_KELE;${KIPRJMOD}/adatlapok/littelfuse-251.pdf
+F6;62mA FF;Littelfuse;0251.062MXL;;KELE_C:PICO_251_P12.70_KELE;${KIPRJMOD}/adatlapok/littelfuse-251.pdf
+FB1;BL01;Murata;BL01RN1A1D2B;;KELE_C:BL01_P10.16_KELE;${KIPRJMOD}/adatlapok/murata-bl01.pdf
+J1;W03  /  Leuze;Phoenix Contact;1803442;;KELE_C:PhoenixContact_MCV_1,5_4-G-3.81_1x04_P3.81mm_Vertical_KELE;${KIPRJMOD}/../adatlapok/panel/phoenix-1803442.pdf
+J2;W04  /  IS40;Phoenix Contact;1803442;;KELE_C:PhoenixContact_MCV_1,5_4-G-3.81_1x04_P3.81mm_Vertical_KELE;${KIPRJMOD}/../adatlapok/panel/phoenix-1803442.pdf
+J7;W07  /  PUL • DIR • ENA;Phoenix Contact;1803468;;KELE_C:PhoenixContact_MCV_1,5_6-G-3.81_1x06_P3.81mm_Vertical_KELE;${KIPRJMOD}/../adatlapok/panel/phoenix-1803468.pdf
+J8;W08;Samtec;TSW-106-07-G-S;;KELE_C:PinHeader_1x06_P2.54mm_Vertical_KELE;${KIPRJMOD}/../adatlapok/panel/samtec-tsw.pdf
+J9;AVR ISP;Samtec;TSW-103-07-G-D;;KELE_C:PinHeader_2x03_P2.54mm_Vertical_KELE;${KIPRJMOD}/../adatlapok/panel/samtec-tsw.pdf
+J24;W01  /  24 V;JST;B2P-VH(LF)(SN);;KELE_C:JST_VH_B2P-VH_1x02_P3.96mm_Vertical_KELE;${KIPRJMOD}/../adatlapok/panel/jst-vh.pdf
+JP1;TX  /  nyitva;Samtec;TSW-102-07-G-S;;KELE_C:PinHeader_1x02_P2.54mm_Vertical_KELE;${KIPRJMOD}/../adatlapok/panel/samtec-tsw.pdf
+JP2;RX  /  zárva;Samtec;TSW-102-07-G-S;;KELE_C:PinHeader_1x02_P2.54mm_Vertical_KELE;${KIPRJMOD}/../adatlapok/panel/samtec-tsw.pdf
+MOD1;MAX3232;SparkFun;BOB-11189;;KELE_C:MOD1_BOB-11189;${KIPRJMOD}/adatlapok/max3232.pdf
+MOD2;Adafruit 1895;Adafruit;1895;;KELE_C:MOD2_1895;${KIPRJMOD}/adatlapok/fram.pdf
+MOD3;KS0455 V3;Keyestudio;KS0455;;KELE_C:MOD3_KS0455;${KIPRJMOD}/adatlapok/ks0455.pdf
+Q1;2N7000;onsemi;2N7000;;KELE_C:TO-92_Inline_Wide_KELE;${KIPRJMOD}/adatlapok/2n7000.pdf
+Q2;2N7000;onsemi;2N7000;;KELE_C:TO-92_Inline_Wide_KELE;${KIPRJMOD}/adatlapok/2n7000.pdf
+Q3;2N7000;onsemi;2N7000;;KELE_C:TO-92_Inline_Wide_KELE;${KIPRJMOD}/adatlapok/2n7000.pdf
+R1;180R / 5W;Vishay;ALSR05180R0FE12;;KELE_C:ALSR05_P30.48_KELE;${KIPRJMOD}/adatlapok/alsr.pdf
+R2;1k;Yageo;MFR-25FBF52-1K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R3;180R / 5W;Vishay;ALSR05180R0FE12;;KELE_C:ALSR05_P30.48_KELE;${KIPRJMOD}/adatlapok/alsr.pdf
+R4;1k;Yageo;MFR-25FBF52-1K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R5;4k7;Yageo;MFR-25FBF52-4K7;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R6;4k7;Yageo;MFR-25FBF52-4K7;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R7;1k;Yageo;MFR-25FBF52-1K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R8;2k;Yageo;MFR-25FBF52-2K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R9;100R;Yageo;MFR-25FBF52-100R;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R10;47k;Yageo;MFR-25FBF52-47K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R11;100R;Yageo;MFR-25FBF52-100R;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R12;47k;Yageo;MFR-25FBF52-47K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R13;100R;Yageo;MFR-25FBF52-100R;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R14;47k;Yageo;MFR-25FBF52-47K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R15;2k2;Yageo;MFR-25FBF52-2K2;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R16;10k;Yageo;MFR-25FBF52-10K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R17;2k2;Yageo;MFR-25FBF52-2K2;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R23;10k 0.1%;Yageo;MFP-25BRD52-10K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R24;10k 0.1%;Yageo;MFP-25BRD52-10K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R25;10k 0.1%;Yageo;MFP-25BRD52-10K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R26;10k 0.1%;Yageo;MFP-25BRD52-10K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R27;11k 0.1%;Yageo;MFP-25BRD52-11K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R28;10k 0.1%;Yageo;MFP-25BRD52-10K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R29;10k;Yageo;MFR-25FBF52-10K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R30;1M;Yageo;MFR-25FBF52-1M;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R31;1k;Yageo;MFR-25FBF52-1K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R32;1k;Yageo;MFR-25FBF52-1K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R37;10k;Yageo;MFR-25FBF52-10K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R38;680R;Yageo;MFR-25FBF52-680R;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R39;4k7;Yageo;MFR-25FBF52-4K7;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R40;4k7;Yageo;MFR-25FBF52-4K7;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R41;100k;Yageo;MFR-25FBF52-100K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+R42;100k;Yageo;MFR-25FBF52-100K;;KELE_C:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_KELE;${KIPRJMOD}/adatlapok/yageo.pdf
+RT1;100mA PTC;Littelfuse;60R010XU;;KELE_C:60R010_P5.08_KELE;${KIPRJMOD}/adatlapok/ptc.pdf
+U3;SN74AHCT125N;Texas Instruments;SN74AHCT125N;;KELE_C:DIP-14_W7.62mm_KELE;${KIPRJMOD}/adatlapok/sn74ahct125.pdf
+U4;LT1490AIN8;Analog Devices;LT1490AIN8#PBF;;KELE_C:DIP-8_W7.62mm_KELE;${KIPRJMOD}/adatlapok/lt1490a.pdf
+U5;ATmega1284P-PU;Microchip;ATMEGA1284P-PU;A 40-LC-TT;KELE_C:DIP-40_W15.24mm_Socket_KELE;${KIPRJMOD}/../adatlapok/atmega1284p.pdf
+U6;LM4040AIZ-4.1;Texas Instruments;LM4040AIZ-4.1/NOPB;;KELE_C:TO-92_Inline_Wide_KELE;${KIPRJMOD}/../adatlapok/panel/ti-lm4040-n.pdf
+U7;LM2903P;Texas Instruments;LM2903P;;KELE_C:DIP-8_W7.62mm_KELE;${KIPRJMOD}/adatlapok/lm393.pdf
+U8;TSR 1-2450;TRACO Power;TSR 1-2450;;KELE_C:Converter_DCDC_TRACO_TSR-1_THT_KELE;${KIPRJMOD}/../adatlapok/panel/traco-tsr1.pdf
+Y1;16 MHz;Murata;CSTLS16M0X53-B0;;KELE_C:Resonator_Murata_CSTLSxxxX-3Pin_W5.5mm_H3.0mm_KELE;${KIPRJMOD}/../adatlapok/panel/murata-cstls16m0x53.pdf

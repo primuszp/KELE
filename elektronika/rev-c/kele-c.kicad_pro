@@ -1,0 +1,229 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.2,
+        "min_copper_edge_clearance": 0.5,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.3,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.075,
+        "min_track_width": 0.22,
+        "min_via_annular_width": 0.15,
+        "min_via_diameter": 0.7,
+        "min_through_hole_diameter": 0.35,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.12
+      },
+      "track_widths": [
+        0,
+        0.225,
+        0.28,
+        0.4,
+        0.55
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0,
+          "drill": 0
+        },
+        {
+          "diameter": 0.7,
+          "drill": 0.35
+        }
+      ]
+    }
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "kele-c.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.225,
+        "tuning_profile": "",
+        "via_diameter": 0.7,
+        "via_drill": 0.35,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Supply",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.55,
+        "tuning_profile": "",
+        "via_diameter": 0.7,
+        "via_drill": 0.35,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Logic",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
+        "tuning_profile": "",
+        "via_diameter": 0.7,
+        "via_drill": 0.35,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Analog",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.28,
+        "tuning_profile": "",
+        "via_diameter": 0.7,
+        "via_drill": 0.35,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_colors": {},
+    "netclass_assignments": {},
+    "netclass_patterns": [
+      {
+        "netclass": "Supply",
+        "pattern": "/VIN"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/24L"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/VPROT"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/+24S"
+      },
+      {
+        "netclass": "Logic",
+        "pattern": "/+5L"
+      },
+      {
+        "netclass": "Logic",
+        "pattern": "/+5D"
+      },
+      {
+        "netclass": "Logic",
+        "pattern": "/AVCC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/IX"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/IY"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/SH_X"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/SH_Y"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/SX"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/SY"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/ADC_X"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/ADC_Y"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/BUF_X"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/BUF_Y"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/AREF"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/MON_X"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/MON_Y"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "/LIMIT"
+      },
+      {
+        "netclass": "Logic",
+        "pattern": "/GND"
+      }
+    ]
+  },
+  "pcbnew": {
+    "page_layout_descr_file": ""
+  },
+  "sheets": [],
+  "text_variables": {}
+}

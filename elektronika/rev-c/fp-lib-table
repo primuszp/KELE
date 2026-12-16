@@ -1,0 +1,2 @@
+(fp_lib_table (version 7)
+  (lib (name "KELE_C")(type "KiCad")(uri "${KIPRJMOD}/KELE_C.pretty")(options "")(descr "KELE rev C, THT")))
