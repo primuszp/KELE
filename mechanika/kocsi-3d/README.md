@@ -1,5 +1,7 @@
 # A KELE mérőkocsi beépítése
 
+[A két panel és a STEP-modell méretellenőrzése](../../docs/rev-b-meretellenorzes.md) · [Alkatrész-adatlapok](../../elektronika/adatlapok/README.md)
+
 [A mozgó mérőkocsi önálló STEP-összeállítása, rev B](KELE-kocsi-rev-B.step) tartalmazza az alvázat, a görgőket, az érzékelőket, a kábeleket és a fedeles elektronikadobozt a két panellel. A 4 m-es sínpár és a gerendára rögzített szerelvények a teljes KiCad-összeállításban tekinthetők meg. A rajzi és a próbabeépítési méretek eredetét alább részletezzük.
 
 A [KiCad-összeállítás](kele-kocsi.kicad_pro) paneljét a NYÁK-szerkesztőben megnyitva a **Nézet → 3D megjelenítő** paranccsal forgatható a kocsi. A beépítési projekt a huzalozott C.1 rev B panelt, a P1 rev B alkatrészekkel, padokkal és feliratokkal exportált STEP-modelljét és a mozgó kocsi mechanikáját tartalmazza. A fedél alaphelyzetben rejtett. A MECH5 footprint 3D-modelljén a megjelenítést bekapcsolva zárható a doboz. A normál alkatrészmodelleket a KiCad 10 3D-könyvtára biztosítja.
@@ -27,9 +29,17 @@ A felülnézet origója a felső lemez bal felső sarka, az X jobbra, az Y lefel
 | W08, érintkezők | Külön, két érpáros lánctűrő körkábel a rögzített érintkezőkapcsoktól a C.1.J8-ig. Önálló tömszelence a jobb oldalfalon, X = 198, Y = 31, Z = 32 mm. A P1 alatt a hátsó peremnél kerüli meg a szalagot. A modellben a köpeny Ø5,4 mm, a fal próbafurata Ø12 mm. A tömszelence, a furat és a hajlítási sugár a tényleges kábelhez méretezendő. |
 | Helyi kábelek | W02 a P1.J2 és C.1.J3 közötti tápelosztás, W05 a C.1.J5 és P1.J3 közötti UART-köteg, W06 a P1.J4 és a külön HM-10 hordozó közötti kapcsolat. |
 
+## A J9 elérése
+
+A doboz fedelét kell levenni. A P1 panel és a négy távtartó a helyén marad. A panel szélén a **J9 ISP >** felirat mellett van a 18 × 15 mm-es, R2 sarkú nyílás. A W08 elkerüli a dugó útját, a W01 a kivágás mögött halad. A J9 középpontja a felső lemezhez képest (153,73 · 14,46) mm, az 1-es tű (MISO) helye (155 · 17) mm.
+
+![A J9 helyén sárga próbatest, a jobb felső csavar mellett](j9-illesztes.png)
+
+A [12 × 14 mm keresztmetszetű próbatest](modellek/J9-isp-probatest.step) a KiCad beépítési projekt **MECH22** elemén kapcsolható be. Alaphelyzetben a fedéllel együtt rejtett. A sötét pont az 1-es tű helyét jelöli. A zárt kocsi önálló STEP-je a fedelet tartalmazza, a próbatestet kihagyja. A kivágás pereménél a központos próbatest mellett 1,54 mm a legkisebb névleges hézag. A valódi dugó és húzásmentesítő méretét a készleten ellenőrizni kell.
+
 ## Panelrögzítés
 
-A négy közös csavartengely téglalapja 145 × 74 mm. Az alsó menetes bakba a távtartó alsó M3 csapja csavarodik, a hatszögletű váll a C.1-et fogja le. A P1 a távtartók felső vállán fekszik, felül M3 csavar és alátét szorítja hozzájuk. A P1 leszerelése után a C.1 a helyén marad. A 155 × 84 mm-es felső kártya nyitott kivágása 76 mm széles, belső sarkain R3 lekerekítéssel. A J7, J1, J2 és J3 dugói a kivágás felől hozzáférhetők. Az alsó és a felső NYÁK egymás felé néző felülete között névlegesen 25 mm van. [Beépített panelek](panelszendvics.png) · [Felülnézet](felulnezet.png)
+A négy közös csavartengely téglalapja 145 × 74 mm. Az alsó menetes bakba a távtartó alsó M3 csapja csavarodik, a hatszögletű váll a C.1-et fogja le. A P1 a távtartók felső vállán fekszik, felül M3 csavar és alátét szorítja hozzájuk. A P1 leszerelése után a C.1 a helyén marad. A 155 × 84 mm-es [P1 panel](p1-rev-b.png) fő kivágása alul 76 mm széles, belső sarkain R3 lekerekítéssel. A jobb felső részen a híd a J9 mögött halad. A J7, J1, J2 és J3 dugói a kivágás felől hozzáférhetők. Az alsó és a felső NYÁK egymás felé néző felülete között névlegesen 25 mm van. [Beépített panelek](panelszendvics.png) · [Felülnézet](felulnezet.png)
 
 ## Az alsó váz forrása
 

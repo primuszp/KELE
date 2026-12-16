@@ -1,5 +1,7 @@
 # KELE · Keresztszelvény Egyenetlenség Letapogató Eszköz
 
+[Rev B méretellenőrzés és beépítési kérdések](docs/rev-b-meretellenorzes.md) · [Adatlapjegyzék](elektronika/adatlapok/README.md)
+
 A KELE gerendán futó mérőkocsival veszi fel az út keresztszelvényét. **A kocsin két panel működését terveztük meg.** Alul a C.1 mérő- és vezérlőpanel, fölötte négy közös távtartón a P1 táp- és rádiópanel kap helyet. A kocsin lévő ATmega1284P összerendeli a kocsi helyét, a Leuze lézertávolságát és a Kübler két dőlésszögét. A tervezett kezelőfelület Bluetooth LE kapcsolaton kommunikáló mobiltelefon.
 
 ## Projektmappák
