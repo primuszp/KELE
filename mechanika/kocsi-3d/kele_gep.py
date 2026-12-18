@@ -47,7 +47,7 @@ LEMEZ_V = 2.0
 ORSO_HAJTO = (3860.0, -50.0)  # M16 szintezőorsó a hajtásvégen, hajtókarral (fotó: 20170123_161049651)
 ORSO_D = 16.0
 TALP = (70.0, 10.0)
-TELEP_X = (3880.0, 4040.0)  # 2 × 12 V ólomakku lemezdobozban (fotó: 20170123_135256974)
+TELEP_X = (-660.0, -500.0)  # 2 × 12 V ólomakku lemezdobozban, a kerekek mögött (fotó: 20170123_135256974)
 AKKU = (151.0, 65.0, 94.0)
 
 KOCSI_HOME = -103.0  # az S5 kapcsolási tartományának közepe (kocsi_rev_c_ellenorzes: d = 95–110,9)
@@ -216,7 +216,10 @@ def telep():
     tartaly.label, tartaly.color = "telepdoboz", "#d5d8dc"
     akkuk = [doboz(x0 + 4, x0 + 4 + AKKU[0], y0 - 3 - i * (AKKU[1] + 2), y0 - 3 - i * (AKKU[1] + 2) - AKKU[1],
                    z0 + v, z0 + v + AKKU[2], f"akku-12V-{i + 1}", "#1d1f21") for i in range(2)]
-    return bd.Compound(children=[tartaly, *akkuk], label="telep-2x12V")
+    # két laposvas tartókar a kerékkeret véglemezéig, a két kerék közötti sávban
+    karok = [doboz(x1, KEREKKERET_X[0], y, y - 10, KERET_Z[0], KERET_Z[0] + 6, f"tartokar-{i + 1}", "#a9b0b6")
+             for i, y in enumerate((-5.0, -85.0))]
+    return bd.Compound(children=[tartaly, *akkuk, *karok], label="telep-2x12V")
 
 
 # --- Kerekes vég (terelőtárcsa, feszítő, szállítókerekek) -------------------------------------
@@ -332,13 +335,13 @@ def reszlet(kocsi_x, x0, x1, label):
 @model
 def kele_hajtasveg():
     """Nézet: hajtásvég, telep, szintezőláb; a kocsi a jobb Hall előtt."""
-    return reszlet(KOCSI_JOBB, 3350.0, 4100.0, "kele-hajtasveg")
+    return reszlet(KOCSI_JOBB, 3350.0, 4060.0, "kele-hajtasveg")
 
 
 @model
 def kele_kerekes_veg():
     """Nézet: kerekes vég, terelőtárcsa, S2/S5; a kocsi a HOME-on."""
-    return reszlet(KOCSI_HOME, -520.0, 250.0, "kele-kerekes-veg")
+    return reszlet(KOCSI_HOME, -680.0, 250.0, "kele-kerekes-veg")
 
 
 @model

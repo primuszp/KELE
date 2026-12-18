@@ -10,7 +10,7 @@ A terv két huzalozott KiCad-panelt, rendszer-kapocsrajzot és gépészeti beép
 
 | Hely | Beépítés és feladat |
 | --- | --- |
-| Fix gerendavég | A 24 V-os telep, az ágvédelem, a leállítóegység, a kontaktor, a léptetőmeghajtó és a motor a vázon van. A motor fogasszíjon mozgatja a kocsit. A hajtásdoboz a modellben a jobb végen áll. |
+| Fix gerendavég | A 24 V-os telep, az ágvédelem, a leállítóegység, a kontaktor, a léptetőmeghajtó és a motor a vázon van. A motor fogasszíjon mozgatja a kocsit. A hajtásdoboz a modellben a jobb végen áll, a telep a bal, kerekes végen, a kerekek mögött; a 24 V-os tápkábel a gerenda mentén fut át. |
 | Kocsialváz | A sárga alsó lemez alján a Leuze lefelé néz. Kábele a felső lemez meglévő 25 × 20 mm-es ablakán jut fel. A Kübler az alsó lemez tetején, elfektetve ül. Külön felső furaton csak a kábel szabad vége halad át. |
 | Panelpár | A 200 × 100 × 4 mm-es ezüst felfogatón lévő dobozban alul a C.1 főpanel, fölötte a P1 táp- és rádiópanel ül. Mindkettő 155 × 84 mm. A négy közös M3 csavartengely osztása 145 × 74 mm. A P1 a C.1-et leszorító négy távtartóra fekszik. A 25 mm-es távtartóhossz szerelési célméret. |
 | Telefon | Bluetooth LE kapcsolaton adja meg a menet paramétereit, fogadja a mérési rekordokat és nyugtázza a tartós mentést. A pozíciót és a szenzoradatokat a kocsi vezérlője rendeli össze. |

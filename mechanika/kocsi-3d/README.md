@@ -34,7 +34,7 @@ cad run mechanika/kocsi-3d/kele_gep_ellenorzes.py
 2. **Referencia.** A kocsi balra indul, amíg a rámpája az S5 HOME kapcsolót nem nyitja. Ez a nullpont. Utána a bal Hall, majd az S2 túlfutáskapcsoló következne; a lánc végén a gumiütköző áll.
 3. **Mérés.** A NEMA 23-as léptetőmotor tengelykapcsolón át a 30 fogas hajtótárcsát forgatja. A nyitott HTD 5M szíj két vége a kocsin van befogva, a másik végen a feszíthető terelőtárcsán fordul. A kocsi pontról pontra halad, megáll, és a Leuze lézer lefelé az útig mér, a Kübler dőlésmérő a gerenda dőlését adja.
 4. **Védelem.** A jobb végen a Hall, majd az S3 jelez. Az S1 vészgomb a modellben a hajtásvég burkolatán van; a fotón a gerenda oldalán látszik, a pontos helye mérendő. Az S1, S2 és S3 az SR1-en át a K1-et ejti, ami a motor 24 V-ját bontja.
-5. **Táp.** A hajtásvégi dobozban két 12 V-os ólomakku sorba kötve adja a 24 V-ot a hajtásnak és a kocsinak.
+5. **Táp.** A kerekes végen, a kerekek mögötti dobozban két 12 V-os ólomakku sorba kötve adja a 24 V-ot. A kábel a gerenda mentén megy át a hajtásvégre.
 
 | Rész | Méret és hely | Forrás |
 | --- | --- | --- |
@@ -43,7 +43,7 @@ cad run mechanika/kocsi-3d/kele_gep_ellenorzes.py
 | Hajtó- és terelőtárcsa | 30 fog, osztókör Ø47,7, tengely Z = −55,3; hajtó X = 3800, terelő X = −300 | **becslés** a fotóról |
 | Hajtásvég | Horganyzott lemezkeret X = 3740 … 3880, Ø12 tengely két karimás csapágyban, NEMA 23 motor a külső oldalon, burkolat, S1 | fotók (20170105, 20170126) |
 | Szintezőláb | M16 orsó X = 3860, Ø70 talp, 150 mm-es hajtókar fogantyúval | fotó (20170123_161049651); hossz **becslés** |
-| Telep | 2 × 12 V, 151 × 65 × 94 mm, lemezdoboz X = 3880 … 4040 | fotó (20170123_135256974) |
+| Telep | 2 × 12 V, 151 × 65 × 94 mm, lemezdoboz X = −660 … −500 a kerekek mögött, két laposvas karral a kerékkereten | fotó (20170123_135256974); a karok **becslés** |
 | Kerekes vég | Lemezkeret X = −442 … −220, Ø20 tengely X = −360, két Ø260 × 85 kerék, M8 feszítőcsavarok | fotó (20170109_125821919); kerékméret **becslés** |
 | Út | A sín alja 148 mm-rel az út felett (a kerék adja), 40 mm-es tetőszelvény középen | **feltételezés** |
 
@@ -51,9 +51,9 @@ cad run mechanika/kocsi-3d/kele_gep_ellenorzes.py
 
 **Amit a modell nem tartalmaz.** A kábelvezető lánc útja és tálcája ismeretlen, ezért kimaradt. A motor és a meghajtó rögzítése, a burkolat pontos alakja, a fotón látható oldalsó kapcsoló és a csavarok közelítések. A tárcsa fogszáma, a kerékméret és az útmagasság mérésre vár. A kocsi lemeze a vezetőfalak között 0 mm-es hézaggal fut (a meglévő kocsimodell szerint); a valós oldaljátékot mérni kell.
 
-![A hajtásvég: keret, motor, burkolat, szintezőláb és telep](kele-gep-hajtasveg.png)
+![A hajtásvég: keret, motor, burkolat és szintezőláb](kele-gep-hajtasveg.png)
 
-![A kerekes vég: szállítókerekek és terelőtárcsa, a kocsi a HOME-on](kele-gep-kerekes-veg.png)
+![A kerekes vég: szállítókerekek, terelőtárcsa és a telepdoboz a kerekek mögött, a kocsi a HOME-on](kele-gep-kerekes-veg.png)
 
 ![Mérés: a lézer az út felé mér](kele-gep-meres.png)
 
