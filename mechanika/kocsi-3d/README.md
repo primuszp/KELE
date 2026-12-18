@@ -34,7 +34,7 @@ cad run mechanika/kocsi-3d/kele_gep_ellenorzes.py
 2. **Referencia.** A kocsi balra indul, amíg a rámpája az S5 HOME kapcsolót nem nyitja. Ez a nullpont. Utána a bal Hall, majd az S2 túlfutáskapcsoló következne; a lánc végén a gumiütköző áll.
 3. **Mérés.** A NEMA 23-as léptetőmotor tengelykapcsolón át a 30 fogas hajtótárcsát forgatja. A nyitott HTD 5M szíj két vége a kocsin van befogva, a másik végen a feszíthető terelőtárcsán fordul. A kocsi pontról pontra halad, megáll, és a Leuze lézer lefelé az útig mér, a Kübler dőlésmérő a gerenda dőlését adja.
 4. **Védelem.** A jobb végen a Hall, majd az S3 jelez. Az S1 vészgomb a modellben a hajtásvég burkolatán van; a fotón a gerenda oldalán látszik, a pontos helye mérendő. Az S1, S2 és S3 az SR1-en át a K1-et ejti, ami a motor 24 V-ját bontja.
-5. **Táp.** A kerekes végen, a kerekek mögötti dobozban két 12 V-os ólomakku sorba kötve adja a 24 V-ot. A kábel a gerenda mentén megy át a hajtásvégre.
+5. **Táp.** A kerekes végen, a kerekek mögötti dobozban két 12 V-os ólomakku sorba kötve adja a 24 V-ot. Rögzített főkábel viszi a gerenda mentén a hajtásvégi dobozba, onnan az energialánc a kocsira.
 
 | Rész | Méret és hely | Forrás |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ cad run mechanika/kocsi-3d/kele_gep_ellenorzes.py
 
 **Javítás a végütközőkön.** A szíj útja három korábbi tervhibát mutatott meg a [vegutkozok.step](modellek/vegutkozok.step)-ben. A felső ág a végkereszttartók teteje alatt fut, ezért azokba 22 × 6 mm-es szíjkivágás került. A kapcsolópolc kocsi felőli merevítőperemét a visszatérő ág keresztezte, ezért a perem a polc külső szélére került. Ugyanez az ág a polctartó függőleges karimáján is átment, ezért abba 22 × 9 mm-es kivágás került. A javítást a `vegutkozok()` függvény végzi, és a STEP is ebből készül.
 
-**Amit a modell nem tartalmaz.** A kábelvezető lánc útja és tálcája ismeretlen, ezért kimaradt. A motor és a meghajtó rögzítése, a burkolat pontos alakja, a fotón látható oldalsó kapcsoló és a csavarok közelítések. A tárcsa fogszáma, a kerékméret és az útmagasság mérésre vár. A kocsi lemeze a vezetőfalak között 0 mm-es hézaggal fut (a meglévő kocsimodell szerint); a valós oldaljátékot mérni kell.
+**Amit a modell nem tartalmaz.** A kábelvezető lánc kimaradt. A fotók szerint a gerendában fekszik a szíj mellett, a fix vége a hajtásvégen, a mozgó vége a kocsi rugós szíjvégénél van ([táp- és jelút](../../docs/akkumulator-es-kabelkoteg.md#mozgó-és-dobozon-belüli-kötegek)); a lánc mérete és a pontos sávja felmérésre vár. A motor és a meghajtó rögzítése, a burkolat pontos alakja, a fotón látható oldalsó kapcsoló és a csavarok közelítések. A tárcsa fogszáma, a kerékméret és az útmagasság mérésre vár. A kocsi lemeze a vezetőfalak között 0 mm-es hézaggal fut (a meglévő kocsimodell szerint); a valós oldaljátékot mérni kell.
 
 ![A hajtásvég: keret, motor, burkolat és szintezőláb](kele-gep-hajtasveg.png)
 
