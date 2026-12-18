@@ -1,6 +1,6 @@
 # C.1 · Beültetési alkatrészjegyzék
 
-A rev B KiCad-kapcsolásból kiolvasott 84 villamos pozíció azonos érték szerint csoportosítva. Az összeállítás a csatlakozókat, jumpereket és a mérőpontot is tartalmazza. [Kapcsolási rajz](kicad/kele-c1.pdf) · [Beültetési rajz](kicad/beultetes.svg) · [Adatlapjegyzék](adatlapok/README.md)
+A rev B KiCad-kapcsolásból kiolvasott 84 villamos pozíció azonos érték szerint csoportosítva. Az összeállítás a csatlakozókat, jumpereket és a mérőpontot is tartalmazza. [Kapcsolási rajz](kicad/kele-c1.pdf) · [Beültetési rajz](kicad/beultetes.svg) · [Adatlapjegyzék](../../elektronika/adatlapok/README.md)
 
 | Pozíció | Db | KiCad-érték vagy funkció | Gyártó · MPN |
 | --- | ---: | --- | --- |
@@ -45,4 +45,4 @@ A rev B KiCad-kapcsolásból kiolvasott 84 villamos pozíció azonos érték sze
 
 **Beszerzési részletek.** Az MPN és a gyártó mindkét kapcsolási rajzon és NYÁK-on rejtett `MPN` és `Manufacturer` mezőként szerepel, így a KiCad BOM-exportja közvetlenül rendelhető listát ad. A TP1 csupasz mérőpad, ki van zárva a BOM-ból. J1–J3 Phoenix Contact 1803442, J7 1803468. U2 kivitele MB85RC256VPNF-G-JNERE1. U5-höz a 15,24 mm sortávú DIP-40 foglalat külön szerelési tétel. A két 180 Ω-os sönt egyenként kilenc 180 Ω-os, 1 W-os, 2512 méretű ellenállásból áll (3 × 3 soros-párhuzamos lánc). 0,1%-os 2512-es vékonyréteg ellenállás a szokásos gyártóknál nem kapható, ezért a rev B 1%-os, ±100 ppm/K-es Vishay CRCW2512180RFKEG-t ír elő. A lánc garantált kezdeti tűrése ±1% (178,2–181,8 Ω). A két tengely erősítését külön kalibráljuk 4 és 20 mA-en, majd 12 mA-en ellenőrizzük a középpontot. A hőfoktényező 40 K-en legfeljebb 0,4% meredekségváltozást okoz, ez a skála végén kb. 0,3°; a Kübler saját hődriftje (0,03°/K, 40 K-en 1,2°) ennél nagyobb. Rev C-ben 0,1%-os, ±25 ppm/K-es 1206-os Vishay TNPW1206180RBEEA (0,52 W) is szóba jöhet: 24 V-os hibánál a lánc 3,2 W-ot vesz fel, tagonként kb. 0,36 W-ot, ezt a 0,52 W-os tok is bírja. Ehhez új lábnyom kell. A lézer és a dőlésmérő, a HM-10 modul és adaptere, a motor és meghajtó, a tápegységek, a védőkör, a dugók, a kábelkötegek és a doboz külön rendszeralkatrészek.
 
-A külön építendő [P1 panel alkatrészjegyzéke](tap-radio/README.md) és a [rendszer táp- és kábeljegyzéke](../docs/akkumulator-es-kabelkoteg.md) tartalmazza a helyi 5 V-os és 3,3 V-os fokozatot, a 24 V-os telepet és a gerendavégi ágvédelmeket.
+A külön építendő [P1 panel alkatrészjegyzéke](tap-radio/README.md) és a [rendszer táp- és kábeljegyzéke](../../docs/akkumulator-es-kabelkoteg.md) tartalmazza a helyi 5 V-os és 3,3 V-os fokozatot, a 24 V-os telepet és a gerendavégi ágvédelmeket.

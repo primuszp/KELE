@@ -38,7 +38,7 @@ with TemporaryDirectory() as tmp:
                     '--all-track-errors', '--severity-all', '--exit-code-violations',
                     '-o', Path(tmp) / 'drc.rpt', root / 'kele-c.kicad_pcb'], check=True)
     nets, components = export(sch, Path(tmp))
-    old, _ = export(root.parent / 'kicad/kele-c1.kicad_sch', Path(tmp))
+    old, _ = export(root.parents[1] / 'archiv/rev-b/kicad/kele-c1.kicad_sch', Path(tmp))
 
 bom = read_csv('alkatreszek.csv')
 space = read_csv('helyigeny.csv')
@@ -52,10 +52,14 @@ for ref, c in components.items():
     require(record['MPN'] in space[ref]['Típusjelölt'], (ref, 'helyigény'))
     require(Path(record['Adatlap'].replace('${KIPRJMOD}', str(root))).is_file(), (ref, 'PDF'))
 
-# Az AVR és a kábeloldali szerződés maradjon kompatibilis a C.1-gyel.
+# Az AVR és a kábeloldali szerződés maradjon kompatibilis a C.1-gyel; a rev C csak a C.1-ben szabad lábakat foglalhat.
+REV_C_UJ = {'U5.25': 'HALL_L', 'U5.26': 'HALL_R'}
 for pin, net in old.items():
     if pin.split('.')[0] in ('U5', 'J1', 'J2', 'J7', 'J8', 'J9', 'JP1', 'JP2'):
         actual = nets[pin]
+        if pin in REV_C_UJ:
+            require(net.startswith('unconnected-') and actual == REV_C_UJ[pin], (pin, net, actual))
+            continue
         require(net == actual or (net.startswith('unconnected-') and actual.startswith('unconnected-')),
                 (pin, net, actual))
 
@@ -83,9 +87,15 @@ pins('R30', 'LIMIT TILT_FAULT_N')
 pins('R38', '+5L AREF')
 pins('MOD1', 'LASER_CMD - LASER_TX - +5L GND TXD1 GND RXD1 -')
 pins('MOD2', '+5L GND GND SCL SDA GND GND GND')
-pins('MOD3', '- BT_RX BT_TX GND +5L STATE')
+pins('MOD3', 'STATE BT_RX BT_TX GND +5L -')
 pins('U3', 'GND BT_TX BLE_BUFFER GND STATE CONNECTED GND - GND +5L - GND +5L +5L')
 pins('RT1', '+5L +5D')
+# Hall-végállások: J10 1 +5L, 2 bal, 3 jobb, 4 GND; nyitott nyelőjű kimenet, 10k felhúzó.
+pins('J10', '+5L HALL_L HALL_R GND')
+pins('R43', '+5L HALL_L')
+pins('R44', '+5L HALL_R')
+# W07: 1 PUL+, 2 PUL−, 3 DIR+, 4 DIR−, 5 ENA+, 6 ENA−; a + oldal az RT1 utáni +5D.
+pins('J7', '+5D PUL_N +5D DIR_N +5D ENA_N')
 for i, axis in enumerate('XY'):
     pins(f'F{i+5}', f'I{axis} SH_{axis}')
     pins(f'R{2*i+1}', f'SH_{axis} GND')
@@ -96,6 +106,8 @@ for i, axis in enumerate('XY'):
     pins(f'R{24+i*2}', f'MON_{axis} GND')
 for i, name in enumerate(('STEP', 'DIR', 'ENA')):
     pins(f'Q{i+1}', f'GND {name}_G {("PUL", "DIR", "ENA")[i]}_N')
+    pins(f'R{9+2*i}', f'{name} {name}_G')
+    pins(f'R{10+2*i}', f'{name}_G GND')
 for i, name in enumerate(('HOME_IN', 'K1_IN')):
     pins(f'D{1+2*i}', f'+5L {name}')
     pins(f'D{2+2*i}', f'{name} GND')

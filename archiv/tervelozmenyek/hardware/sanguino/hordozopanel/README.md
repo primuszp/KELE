@@ -1,6 +1,6 @@
 # KELE hordozópanel
 
-**Archív tervdokumentum.** Az aktuális változat a [KELE C.1](../../../../../elektronika/kicad/README.md).
+**Archív tervdokumentum.** Az aktuális változat a [KELE C.1](../../../../rev-b/kicad/README.md).
 
 
 

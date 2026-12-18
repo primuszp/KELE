@@ -1,6 +1,6 @@
 # A Kübler dőlésmérő azonosítása és a próbapadi bekötés
 
-**Archív tervdokumentum.** Az aktuális változat a [KELE C.1](../../../../../elektronika/kicad/README.md).
+**Archív tervdokumentum.** Az aktuális változat a [KELE C.1](../../../../rev-b/kicad/README.md).
 
 
 A címkén **8.IS40.22121**, **10–30 V DC** és **4–20 mA** szerepel. A gyári rendelési kulcs szerint a kód két tengelyt, **±45°** tartományt, áramkimenetet, 10–30 V táplálást és M12 csatlakozót jelöl. A házon lévő nyilak adják meg az X és Y pozitív irányát. [Adatlap, 350–351. oldal](../../../../../elektronika/adatlapok/kuebler-is40.pdf)
@@ -45,7 +45,7 @@ A beépített ±45°-os típusnál az egyenes átviteli karakterisztika névlege
 | 0° | 12 mA | 2,16 V | 442 |
 | +45° | 20 mA | 3,60 V | 737 |
 
-Legyen `N` a 10 bites ADC nyers kódja (0–1023), `Vref` a mért referencia voltban, `R` az adott tengely söntje ohmban. Az ATmega ADC névleges lépésköze `Vref / 1024`. [ATmega1284P adatlap](../../../../../elektronika/adatlapok/atmega1284p.pdf)
+Legyen `N` a 10 bites ADC nyers kódja (0–1023), `Vref` a mért referencia voltban, `R` az adott tengely söntje ohmban. Az ATmega ADC névleges lépésköze `Vref / 1024`. [ATmega1284P adatlap](../../../../../elektronika/adatlapok/microchip-atmega1284p.pdf)
 
 ```text
 U_V    ≈ N × Vref / 1024

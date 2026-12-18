@@ -1,6 +1,6 @@
 # A KELE lézerkábelének bekötése a Sanguinóba
 
-**Archív tervdokumentum.** Az aktuális változat a [KELE C.1](../../../../../elektronika/kicad/README.md).
+**Archív tervdokumentum.** Az aktuális változat a [KELE C.1](../../../../rev-b/kicad/README.md).
 
 
 A Leuze ODSL 8/D4-400-S12 távolságadatát a lézer M12/6 érintkezője adja ki RS-232 jelszinten. A KELE-kábel **sárga** ere ezt viszi a panel **J1/3** pontjára. A MAX3232 alakítja át a jelet a Sanguino UART1 bemenetéhez. A lézer és az illesztő külön tápágat kap.

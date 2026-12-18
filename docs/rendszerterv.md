@@ -1,8 +1,10 @@
 # KELE • A keresztszelvény-mérő rendszerterve
 
+> **Rev C:** a leírás a rev B elnevezéseit (C.1 főpanel, P1 táppanel, W02/W05/W06) használja. A kocsi elektronikája ma az egypaneles [rev C](../elektronika/rev-c/DESIGN.md): a J1, J2, J7, J8, J9 és a W03, W04, W07, W08 változatlan, a P1 és a W02/W05/W06 elmaradt, a betáp a W01-en a J24-re érkezik.
+
 A mérőkocsi fogasszíjhajtással halad a gerendán, és kijelölt pontokban megáll az útfelület fölött. Minden ponthoz a referenciahelytől számított keresztirányú hely, a lézerrel mért távolság és a kocsi két dőlésszöge tartozik. A cél a kalibrált útkeresztszelvény előállítása úgy, hogy a nyers adatok és az érvénytelen minták utólag is visszakereshetők legyenek.
 
-A terv két huzalozott KiCad-panelt, rendszer-kapocsrajzot és gépészeti beépítési modellt tartalmaz. A mérési ciklus, a telefonos kezelés és a hibakezelés alább leírt működése fejlesztési specifikáció. A beültetett gép működését, pontosságát és megállási útját méréssel kell igazolni. [Fejlesztési állapot](allapot.md) · [Felülvizsgálat és rev B javaslatok](felulvizsgalat.md) · [Firmware-specifikáció](firmware-specifikacio.md)
+A terv két huzalozott KiCad-panelt, rendszer-kapocsrajzot és gépészeti beépítési modellt tartalmaz. A mérési ciklus, a telefonos kezelés és a hibakezelés alább leírt működése fejlesztési specifikáció. A beültetett gép működését, pontosságát és megállási útját méréssel kell igazolni. [Fejlesztési állapot](allapot.md) · [Felülvizsgálat és rev B javaslatok](../archiv/rev-b/felulvizsgalat.md) · [Firmware-specifikáció](firmware-specifikacio.md)
 
 ## A gerenda és a mérőkocsi
 
@@ -15,7 +17,7 @@ A terv két huzalozott KiCad-panelt, rendszer-kapocsrajzot és gépészeti beép
 
 Az archív vázrajz szerinti gerendahossz **4000 mm**. A hasznos mérési hossz a felszerelt kocsin, a HOME-hoz és a biztonságos lassítási pontokhoz képest mérendő. A felső lemez négy rögzítőcsapján a Ø14 mm az alátét külső átmérője. A csapmenet és a szükséges átmenőfurat a gépen ellenőrizendő. [Méretrajz](../mechanika/felfogato.pdf) · [Szerelési méretek és KiCad 3D](../mechanika/kocsi-3d/README.md)
 
-![A két panel és a négy közös távtartó a kocsiban](../mechanika/kocsi-3d/panelszendvics.png)
+![A két panel és a négy közös távtartó a kocsiban](../archiv/rev-b/mechanika/panelszendvics.png)
 
 ## Tápellátás és a három mozgó kábel
 
@@ -29,13 +31,13 @@ A P1-en a D1 után a D2 TVS (SMBJ28A) vágja a tranzienseket, az F2-vel védett 
 | W07 • hajtásvezérlés | Egybefüggő szalagkábel, a lánc és a szíjfeszítő felől, alulról felvezetve közvetlenül a C.1.J7-hez. Az 1–2. érintkező a PUL, a 3–4. a DIR, az 5–6. az ENA jelpár. A modellben a szalag 32 mm széles, a felső lemez próbarése 40 × 10 mm. A tényleges szalagot élvédővel és hajlítási rádiusszal együtt kell bepróbálni. |
 | W08 • üzemi visszajelzések | Külön, két érpáros hajlékony körkábel saját jobb oldali tömszelencével. A C.1.J8/1–2 a bal HOME nyitóérintkezője, az 5–6 a K1 záró segédérintkezője. A 3–4. hely üres a dugóban. A két érintkező saját jelvisszavezetést kap. |
 
-A kocsin belül W02 köti a P1.J2 tápkimenetét a C.1.J3-hoz. W03 a Leuze kábele a C.1.J1-re, W04 a Kübler kábele a C.1.J2-re. W05 a C.1.J5 és P1.J3 közötti rádiós jelköteg, W06 a P1.J4-et köti a HM-10 adapteréhez. [Csatlakozók felülnézete](../mechanika/kocsi-3d/csatlakozok-felulnezet.png) · [Lábkiosztás és vezetékszínek](bekotes.md)
+A kocsin belül W02 köti a P1.J2 tápkimenetét a C.1.J3-hoz. W03 a Leuze kábele a C.1.J1-re, W04 a Kübler kábele a C.1.J2-re. W05 a C.1.J5 és P1.J3 közötti rádiós jelköteg, W06 a P1.J4-et köti a HM-10 adapteréhez. [Csatlakozók felülnézete](../archiv/rev-b/mechanika/csatlakozok-felulnezet.png) · [Lábkiosztás és vezetékszínek](bekotes.md)
 
-![A kocsi csatlakozói és a kábelek bekötési helyei](../mechanika/kocsi-3d/csatlakozok-felulnezet.png)
+![A kocsi csatlakozói és a kábelek bekötési helyei](../archiv/rev-b/mechanika/csatlakozok-felulnezet.png)
 
 ## Mérőjelek, kommunikáció és hajtás
 
-A C.1 rev B főpanelen foglalatos, 5 V-ról működő, 16 MHz-es ATmega1284P-PU látja el a Sanguino szerepét. A két hardveres soros port külön szolgálja ki a lézert és a rádiót. [C.1 kapcsolási rajz](../elektronika/kicad/kele-c1.pdf) · [P1 kapcsolási rajz](../elektronika/tap-radio/kele-p1.pdf)
+A C.1 rev B főpanelen foglalatos, 5 V-ról működő, 16 MHz-es ATmega1284P-PU látja el a Sanguino szerepét. A két hardveres soros port külön szolgálja ki a lézert és a rádiót. [C.1 kapcsolási rajz](../archiv/rev-b/kicad/kele-c1.pdf) · [P1 kapcsolási rajz](../archiv/rev-b/tap-radio/kele-p1.pdf)
 
 | Funkció | A jel útja |
 | --- | --- |
@@ -45,7 +47,7 @@ A C.1 rev B főpanelen foglalatos, 5 V-ról működő, 16 MHz-es ATmega1284P-PU 
 | Motorvezérlés • J7 | PD5/OC1A adja a STEP-et, PD6 az irányt, PD7 az üzemi engedélyt. A Q1–Q3 kimeneti fokozatok a meghajtó három optobemenetének negatív ágát kapcsolják, a páratlan kapcsok az RT1 PTC-vel leválasztott +5D sínen vannak. |
 | Helyzet és napló | S5 HOME → PB4, K1 visszajelzés → PB2, mindkettő 2,2 kΩ felhúzással, BAV99 bilinccsel és 4,7 kΩ + 10 nF szűréssel. Az U2 MB85RC256V FRAM a PC0/SCL és PC1/SDA I²C buszon tárolja a rekordokat. A J9 ISP szolgál a vezérlő programozására. |
 
-![A két panel teljes beültetése, alkatrészoldali nézet](../mechanika/kocsi-3d/teljes-beultetes.png)
+![A két panel teljes beültetése, alkatrészoldali nézet](../archiv/rev-b/mechanika/teljes-beultetes.png)
 
 ## Belső végálláskapcsolók és leállítás
 
@@ -53,7 +55,7 @@ A bal végkereszttartóra belülről rögzített rövid konzol hordja az **S5 HO
 
 ![A teljes gerenda, a két belső kapcsolókonzol és a kocsi működtetőrámpája](../mechanika/kocsi-3d/gerenda-vegallasok.png)
 
-A modellben a bal végtől az S2 görgője 105 mm-re, az S5-é 147 mm-re áll. Balra haladva a kocsi először az S5-öt éri el, majd további 42 mm után az S2-t. Az S3 a jobb végtől 78 mm-re van. A rámpa görgővonala a belső sínfaltól 38 mm-re fut. A 6 mm-es működtetőút és a konzolok furathelyei próbaméretek. A konzol alja 6,3 mm-rel a lézer optikai ablaka alá ér, a sugártól oldalra. [Forgatható KiCad-modell](../mechanika/kocsi-3d/kele-kocsi.kicad_pcb)
+A modellben a bal végtől az S2 görgője 105 mm-re, az S5-é 147 mm-re áll. Balra haladva a kocsi először az S5-öt éri el, majd további 42 mm után az S2-t. Az S3 a jobb végtől 78 mm-re van. A rámpa görgővonala a belső sínfaltól 38 mm-re fut. A 6 mm-es működtetőút és a konzolok furathelyei próbaméretek. A konzol alja 6,3 mm-rel a lézer optikai ablaka alá ér, a sugártól oldalra. [Forgatható KiCad-modell](../archiv/rev-b/mechanika/kele-kocsi.kicad_pcb)
 
 A HOME az üzemi referencia. A jobb üzemi végpontot a vezérlő a HOME-tól számított, bemért hasznos út alapján éri el, előtte lassít. Az S1 helyi vészleállító és az S2/S3 két-két kényszernyitású nyitóérintkezője a fix oldali SR1 két felügyelt csatornájára csatlakozik. Túlfutáskor az SR1 elejti a K1 kontaktort, amely bontja az A3 hajtás betápját. A kocsi a K1 külön segédérintkezőjét olvassa vissza. A tükörérintkezős kontaktor-ellenőrzés és a kézi visszaállítás helyben történik. A leállításhoz a mikrovezérlő és a rádió működésétől független áramút tartozik. [Szerkeszthető kapocsrajz](../elektronika/rendszer/kele-rendszer.kicad_sch)
 
@@ -76,7 +78,7 @@ A kapcsolás pontjától a mechanikus ütközőig rendelkezésre álló út mind
 | Határfelület | Megállapítás és tervezési döntés |
 | --- | --- |
 | Leuze → MAX3232 → UART1 | Külön 24 V-os szenzortáp és 5 V-os logika. A sárga M12/6 ér a J1/3-ra, a MAX3232 logikai vevőkimenete PD2/RXD1-re jut. 9600 baud, 8N1 mellett a vonali felső határ 960 bájt/s. A katalógus szerinti 200 mérés/s és két bájt/minta 400 bájt/s hasznos adat. A bejövő folyam mozgás közben is ürítendő. Hibás bájtsorrend, UART framing/overrun vagy időtúllépés után dobd el a fél párt; a következő szabályos pártól lehet újraszinkronizálni. |
-| IS40 → ADC0/1 | X és Y külön 180 Ω-os eredő söntön, a C.1 panelen 1 kΩ után ADG7421F túl­feszültség-leválasztón és ADC-oldali szűrésen át a 4,096 V-os külső referenciájú ADC-re érkezik. Névleg 180–900 kód, nulla körül 540. A szakadás és tartományhiba kapjon külön hibajelzést; a küszöbökhöz a szenzor és a referencia tűrése szükséges. Az X és Y meredeksége és nullpontja külön tárolandó. Motorindításkor és tartóáramnál is mérni kell az AREF, a ferrittel szűrt AVCC és az analóg 0 V zaját. Az ADG7421F hibajelét (PC2) a firmware minden mintaablakban olvassa. [Kalibrálás](szenzorok.md) · [Kapcsolási rajz](../elektronika/kicad/kele-c1.kicad_sch) |
+| IS40 → ADC0/1 | X és Y külön 180 Ω-os eredő söntön, a C.1 panelen 1 kΩ után ADG7421F túl­feszültség-leválasztón és ADC-oldali szűrésen át a 4,096 V-os külső referenciájú ADC-re érkezik. Névleg 180–900 kód, nulla körül 540. A szakadás és tartományhiba kapjon külön hibajelzést; a küszöbökhöz a szenzor és a referencia tűrése szükséges. Az X és Y meredeksége és nullpontja külön tárolandó. Motorindításkor és tartóáramnál is mérni kell az AREF, a ferrittel szűrt AVCC és az analóg 0 V zaját. Az ADG7421F hibajelét (PC2) a firmware minden mintaablakban olvassa. [Kalibrálás](szenzorok.md) · [Kapcsolási rajz](../archiv/rev-b/kicad/kele-c1.kicad_sch) |
 | UART0 ↔ HM-10 | PD1 → 1 kΩ/2 kΩ osztó → P1 U3, 3,3 V-os puffer → modul RX. TX és PIO1 → két 5 V-os VHCT125A csatorna → PD0 és PB3; kihúzott W05 mellett R41 és R42 rögzíti a nyugalmi szintet. Ellenőrizni kell a feszültségosztó legnagyobb kimenetét, valamint az eltérő tápbekapcsolási sorrend melletti visszatáplálást. A modul PIO1 állapota és egy alkalmazási életjel együtt figyelendő: a rádiókapcsolat aktív maradhat befagyott telefonnál is. ISP használható az UART0 felszabadítására; soros feltöltésnél a VHCT125A → RXD0 ágat (JP2) jumperrel le kell választani a programozó TX-ről. |
 | STEP/DIR/ENA és hajtás | PD5/OC1A, PD6 és PD7 külön illesztőkön megy a meghajtóra. Az ENA polaritását, az optobemenetek áramát és időzítését igazolni kell. A meghajtó tartóárama és a nyugalmi várakozás befolyásolja az ADC zaját és a kocsi rezgését. Túláram vagy tiltás után a számolt pozíció elveszti érvényességét. |
 | Táp és leállítás | F1 és K1 a hajtást, F2 a szenzorokat, F3 a logikát és a naplót táplálja. A K1 bontásakor a vezérlő működésben maradhat. A motoráram saját vezetőn tér vissza a RET0 csillagpontra. A söntök és a MAX3232 a W01 műszerági visszavezetéséhez csatlakoznak. A tényleges kábelhossz melletti földeltolást, túlfeszültséget és fékutat mérni kell. Az AVR brown-out és watchdog resetje mozgástiltott állapotba vezessen. |
@@ -85,7 +87,7 @@ A kapcsolás pontjától a mechanikus ütközőig rendelkezésre álló út mind
 
 ## A még nyugtázatlan pontok naplója
 
-A C.1 U2 pozíciójában **MB85RC256V** szerepel, 32 KiB nem felejtő I²C FRAM, 5 V-on közvetlenül illeszkedik a vezérlőhöz. PC0/SCL = DIP 22, PC1/SDA = DIP 23. A0–A2 és WP = 0 V (7 bites cím 0x50). A memória mellett 100 nF, a két buszvezetékre egy-egy 4,7 kΩ felhúzó +5L-re. Rövid, dobozon belüli buszon 100 kHz-ről induljon; szkóppal ellenőrizendő a felfutás. [Gyártói adatlap](../elektronika/adatlapok/mb85rc256v.pdf)
+A C.1 U2 pozíciójában **MB85RC256V** szerepel, 32 KiB nem felejtő I²C FRAM, 5 V-on közvetlenül illeszkedik a vezérlőhöz. PC0/SCL = DIP 22, PC1/SDA = DIP 23. A0–A2 és WP = 0 V (7 bites cím 0x50). A memória mellett 100 nF, a két buszvezetékre egy-egy 4,7 kΩ felhúzó +5L-re. Rövid, dobozon belüli buszon 100 kHz-ről induljon; szkóppal ellenőrizendő a felfutás. [Gyártói adatlap](../elektronika/adatlapok/fujitsu-mb85rc256v.pdf)
 
 - 512 bájt két váltott, generációszámos és CRC-vel védett fejlécnek; a többi **504 × 64 bájtos** rekesz. Egy rekeszhez egy verziózott, ellenőrzőösszeges rekord tartozik. Legalább egy helyet tarts fenn lezáráshoz. Például 3000 mm hossz és 10 mm mintaköz mellett a két végponttal 301 mérési rekord keletkezik. Finomabb osztásnál a telefon menet közben felszabadíthatja a már elmentett pontokat.
 - Új rekordhoz előbb érvénytelenítsd a szabad rekesz régi lezárójelét, írd a tartalmat és CRC-t, majd utolsó műveletként a lezárójelet. Indításkor a fejlécek és a rekeszek ellenőrzésével álljon helyre a sorrend. Félbemaradt írás kimaradásként jelölendő. Az utolsó teljes rekordig a mérés visszaolvasható; a reset pillanatában még készülő pont újramérendő. Érvénytelen fejlécek esetén diagnosztika és mentés következzen automatikus törlés helyett.
@@ -95,7 +97,7 @@ A C.1 U2 pozíciójában **MB85RC256V** szerepel, 32 KiB nem felejtő I²C FRAM,
 
 ## Pontossági keret
 
-A két szenzor gyártói adatai együtt adják a hibakeretet. [Szenzoradatok és kalibrálás](szenzorok.md) · [Felülvizsgálat](felulvizsgalat.md) · [Firmware-specifikáció](firmware-specifikacio.md)
+A két szenzor gyártói adatai együtt adják a hibakeretet. [Szenzoradatok és kalibrálás](szenzorok.md) · [Felülvizsgálat](../archiv/rev-b/felulvizsgalat.md) · [Firmware-specifikáció](firmware-specifikacio.md)
 
 | Hibaforrás | Gyártói adat | Hatás a profilra |
 | --- | --- | --- |

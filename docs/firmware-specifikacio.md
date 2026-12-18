@@ -1,6 +1,8 @@
 # KELE C.1 · Firmware-specifikáció (1. változat)
 
-Ez a leírás a [rendszerterv](rendszerterv.md) mérési ciklusát és naplóját bájtpontos, közvetlenül implementálható formára hozza. A kezdeti számértékek próbaértékek; a gépen mért értékekkel kell felülírni őket, és a kalibrációs verzióval együtt tárolni. [Felülvizsgálat](felulvizsgalat.md)
+> **Rev C:** a leírás a rev B elnevezéseit (C.1 főpanel, P1 táppanel, W02/W05/W06) használja. A kocsi elektronikája ma az egypaneles [rev C](../elektronika/rev-c/DESIGN.md): a J1, J2, J7, J8, J9 és a W03, W04, W07, W08 változatlan, a P1 és a W02/W05/W06 elmaradt, a betáp a W01-en a J24-re érkezik.
+
+Ez a leírás a [rendszerterv](rendszerterv.md) mérési ciklusát és naplóját bájtpontos, közvetlenül implementálható formára hozza. A kezdeti számértékek próbaértékek; a gépen mért értékekkel kell felülírni őket, és a kalibrációs verzióval együtt tárolni. [Felülvizsgálat](../archiv/rev-b/felulvizsgalat.md)
 
 ## Környezet és biztosítékbitek
 
@@ -26,6 +28,8 @@ A watchdog a firmware-ből indul 250 ms-mal, rendszer-reset üzemmódban. Minden
 | PB1 (2) | END | Tartalék bemenet, belső felhúzó. |
 | PB3 (4) | CONNECTED | HM-10 PIO1 (`AT+PIO11`: magas = kapcsolat). |
 | PC2 (24) | TILT_FAULT_N | Bemenet (R36 1 kΩ felhúzó a panelen). Alacsony = ADG7421F túlfeszültség-hiba, a mintavételi ablak érvénytelen. |
+| PC3 (25) | HALL_L | Bemenet, belső felhúzó nélkül (R43 10 kΩ a panelen). Alacsony = a bal Hall a mágnes felett. Élre retesz, lásd lent. |
+| PC4 (26) | HALL_R | Mint fent, R44, jobb oldal. |
 | PB0 (1), PD4 (18) | — | Szabad. Kimenetként alacsony szintre állítandó. |
 | PA0 / ADC0 (40) | ADC_X | ADC, `DIDR0` digitális bemenet tiltva. Referencia: **csak külső AREF (`REFS1:0 = 00`)**, mert az AREF-en az U6 4,096 V-os referencia van; AVCC vagy belső referencia választása rövidre zárná. Az `ADMUX` írása előtt ellenőrzött állandót használj. |
 | PA1 / ADC1 (39) | ADC_Y | Mint fent. |
@@ -54,9 +58,18 @@ A megszakítások teendője: UART RX → bájt + 1 ms-os időbélyeg + FE/DOR bi
 
 A K1 bontása, a túlfutás és a vészleállító a hardveres védőkörben tilt; a firmware ezt csak észleli és naplózza.
 
+### Hall-végállások
+
+A két Hall-kapcsoló nem biztonsági funkció, csak lágy végállás: a gépet mindig az S2/S3 → SR1 → K1 lánc állítja le. A Hall a túlfutáskapcsoló előtt 13–14 mm-rel kapcsol. A kimenet csak addig alacsony, amíg az érzékelő a mágnes felett van, ezért a firmware a lefutó élt irány szerint reteszeli:
+
+- Balra haladva a HALL_L lefutó éle, jobbra haladva a HALL_R lefutó éle beállítja az adott oldal reteszét, és azonnali lassítást, majd megállást kér. Megállás után csak az ellenkező irányú mozgás engedélyezett.
+- A retesz akkor törlődik, amikor a kocsi ellenkező irányban áthalad a mágnesen (felfutó él), vagy új HOME után.
+- Ha mozgás közben a K1_OK megszűnik, a retesztől függetlenül `FAULT` jön.
+- Induláskor alacsony Hall-szint esetén az oldal reteszelt állapotban indul.
+
 ## Referenciafelvétel (HOME)
 
-A HOME nyitóérintkező: nyitott érintkező és szakadt ér egyformán magas szintet ad. Az S5 és az S2 görgője 42 mm-re van egymástól, ezért a gyors közelítés sebessége csak akkora lehet, amelynél a teljes megállási út a kapcsolási úttal és tartalékkal együtt jóval 42 mm alatt marad.
+A HOME nyitóérintkező: nyitott érintkező és szakadt ér egyformán magas szintet ad. Balra haladva sorban az S5 (HOME), a bal Hall és az S2 kapcsol. Az S5 teljes benyomása és a Hall között csak 13 mm van, ezért a HOME-keresésben a bal Hall lefutó éle `FAULT: HOME_OVERRUN`: a gyors közelítés túl gyors. Az S5 és az S2 görgője 42 mm-re van egymástól, ezért a gyors közelítés sebessége csak akkora lehet, amelynél a teljes megállási út a kapcsolási úttal és tartalékkal együtt jóval 42 mm alatt marad.
 
 1. Ha induláskor a HOME magas, a kocsi lassan jobbra indul, legfeljebb `HOME_RELEASE_MAX` = 60 mm-t. Ennek nagyobbnak kell lennie annál a hossznál, amelyen a kocsi rámpája az S5-öt nyitva tartja (a bal ütközőtől mérve), különben a bal szélen álló kocsi téves hibát kap; a gépen mérendő és szükség szerint növelendő. Ha a jel nem vált alacsonyra, `FAULT: HOME_OPEN` (szakadás vagy beragadt rámpa).
 2. Gyors közelítés balra `V_HOME_FAST` sebességgel, lépéskorlát: gerendahossz + 100 mm. Magas élnél lassítás és megállás.

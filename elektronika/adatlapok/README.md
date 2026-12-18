@@ -1,22 +1,23 @@
-# KELE · rev B adatlapok
+# KELE · Adatlapok
 
-A két KiCad-kapcsolás **100 cikkszámos beültetési helyéhez** van helyi PDF. Az azonos sorozatba tartozó változatok közös adatlapot használhatnak. A rendelési számot a megfelelő sorban kell kiválasztani. A TP1 csupasz mérőpad, a H1–H4 mindkét panelen rögzítőfurat.
+**Minden aktív adatlap ebben az egy mappában van, egységes `gyártó-típus.pdf` névvel** (kisbetű, ékezet nélkül, kötőjellel; például `ti-sn74ahct125.pdf`, `littelfuse-372.pdf`). Ha egy adatlap több típust is lefed, a sorozat neve áll benne (`ti-lm2903.pdf` az LM393/LM2903 közös lapja).
 
-| Jegyzék | Pozíció | Különböző cikkszám | Tartalom |
-| --- | ---: | ---: | --- |
-| [C.1 mérő- és vezérlőpanel](c1.md) | 83 | 36 | ATmega, érzékelőillesztők, referencia, hajtásjelek és passzív alkatrészek |
-| [P1 táp- és rádiópanel](p1.md) | 17 | 15 | Tápvédelem, átalakítók, rádióillesztés és JST csatlakozók. Külön tétel a két TR5 foglalat. |
+| Jegyzék | Tartalom |
+| --- | --- |
+| [Rev C alkatrészlista](../rev-c/alkatreszlista.md) | A 83 beültetési hely 44 tétele és a kocsira kerülő kiegészítők darabszámmal, gyártóval, cikkszámmal, adatlappal és készletállapottal. |
+| [Rev C alkatrészválasztás](rev-c.md) | Tételenként a lábkiosztás, az ellenőrzési pontok és a források. |
+| [Rev B (archív)](../../archiv/rev-b/adatlapok/) | A C.1 és a P1 jegyzéke és a csak rev B-ben használt alkatrészek adatlapjai. |
 
-[KiCad- és méretellenőrzés](../../docs/rev-b-meretellenorzes.md) · [Rendszerrajz](../rendszer/kele-rendszer.kicad_sch) · [Kábeljegyzék](../../docs/akkumulator-es-kabelkoteg.md) · [Kocsi és rögzítések](../../mechanika/kocsi-3d/README.md)
+[Rendszerrajz](../rendszer/kele-rendszer.kicad_sch) · [Kábeljegyzék](../../docs/akkumulator-es-kabelkoteg.md) · [Kocsi és rögzítések](../../mechanika/kocsi-3d/README.md)
 
 ## A kocsi érzékelői és a gerendavégi hajtás
 
 | Jel | Egység | Helyi forrás |
 | --- | --- | --- |
-| B1 | Leuze ODSL 8/D4-400-S12 | [Kézikönyv](leuze-odsl8-muszaki-leiras.pdf), 4.1 és 4.3 ábra · [A példány típustáblája](leuze-tipustabla.jpg) |
+| B1 | Leuze ODSL 8/D4-400-S12 | [Kézikönyv](leuze-odsl8.pdf), 4.1 és 4.3 ábra · [A példány típustáblája](leuze-odsl8-tipustabla.jpg) |
 | B2 | Kübler 8.IS40.22121 | [IS40](kuebler-is40.pdf), a 2. PDF-oldalon méretek és bekötés |
-| A4 | HM-10 BLE | [V303 modulleírás](hm-10-v303.pdf). A hordozó méretét és a tényleges modulváltozatot külön kell ellenőrizni. |
-| M1 | Klavio NEMA 23, 23LC064-025-8W-F10 | [Kereshető adatlap](23lc064-025-8w-f10.pdf) · [Eredeti szkennelt példány](klavio-nema23-v1-szkennelt.pdf) |
+| MOD3 | ZS-040 BLE-hordozó (HM-10 / BT05) | [HM-10 V303 modulleírás](jnhuamao-hm-10.pdf). A hordozó méretét és a tényleges modulváltozatot a példányon kell ellenőrizni. |
+| M1 | Klavio NEMA 23, 23LC064-025-8W-F10 | [Kereshető adatlap](klavio-23lc064-025-8w-f10.pdf) · [Eredeti szkennelt példány](klavio-nema23-szkennelt.pdf) |
 | A3 | T2CNC meghajtó | [Meglévő készülék fényképe](../../archiv/prototipus/Képek/Építés%20(2017)/20170210_144325249_iOS.jpg). A pontos típus és a hozzá tartozó adatlap hiányzik. |
 
 ### M1 azonosítása
@@ -32,11 +33,11 @@ Mindkét Klavio dokumentum a négyoldalas 1.0 változat. Az 1. oldalon a **23LC0
 | Csoport | Mi hiányzik a véglegesítéshez? |
 | --- | --- |
 | BT1, A1, A2, F0, F1, F4, K1, SR1, S0–S5 | Pontos típusok és adatlapok. A rendszerrajz funkciókat ad meg. A kapcsolók működtetési útja, rögzítése és a terhelések DC adatai különösen fontosak. |
-| Kocsiszerelés | DIP-40 foglalat, rövidzárdugó, Phoenix ellendarabok, tüskesorok kábeloldali párjai, krimpérintkezők, tényleges M12 dugók és HM-10 hordozó. A megnevezett JST házak a [P1 jegyzékben](p1.md) szerepelnek. |
+| Kocsiszerelés | DIP-40 foglalat, rövidzárdugó, Phoenix ellendarabok, tüskesorok kábeloldali párjai, krimpérintkezők, tényleges M12 dugók. A panelhez tartozó dugók és házak az [alkatrészlista](../rev-c/alkatreszlista.md) kiegészítői között szerepelnek. |
 | Mechanika és W01–W08 | Görgők, szíj és tárcsa, lánc, kábelek, tömszelencék, élvédők, doboz és távtartók. Kereskedelmi alkatrésznél cikkszám és méretlap, egyedi darabnál ellenőrzött méretrajz szükséges. |
 
 ## Az adatlapok eredete
 
-A [panel](panel/) mappában a panelalkatrészek adatlapjai találhatók. A korábban hivatkozott teljes IC-adatlapok és rendszerleírások a jelen mappában maradtak. Az új PDF-ek letöltési helyét a két jegyzék **Forrás** hivatkozásai rögzítik, köztük gyártói dokumentumok forgalmazói másolatait is.
+A letöltési helyeket a [rev C alkatrészválasztás](rev-c.md) **forrás** hivatkozásai rögzítik, köztük gyártói dokumentumok forgalmazói másolatait is. A `sparkfun-bob-11189.pdf` a SparkFun termékoldala, a `maxim-max3232.pdf` a rajta lévő IC adatlapja. A `klavio-23lc064-025-8w-f10.pdf` a motor adatlapja; a fájlnév a motor típusjele, nem memória-IC.
 
-A korábbi automatikus letöltés naplói a [C.1](../kicad/datasheets/manifest.json) és a [P1](../tap-radio/datasheets/manifest.json) projektben maradtak. A régi, TSR 1-2450 néven letöltött [YLPTEC katalóguslap](../tap-radio/datasheets/ylptec-tsr-1-24xx-nem-traco.pdf) más gyártóhoz tartozik. P1.U1 forrása a [TRACO Power TSR 1 adatlapja](panel/traco-tsr1.pdf). A régi általános Murata katalógus helyett P1.C4-hez a [pontos GRM31MR71H104KA01 specifikáció](panel/grm31mr71h104ka01.pdf) tartozik.
+A rev B automatikus letöltési naplói és az eredeti nevű letöltések a [C.1](../../archiv/rev-b/kicad/datasheets/manifest.json) és a [P1](../../archiv/rev-b/tap-radio/datasheets/manifest.json) archív projektjében maradtak. A régi, TSR 1-2450 néven letöltött [YLPTEC katalóguslap](../../archiv/rev-b/tap-radio/datasheets/ylptec-tsr-1-24xx-nem-traco.pdf) más gyártóhoz tartozik; az U8 forrása a [TRACO Power TSR 1 adatlapja](traco-tsr1.pdf).

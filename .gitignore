@@ -291,3 +291,7 @@ $RECYCLE.BIN/
 /mechanika/kocsi-3d/*.kicad_prl
 /mechanika/kocsi-3d/~*.lck
 /mechanika/kocsi-3d/*-backups/
+/archiv/rev-b/*/*.kicad_prl
+/archiv/rev-b/*/~*.lck
+/archiv/rev-b/*/*-backups/
+/archiv/rev-b/mechanika/*.kicad_prl

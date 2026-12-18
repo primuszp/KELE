@@ -1,6 +1,6 @@
 # KELE · a mérési pont útja
 
-**Archív tervdokumentum.** Az aktuális változat a [KELE C.1](../../../../elektronika/kicad/README.md).
+**Archív tervdokumentum.** Az aktuális változat a [KELE C.1](../../../rev-b/kicad/README.md).
 
 
 
@@ -29,7 +29,7 @@ A kész Sanguino 1284P-PU modult a B.1 hordozó és a vele közös négy távtar
 
 | Beépítési hely | Elhelyezés és csatlakozás |
 | --- | --- |
-| Alváz alja | Leuze ODSL 8/D4-400-S12, 20–400 mm. A DWG 48 × 15 mm-es vetületet jelöl. A lézerablak látótere és az M12 dugó szerelési helye a teljes úton maradjon szabad. A készülék oldalnézetét a [gyártói rajz 4.1. ábrája](../../../../elektronika/adatlapok/leuze-odsl8-muszaki-leiras.pdf) adja meg. |
+| Alváz alja | Leuze ODSL 8/D4-400-S12, 20–400 mm. A DWG 48 × 15 mm-es vetületet jelöl. A lézerablak látótere és az M12 dugó szerelési helye a teljes úton maradjon szabad. A készülék oldalnézetét a [gyártói rajz 4.1. ábrája](../../../../elektronika/adatlapok/leuze-odsl8.pdf) adja meg. |
 | Alváz teteje, az ezüst lemez alatt | Kübler 8.IS40.22121, névleges 60 × 30 × 20 mm-es ház. A szenzort mereven az alvázhoz kell rögzíteni. Az X és Y tengely irányát a sínhez képest jelölni kell. Mindkét szenzor saját kábelét a közös platformnyílásnál élvédelem és a kocsin húzásmentesítés védi. [IS40 adatlap](../../../../elektronika/adatlapok/kuebler-is40.pdf) |
 | Ezüst platform | Feltételezett 200 × 100 mm-es lemez. A 196 × 96 mm-es doboz 3 mm-es falával a 155 × 84 mm-es hordozó körül a végeken 17,5 mm, a hosszú oldalakon 3 mm marad. A fenék, a csavarok és a tömszelencék is a lemez vetületén belül férjenek el. |
 | Doboz alsó szintje | J1 lézer, J2 dőlés, J3 táp, J5 BLE, J7 hajtás, J8 HOME/END/K1. A söntök, MAX3232, ADC-védelem, FRAM és logikai illesztők a hordozón vannak. Az antenna fölött műanyag fedél és fémmentes tér szükséges. |
@@ -64,7 +64,7 @@ A kész Sanguino 1284P-PU modult a B.1 hordozó és a vele közös négy távtar
 
 ## A még nyugtázatlan pontok naplója
 
-Tervezett alkatrész az **MB85RC256V**, 32 KiB nem felejtő I²C FRAM, 5 V-on közvetlenül illeszkedik a vezérlőhöz. PC0/SCL = DIP 22, PC1/SDA = DIP 23. A0–A2 és WP = 0 V (7 bites cím 0x50). A memória mellett 100 nF, a két buszvezetékre egy-egy 4,7 kΩ felhúzó +5L-re. Rövid, dobozon belüli buszon 100 kHz-ről induljon; szkóppal ellenőrizendő a felfutás. [Gyártói adatlap](../../../../elektronika/adatlapok/mb85rc256v.pdf)
+Tervezett alkatrész az **MB85RC256V**, 32 KiB nem felejtő I²C FRAM, 5 V-on közvetlenül illeszkedik a vezérlőhöz. PC0/SCL = DIP 22, PC1/SDA = DIP 23. A0–A2 és WP = 0 V (7 bites cím 0x50). A memória mellett 100 nF, a két buszvezetékre egy-egy 4,7 kΩ felhúzó +5L-re. Rövid, dobozon belüli buszon 100 kHz-ről induljon; szkóppal ellenőrizendő a felfutás. [Gyártói adatlap](../../../../elektronika/adatlapok/fujitsu-mb85rc256v.pdf)
 
 - 512 bájt két váltott, generációszámos és CRC-vel védett fejlécnek; a többi **504 × 64 bájtos** rekesz. Egy rekeszhez egy verziózott, ellenőrzőösszeges rekord tartozik. Legalább egy helyet tarts fenn lezáráshoz. Például 3000 mm hossz és 10 mm mintaköz mellett a két végponttal 301 mérési rekord keletkezik. Finomabb osztásnál a telefon menet közben felszabadíthatja a már elmentett pontokat.
 - Új rekordhoz előbb érvénytelenítsd a szabad rekesz régi lezárójelét, írd a tartalmat és CRC-t, majd utolsó műveletként a lezárójelet. Indításkor a fejlécek és a rekeszek ellenőrzésével álljon helyre a sorrend. Félbemaradt írás kimaradásként jelölendő. Az utolsó teljes rekordig a mérés visszaolvasható; a reset pillanatában még készülő pont újramérendő. Érvénytelen fejlécek esetén diagnosztika és mentés következzen automatikus törlés helyett.

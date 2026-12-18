@@ -5,7 +5,7 @@
 **Eszköz:** [kicad-happy](https://github.com/aklofas/kicad-happy) 3.0.2 (6b9767e), Python 3.15
 **Lefuttatott elemzők:** `analyze_schematic.py`, `analyze_pcb.py --full --schematic`, `cross_analysis.py`, `analyze_emc.py`, `analyze_thermal.py`, `analyze_gerbers.py` (ideiglenesen generált CAM-kimeneten), `diff_analysis.py`, `lifecycle_audit.py`, `sync_datasheets_lcsc.py`, BOM-visszaírás: `edit_properties.py`
 **Utolsó futás:** C.1 `2026-11-27_0847`, P1 `2026-11-27_0849`
-**Elemzési adatok:** `elektronika/kicad/analysis/` és `elektronika/tap-radio/analysis/` (a JSON-fájlokat a git nem követi, a `manifest.json`-t igen)
+**Elemzési adatok:** `archiv/rev-b/kicad/analysis/` és `archiv/rev-b/tap-radio/analysis/` (a JSON-fájlokat a git nem követi, a `manifest.json`-t igen)
 
 ## Áttekintés
 
@@ -55,7 +55,7 @@ Az elemző az U6-ot 4,1 V-os feszültségreferenciaként (AD-DET), az U2-t LDO-k
 
 | Kategória | Mire vonatkozik |
 | --- | --- |
-| Adatlappal ellenőrizve | Leuze ODSL 8 (bekötés, táp, időzítés, teach), Kübler IS40 (bekötés, kimenet, pontosság), ADG7421F (lábkiosztás, tápfeszültség-tartomány), LM4040 (SOT-23 lábkiosztás, minimális áram), ATmega1284P (biztosítékbitek, BOD); lásd [felülvizsgálat](felulvizsgalat.md) és [szenzorok](szenzorok.md) |
+| Adatlappal ellenőrizve | Leuze ODSL 8 (bekötés, táp, időzítés, teach), Kübler IS40 (bekötés, kimenet, pontosság), ADG7421F (lábkiosztás, tápfeszültség-tartomány), LM4040 (SOT-23 lábkiosztás, minimális áram), ATmega1284P (biztosítékbitek, BOD); lásd [felülvizsgálat](felulvizsgalat.md) és [szenzorok](../../docs/szenzorok.md) |
 | Nyers fájl alapján ellenőrizve | Kapcsolási rajz–NYÁK egyezés (KiCad DRC parity 0), 84 alkatrész, 88 lábnyom a C.1-en (4 szerelőfurattal), panelkontúr 155 × 84 mm |
 | Elemzőből átvéve | Feszültségosztók, RC-szűrők, hidegítés, a Gerber-rétegek teljessége |
 | Csak következtetés | A GP-001/RP-001 leletek kis sebességű jelekre gyakorolt hatása (lásd lent) |
@@ -89,7 +89,7 @@ Adatlapra hivatkozó „ellenőrizve” jelzést továbbra is csak a fent felsor
 - **SPICE-szimuláció:** nem futott. A gépen nincs parancssori ngspice, LTspice vagy Xyce; a KiCad csak `ngspice.dll`-t hoz. Telepítés után az R7/R8 UART-osztó és az RC-szűrők (R2/C6, R4/C7) szimulálhatók.
 - **Hőelemzés:** az elemző az MPN-ekkel is lefutott, de 0 alkatrészt értékelt, mert ehhez adatlap-kivonat (`datasheets/extracted/`) kellene. Kézi becslés: MCP1700 kb. 85 mW (TO-92), sönt 20 mA-nél 72 mW, TSR 1-2450 veszteség kb. 0,3 W; egyik sem kritikus.
 - **Életciklus-audit:** lefutott (C.1: 33, P1: 13 egyedi MPN), de mind „unknown”, mert a gépen nincs DigiKey-, Mouser- vagy element14-API-kulcs (LC-004). Kulccsal (`DIGIKEY_CLIENT_ID` stb.) ugyanez a parancs ad állapotot. Kézi megjegyzés: az ATmega1284P-PU és a MAX3232ESE+ aktív, a DIP-40 tok hosszú távú elérhetőségét a Microchip nem garantálja.
-- **Adatlap-szinkron:** az LCSC-szinkron (`sync_datasheets_lcsc.py`) 12 adatlapot töltött le: C.1-re a 0805L010YR, 2N7002,215, ADG7421FBCPZ-RL7, ATMEGA1284P-PU, BLM18PG221SN1D, RC0805FR-071ML (`elektronika/kicad/datasheets/`), P1-re a négy JST-csatlakozó, a GRM31MR71H104KA01L és a TSR 1-2450 (`elektronika/tap-radio/datasheets/`). A többi MPN-re az LCSC kereső nem adott találatot, vagy a szkript hibára futott (`AttributeError`). A kulcsfontosságú IC-k adatlapjai kézzel az `elektronika/adatlapok` mappában vannak. Adatlap-kivonat nem készült.
+- **Adatlap-szinkron:** az LCSC-szinkron (`sync_datasheets_lcsc.py`) 12 adatlapot töltött le: C.1-re a 0805L010YR, 2N7002,215, ADG7421FBCPZ-RL7, ATMEGA1284P-PU, BLM18PG221SN1D, RC0805FR-071ML (`archiv/rev-b/kicad/datasheets/`), P1-re a négy JST-csatlakozó, a GRM31MR71H104KA01L és a TSR 1-2450 (`archiv/rev-b/tap-radio/datasheets/`). A többi MPN-re az LCSC kereső nem adott találatot, vagy a szkript hibára futott (`AttributeError`). A kulcsfontosságú IC-k adatlapjai kézzel az `elektronika/adatlapok` mappában vannak. Adatlap-kivonat nem készült.
 - **Deep Review JSON** (`deep_review.json`) nem készült; az alkatrészszintű összevetést a korábbi felülvizsgálatok végezték.
 
 ## Értékelés

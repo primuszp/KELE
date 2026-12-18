@@ -391,7 +391,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/W08-erintkezok.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/W08-erintkezok.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -1902,7 +1902,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/S2-bal-tulfutas.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/S2-bal-tulfutas.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -1965,7 +1965,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/szenzorok.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/szenzorok.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -3397,7 +3397,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/W04.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/W04.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -4279,7 +4279,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/rogzitett-kabelkoteg.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/rogzitett-kabelkoteg.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -4633,7 +4633,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/doboz.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/doboz.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -5039,7 +5039,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/W07-szalag.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/W07-szalag.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -5177,7 +5177,7 @@
 				(xyz 0 0 -90)
 			)
 		)
-		(model "${KIPRJMOD}/../../elektronika/kicad/modellek/JP2-athidalo.step"
+		(model "${KIPRJMOD}/../kicad/modellek/JP2-athidalo.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5442,7 +5442,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/S3-jobb-tulfutas.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/S3-jobb-tulfutas.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -5589,7 +5589,7 @@
 			(uuid "2c7e3b7a-0da0-480a-8fba-1cc8a8051f6d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../elektronika/kicad/modellek/CSTLS16M0X53.step"
+		(model "${KIPRJMOD}/../kicad/modellek/CSTLS16M0X53.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6372,7 +6372,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/alvaz.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/alvaz.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -6850,7 +6850,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/fedel.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/fedel.step"
 			(hide yes)
 			(offset
 				(xyz 0 0 -16.595)
@@ -9167,7 +9167,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/W03.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/W03.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -10244,7 +10244,7 @@
 			(uuid "1311c844-120f-43bd-89db-a88fa8c40480")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../elektronika/kicad/modellek/ADG7421F-CP-10-16.step"
+		(model "${KIPRJMOD}/../kicad/modellek/ADG7421F-CP-10-16.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10307,7 +10307,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/vegutkozok.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/vegutkozok.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -10800,7 +10800,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/felso-lemez.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/felso-lemez.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -10924,7 +10924,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/sinpar.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/sinpar.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -11476,7 +11476,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/S5-HOME.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/S5-HOME.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)
@@ -11803,7 +11803,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/kocsi-rampa.step"
+		(model "${KIPRJMOD}/../../../mechanika/kocsi-3d/modellek/kocsi-rampa.step"
 			(offset
 				(xyz 0 0 -16.595)
 			)

@@ -324,7 +324,7 @@
 (text "2 × NC / kapcsoló → SR1 → K1" (at 485 210 0) (effects (font (size 1.55 1.55)) (justify left top)) (uuid e3d5b333-9a58-4545-8bf2-91ccaa76f0d7))
 (text "Belső végkonzolok: bal S2 + S5, jobb S3." (at 485 217 0) (effects (font (size 1.55 1.55)) (justify left top)) (uuid 1ae1b332-dc02-4d2c-81b2-f628aab27d33))
 (text "S5 HOME → W08 → C.1.J8/1–2" (at 485 224 0) (effects (font (size 1.55 1.55)) (justify left top)) (uuid b27345d8-13d7-4240-8feb-f8007507ecc5))
-(text "Jobb üzemi végpont: szoftveres." (at 485 231 0) (effects (font (size 1.55 1.55)) (justify left top)) (uuid d284bc1c-d96f-4309-b830-e811677d7650))
+(text "Végállásjelzés: 2 Hall a kocsin → J10, csak jelzés." (at 485 231 0) (effects (font (size 1.55 1.55)) (justify left top)) (uuid d284bc1c-d96f-4309-b830-e811677d7650))
 (text "KOCSI  ·  TÁP, HAJTÁSKÁBEL ÉS LÉZER" (at 15 251 0) (effects (font (size 2.1 2.1)) (justify left top)) (uuid 19ea417c-61ec-5dfc-ba72-cb789fa76505))
 (text "KOCSI  ·  KÉT ÁRAMHUROK ÉS RÁDIÓ" (at 15 315 0) (effects (font (size 2.1 2.1)) (justify left top)) (uuid 8f6ffb51-f3af-577d-8529-4e4d56b185ff))
 (text "¹ SR1 funkcionális kapocsnevek. A2, SR1, K1, az akkuvédelem és a biztosítók végleges kiválasztását a bekötési leírás és a terhelési próba határozza meg." (at 15 379 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid e12934ea-38f9-57f2-8a76-0891fe499f1e))

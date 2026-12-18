@@ -1,6 +1,6 @@
 # KELE hordozópanel · A.3 gyártási adatok
 
-**Archív tervdokumentum.** Az aktuális változat a [KELE C.1](../../../../../../elektronika/kicad/README.md).
+**Archív tervdokumentum.** Az aktuális változat a [KELE C.1](../../../../../rev-b/kicad/README.md).
 
 
 [Gerber és Excellon egy ZIP-ben](KELE-A3-Gerber-Excellon.zip) · [Fájlok külön](A3) · [1:1 szerelési rajz](../sanguino-illeszkedes.svg)
@@ -30,7 +30,7 @@ Az alábbi típusok a gyártási csomaghoz választott alkatrészek. A Phoenix C
 | Pozíció | Beültethető kivitel | Egyezés a hordozóval |
 | --- | --- | --- |
 | U1 | MAX3232ESE+, keskeny SOIC-16 | Névleges test 3,9 × 9,9 mm, 1,27 mm lábosztás. A padok sorai 5,4 mm-re vannak egymástól. [ADI SOIC tokrajzok, S16+1](https://www.analog.com/en/resources/packaging-quality-symbols-footprints/package-index.html) |
-| U2 | MB85RC256VPNF-G-JNERE1, SOP-8 150 mil | 3,90 × 4,90 mm test, 1,27 mm osztás, 6,00 mm névleges lábterpesz. A pontos rendelési utótag lényeges. [RAMXEED típusválaszték](https://www.ramxeed.com/products/feram/i3.html) · [Helyi adatlap](../../../../../../elektronika/adatlapok/mb85rc256v.pdf) |
+| U2 | MB85RC256VPNF-G-JNERE1, SOP-8 150 mil | 3,90 × 4,90 mm test, 1,27 mm osztás, 6,00 mm névleges lábterpesz. A pontos rendelési utótag lényeges. [RAMXEED típusválaszték](https://www.ramxeed.com/products/feram/i3.html) · [Helyi adatlap](../../../../../../elektronika/adatlapok/fujitsu-mb85rc256v.pdf) |
 | U3 | SN74HCT125D, TI D0014A | 3,9 × 8,65 mm névleges test. A TI mintarajza szerint a pad 1,55 × 0,60 mm, a sorok távolsága 5,4 mm, az osztás 1,27 mm. A megnövelt felület miatt a környező vezetékek nyomvonala is módosult. [TI adatlap, D0014A Example Board Layout](https://www.ti.com/lit/ds/symlink/sn74hct125.pdf) |
 | U4 | ADG7421FBCPZ-RL7, CP-10-16 | 3 × 2 mm-es, tízlábú LFCSP, 0,50 mm osztás, két ötös sor, középső forrasztópad nélkül. A panelen a 3 mm-es oldal a lábsorokkal párhuzamos. [ADI adatlap, 2. és 58. ábra](https://www.analog.com/media/en/technical-documentation/data-sheets/adg7421f.pdf) |
 | Q1–Q3 | Nexperia 2N7002, SOT23 | 1,9 mm távolság az azonos oldali lábak között. A padok sorrendje G, S, D. [Nexperia tok- és forrasztási rajz](https://assets.nexperia.com/documents/data-sheet/2N7002.pdf) |

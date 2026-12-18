@@ -1,10 +1,12 @@
 # Szenzorok és kalibrálás
 
-A két szenzor adatait a gyártói dokumentációból vettük át, és mellé írtuk, mit jelentenek a C.1 rev B tervre és a mérésre. [Leuze műszaki leírás](../elektronika/adatlapok/leuze-odsl8-muszaki-leiras.pdf) · [Kübler IS40 adatlap](../elektronika/adatlapok/kuebler-is40.pdf) · [Vezetékszínek és kiosztás](bekotes.md)
+> **Rev C:** a leírás a rev B elnevezéseit (C.1 főpanel, P1 táppanel, W02/W05/W06) használja. A kocsi elektronikája ma az egypaneles [rev C](../elektronika/rev-c/DESIGN.md): a J1, J2, J7, J8, J9 és a W03, W04, W07, W08 változatlan, a P1 és a W02/W05/W06 elmaradt, a betáp a W01-en a J24-re érkezik.
+
+A két szenzor adatait a gyártói dokumentációból vettük át, és mellé írtuk, mit jelentenek a C.1 rev B tervre és a mérésre. [Leuze műszaki leírás](../elektronika/adatlapok/leuze-odsl8.pdf) · [Kübler IS40 adatlap](../elektronika/adatlapok/kuebler-is40.pdf) · [Vezetékszínek és kiosztás](bekotes.md)
 
 ## Leuze ODSL 8/D4-400-S12
 
-Az 50039615 cikkszámú, 2008-as gyártású lézer az alváz aljáról méri a felület távolságát. A nyolcpólusú M12 kábel az alsó lemezen át a felső lemez meglévő 25 × 20 mm-es nyílásához, onnan J1-re vezet. A C.1-en az U1 MAX3232 fogadja az RS-232 adatot az UART1 számára. [Típustábla](../elektronika/adatlapok/leuze-tipustabla.jpg) · [Archív kábelszerelési fotók](../archiv/tervelozmenyek/hardware/sanguino/lezer-rs232/README.md)
+Az 50039615 cikkszámú, 2008-as gyártású lézer az alváz aljáról méri a felület távolságát. A nyolcpólusú M12 kábel az alsó lemezen át a felső lemez meglévő 25 × 20 mm-es nyílásához, onnan J1-re vezet. A C.1-en az U1 MAX3232 fogadja az RS-232 adatot az UART1 számára. [Típustábla](../elektronika/adatlapok/leuze-odsl8-tipustabla.jpg) · [Archív kábelszerelési fotók](../archiv/tervelozmenyek/hardware/sanguino/lezer-rs232/README.md)
 
 | Adat | Gyártói érték | Következmény a rev B tervben |
 | --- | --- | --- |

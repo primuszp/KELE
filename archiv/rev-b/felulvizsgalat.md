@@ -1,10 +1,10 @@
 # KELE · A C.1/P1 rendszerterv felülvizsgálata (2026. november)
 
-A felülvizsgálat a `docs` leírásait, a C.1 és a P1 panel `.kicad_pcb` fájljaiból kiolvasott tényleges hálózatlistát, a Leuze ODSL 8 kézikönyvét, az ADG7421F és az ATmega1284P adatlapját vetette össze. A lábkiosztások (U1 MAX3232, U2 FRAM, U3 VHCT125A, U4 ADG7421F, U5 DIP-40, ISP, J1–J9, P1 J1–J4, D1, U1–U3) a hálózatlistában egyeznek a leírással. A söntök 3 × 3-as soros-párhuzamos kötése 180 Ω-ot ad; a FRAM-kiosztás (512 + 504 × 64 = 32 768 bájt), az ADC-kódok, az UART-időzítés, a W01 feszültségesése és a P1 árammérlege számolással ellenőrizve helyes. Az alábbi pontok hibák vagy hiányosságok. [Firmware-specifikáció](firmware-specifikacio.md) · [Rendszerterv](rendszerterv.md)
+A felülvizsgálat a `docs` leírásait, a C.1 és a P1 panel `.kicad_pcb` fájljaiból kiolvasott tényleges hálózatlistát, a Leuze ODSL 8 kézikönyvét, az ADG7421F és az ATmega1284P adatlapját vetette össze. A lábkiosztások (U1 MAX3232, U2 FRAM, U3 VHCT125A, U4 ADG7421F, U5 DIP-40, ISP, J1–J9, P1 J1–J4, D1, U1–U3) a hálózatlistában egyeznek a leírással. A söntök 3 × 3-as soros-párhuzamos kötése 180 Ω-ot ad; a FRAM-kiosztás (512 + 504 × 64 = 32 768 bájt), az ADC-kódok, az UART-időzítés, a W01 feszültségesése és a P1 árammérlege számolással ellenőrizve helyes. Az alábbi pontok hibák vagy hiányosságok. [Firmware-specifikáció](../../docs/firmware-specifikacio.md) · [Rendszerterv](../../docs/rendszerterv.md)
 
 ## Rev B · elvégzett javítások
 
-A H1–H7 pontokat a KiCad-tervekben átvezettük: a C.1 és a P1 kapcsolási rajza és panelje rev B jelölést kapott, a meglévő huzalozás változatlan maradt, az új kötések a szabad helyeken futnak. KiCad 10.0.8 alatt mindkét panelen az ERC és a DRC nulla hibát, a kapcsolási rajz–NYÁK összevetés nulla eltérést mutat, bekötetlen pad nincs. [C.1 kapcsolás](../elektronika/kicad/kele-c1.pdf) · [P1 kapcsolás](../elektronika/tap-radio/kele-p1.pdf)
+A H1–H7 pontokat a KiCad-tervekben átvezettük: a C.1 és a P1 kapcsolási rajza és panelje rev B jelölést kapott, a meglévő huzalozás változatlan maradt, az új kötések a szabad helyeken futnak. KiCad 10.0.8 alatt mindkét panelen az ERC és a DRC nulla hibát, a kapcsolási rajz–NYÁK összevetés nulla eltérést mutat, bekötetlen pad nincs. [C.1 kapcsolás](kicad/kele-c1.pdf) · [P1 kapcsolás](tap-radio/kele-p1.pdf)
 
 | # | Megvalósítás |
 | --- | --- |
@@ -16,11 +16,11 @@ A H1–H7 pontokat a KiCad-tervekben átvezettük: a C.1 és a P1 kapcsolási ra
 | H6 | P1 D2 SMBJ28A TVS a D1 után, a VPROT és a 0V között. |
 | H7 | P1-en a rádió tápja (korábban VRAD) közvetlenül az U2 3,3 V-os kimenetére csatlakozik; a C.1 J5/1 párhuzamos ér maradt. |
 
-A [mechanikai KiCad-összeállítás](../mechanika/kocsi-3d/README.md) mindkét panel rev B beültetését tartalmazza. A `docs/rendszerterv.pdf` még a rev A állapotot mutatja; az új alkatrészek adatlapjait be kell gyűjteni.
+A [mechanikai KiCad-összeállítás](mechanika/README.md) mindkét panel rev B beültetését tartalmazza. A rev A állapotú `docs/rendszerterv.pdf`-et azóta töröltük; az új alkatrészek adatlapjait be kell gyűjteni.
 
 ## Szenzoradatlapok összevetése a rev B tervvel
 
-A Leuze ODSL 8 műszaki leírását (4.1, 4.3, 4.4 és 9.3 fejezet, 4.3. ábra) és a Kübler IS40 adatlapját (350–351. oldal, kapocskiosztás) a J1/J2 bekötéssel, a tápellátással és a hibakerettel vetettük össze. A lábkiosztás mindkét szenzornál egyezik a C.1 J1/J2 bekötésével (Leuze: 1 +UB, 2 RxD, 3 GND, 6 TxD; Kübler: 1 +, 2 Y, 3 −, 4 X). A részletek a [szenzorleírásban](szenzorok.md) vannak.
+A Leuze ODSL 8 műszaki leírását (4.1, 4.3, 4.4 és 9.3 fejezet, 4.3. ábra) és a Kübler IS40 adatlapját (350–351. oldal, kapocskiosztás) a J1/J2 bekötéssel, a tápellátással és a hibakerettel vetettük össze. A lábkiosztás mindkét szenzornál egyezik a C.1 J1/J2 bekötésével (Leuze: 1 +UB, 2 RxD, 3 GND, 6 TxD; Kübler: 1 +, 2 Y, 3 −, 4 X). A részletek a [szenzorleírásban](../../docs/szenzorok.md) vannak.
 
 | # | Súly | Megállapítás | Átvezetés |
 | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Javaslat rev C-re: hőmérséklet-érzékelő a kocsin (a dőlésmérő hődrift
 
 | # | Hol | Probléma | Állapot |
 | --- | --- | --- | --- |
-| D1 | rendszerterv.md | „HCT125 → RXD0”: a beültetett alkatrész MC74VHCT125A. Az `adatlapok/sn74hct125.pdf` nem a beültetett típus adatlapja (a README helyesen az onsemi MC74VHCT125A-ra mutat). | Szöveg javítva. A [TI adatlap](../archiv/tervelozmenyek/hardware/sanguino/adatlapok/sn74hct125.pdf) a Sanguino archívumába került. |
+| D1 | rendszerterv.md | „HCT125 → RXD0”: a beültetett alkatrész MC74VHCT125A. Az `adatlapok/sn74hct125.pdf` nem a beültetett típus adatlapja (a README helyesen az onsemi MC74VHCT125A-ra mutat). | Szöveg javítva. A [TI adatlap](../tervelozmenyek/hardware/sanguino/adatlapok/sn74hct125.pdf) a Sanguino archívumába került. |
 | D2 | rendszerterv.md, szenzorok.md | Az ODSL 8 soros kimenete a kézikönyv 3.3.2 pontja szerint **folyamatos adatfolyam, parancsfogadás nélkül** (parancsinterfésze csak az ODSL 30-nak van). A „parancsirány” ezért csak tartalék. A jelölőbit a bájtok **0. bitje**, az érték 14 bites, egysége 0,1 mm. | Pontosítva. JP1 alaphelyzete nyitott. |
 | D3 | rendszerterv.md, mérési ciklus | A Leuze bekapcsolás utáni késleltetése legfeljebb 300 ms, a mért érték csak 10 perc üzemidő után éri el a megadott pontosságot. Az indulási lépésből ez hiányzott. | Kiegészítve. |
 | D4 | rendszerterv.md, átvétel | A pontossági cél hiányzik, pedig a lézer határozza meg: abszolút hiba ±1% 200 mm-ig, ±2% 200–400 mm között; ismételhetőség ±0,25%, illetve ±1%. 300 mm-en ez ±6 mm abszolút és ±3 mm ismétlési hiba. | Hibakeret-bekezdés hozzáadva: a lézer–felület távolság lehetőleg 200 mm alatt legyen, és az eszközt ismert lépcsőn kalibrálni kell. |
