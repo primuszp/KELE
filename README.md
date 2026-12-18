@@ -11,7 +11,7 @@ A KELE gerendán futó mérőkocsival veszi fel az út keresztszelvényét. **A 
 | Mappa | Tartalom |
 | --- | --- |
 | [elektronika/](elektronika/) | [Egypaneles rev C.0](elektronika/rev-c/DESIGN.md) · [Rendszerbekötés](elektronika/rendszer/kele-rendszer.pdf) · [Alkatrész-adatlapok](elektronika/adatlapok/README.md) |
-| [mechanika/](mechanika/) | A mérőkocsi [alvázrajza](mechanika/kele_car.dwg), a rev C kocsi [paraméteres modellje](mechanika/kocsi-3d/kocsi_rev_c.py) és [méretellenőrzése](mechanika/kocsi-3d/kocsi_rev_c_ellenorzes.py), a [beépítési leírás](mechanika/kocsi-3d/README.md) méretekkel. |
+| [mechanika/](mechanika/) | A mérőkocsi [alvázrajza](mechanika/kele_car.dwg), a rev C kocsi [paraméteres modellje](mechanika/kocsi-3d/kocsi_rev_c.py) és [méretellenőrzése](mechanika/kocsi-3d/kocsi_rev_c_ellenorzes.py), a [beépítési leírás](mechanika/kocsi-3d/README.md) méretekkel, és a [teljes gép modellje](mechanika/kocsi-3d/kele_gep.py) a hajtással, a szíjjal és a kerekes véggel. |
 | [docs/](docs/) | [Rendszerterv](docs/rendszerterv.md) · [Bekötési táblázat](docs/bekotes.md) · [Szenzorok és kalibrálás](docs/szenzorok.md) · [Firmware-specifikáció](docs/firmware-specifikacio.md) · [Fejlesztési állapot](docs/allapot.md) |
 | [archiv/](archiv/README.md) | **Korábbi változatok.** **Rev B:** [C.1 főpanel](archiv/rev-b/kicad/README.md) · [P1 táp- és rádiópanel](archiv/rev-b/tap-radio/README.md) · [mechanika](archiv/rev-b/mechanika/README.md) · [méretellenőrzés](archiv/rev-b/rev-b-meretellenorzes.md) · [felülvizsgálat](archiv/rev-b/felulvizsgalat.md) · [Sanguino A.3 és B.1 hordozópanelek](archiv/tervelozmenyek/hardware/sanguino/hordozopanel/README.md) · [Eredeti prototípus, forráskód, mérések és felvételek](archiv/forrasjegyzek.md) |
 

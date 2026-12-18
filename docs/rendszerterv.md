@@ -15,7 +15,7 @@ A terv két huzalozott KiCad-panelt, rendszer-kapocsrajzot és gépészeti beép
 | Panelpár | A 200 × 100 × 4 mm-es ezüst felfogatón lévő dobozban alul a C.1 főpanel, fölötte a P1 táp- és rádiópanel ül. Mindkettő 155 × 84 mm. A négy közös M3 csavartengely osztása 145 × 74 mm. A P1 a C.1-et leszorító négy távtartóra fekszik. A 25 mm-es távtartóhossz szerelési célméret. |
 | Telefon | Bluetooth LE kapcsolaton adja meg a menet paramétereit, fogadja a mérési rekordokat és nyugtázza a tartós mentést. A pozíciót és a szenzoradatokat a kocsi vezérlője rendeli össze. |
 
-Az archív vázrajz szerinti gerendahossz **4000 mm**. A hasznos mérési hossz a felszerelt kocsin, a HOME-hoz és a biztonságos lassítási pontokhoz képest mérendő. A felső lemez négy rögzítőcsapján a Ø14 mm az alátét külső átmérője. A csapmenet és a szükséges átmenőfurat a gépen ellenőrizendő. [Méretrajz](../mechanika/felfogato.pdf) · [Szerelési méretek és KiCad 3D](../mechanika/kocsi-3d/README.md)
+Az archív vázrajz szerinti gerendahossz **4000 mm**. A hasznos mérési hossz a felszerelt kocsin, a HOME-hoz és a biztonságos lassítási pontokhoz képest mérendő. A felső lemez négy rögzítőcsapján a Ø14 mm az alátét külső átmérője. A csapmenet és a szükséges átmenőfurat a gépen ellenőrizendő. [Méretrajz](../mechanika/felfogato.pdf) · [Szerelési méretek és KiCad 3D](../mechanika/kocsi-3d/README.md) · [A teljes gép 3D-modellje és működése](../mechanika/kocsi-3d/README.md#a-teljes-gép)
 
 ![A két panel és a négy közös távtartó a kocsiban](../archiv/rev-b/mechanika/panelszendvics.png)
 

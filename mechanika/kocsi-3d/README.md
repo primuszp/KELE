@@ -14,6 +14,49 @@ A zárt kocsi STEP-je: [KELE-kocsi-rev-C.step](../../elektronika/rev-c/KELE-kocs
 
 ![Az alsó kocsi és az érzékelők](also-kocsi.png)
 
+## A teljes gép
+
+A [kele_gep.py](kele_gep.py) a kocsit a gerendával, a hajtással, a szíjjal, a két végkerettel, a telepekkel és az úttal együtt építi fel. A [kele_gep_ellenorzes.py](kele_gep_ellenorzes.py) a kocsit a bal ütközőtől a jobb ütközőig hat helyzetben a fix részekhez méri, a szíjat a fix részekhez és a kocsihoz, a kereket és a talpat az úthoz.
+
+```bash
+cad run mechanika/kocsi-3d/kele_gep.py
+```
+
+```bash
+cad run mechanika/kocsi-3d/kele_gep_ellenorzes.py
+```
+
+![A teljes gép az úton, a kocsi mérés közben](kele-gep.png)
+
+### Hogyan működik?
+
+1. **Felállítás.** A gépet a hajtókarnál megemelve a két szállítókeréken tolják a helyére, keresztben az úton. A kerekes vég a kereken nyugszik, a hajtásvégen az M16-os szintezőorsó talpa ér le. Az orsóval a gerenda vízszintbe állítható; a kocsi dőlésmérője ezt méri.
+2. **Referencia.** A kocsi balra indul, amíg a rámpája az S5 HOME kapcsolót nem nyitja. Ez a nullpont. Utána a bal Hall, majd az S2 túlfutáskapcsoló következne; a lánc végén a gumiütköző áll.
+3. **Mérés.** A NEMA 23-as léptetőmotor tengelykapcsolón át a 30 fogas hajtótárcsát forgatja. A nyitott HTD 5M szíj két vége a kocsin van befogva, a másik végen a feszíthető terelőtárcsán fordul. A kocsi pontról pontra halad, megáll, és a Leuze lézer lefelé az útig mér, a Kübler dőlésmérő a gerenda dőlését adja.
+4. **Védelem.** A jobb végen a Hall, majd az S3 jelez. Az S1 vészgomb a modellben a hajtásvég burkolatán van; a fotón a gerenda oldalán látszik, a pontos helye mérendő. Az S1, S2 és S3 az SR1-en át a K1-et ejti, ami a motor 24 V-ját bontja.
+5. **Táp.** A hajtásvégi dobozban két 12 V-os ólomakku sorba kötve adja a 24 V-ot a hajtásnak és a kocsinak.
+
+| Rész | Méret és hely | Forrás |
+| --- | --- | --- |
+| Sínpár | 4000 mm, X = −240 … 3760, két 4 × 39 mm-es vezetőfal, belső futóperemmel | sinpar.step |
+| Szíj | Gates PowerGrip HTD 5M, 15 mm széles. Felső ág Z = −31,4, visszatérő ág Z = −79,2 | fotó (20170106_141708798) |
+| Hajtó- és terelőtárcsa | 30 fog, osztókör Ø47,7, tengely Z = −55,3; hajtó X = 3800, terelő X = −300 | **becslés** a fotóról |
+| Hajtásvég | Horganyzott lemezkeret X = 3740 … 3880, Ø12 tengely két karimás csapágyban, NEMA 23 motor a külső oldalon, burkolat, S1 | fotók (20170105, 20170126) |
+| Szintezőláb | M16 orsó X = 3860, Ø70 talp, 150 mm-es hajtókar fogantyúval | fotó (20170123_161049651); hossz **becslés** |
+| Telep | 2 × 12 V, 151 × 65 × 94 mm, lemezdoboz X = 3880 … 4040 | fotó (20170123_135256974) |
+| Kerekes vég | Lemezkeret X = −442 … −220, Ø20 tengely X = −360, két Ø260 × 85 kerék, M8 feszítőcsavarok | fotó (20170109_125821919); kerékméret **becslés** |
+| Út | A sín alja 148 mm-rel az út felett (a kerék adja), 40 mm-es tetőszelvény középen | **feltételezés** |
+
+**Javítás a végütközőkön.** A szíj útja három korábbi tervhibát mutatott meg a [vegutkozok.step](modellek/vegutkozok.step)-ben. A felső ág a végkereszttartók teteje alatt fut, ezért azokba 22 × 6 mm-es szíjkivágás került. A kapcsolópolc kocsi felőli merevítőperemét a visszatérő ág keresztezte, ezért a perem a polc külső szélére került. Ugyanez az ág a polctartó függőleges karimáján is átment, ezért abba 22 × 9 mm-es kivágás került. A javítást a `vegutkozok()` függvény végzi, és a STEP is ebből készül.
+
+**Amit a modell nem tartalmaz.** A kábelvezető lánc útja és tálcája ismeretlen, ezért kimaradt. A motor és a meghajtó rögzítése, a burkolat pontos alakja, a fotón látható oldalsó kapcsoló és a csavarok közelítések. A tárcsa fogszáma, a kerékméret és az útmagasság mérésre vár. A kocsi lemeze a vezetőfalak között 0 mm-es hézaggal fut (a meglévő kocsimodell szerint); a valós oldaljátékot mérni kell.
+
+![A hajtásvég: keret, motor, burkolat, szintezőláb és telep](kele-gep-hajtasveg.png)
+
+![A kerekes vég: szállítókerekek és terelőtárcsa, a kocsi a HOME-on](kele-gep-kerekes-veg.png)
+
+![Mérés: a lézer az út felé mér](kele-gep-meres.png)
+
 ## A méretek értelmezése
 
 A felülnézet origója a felső lemez bal felső sarka, az X jobbra, az Y lefelé nő. Z = 0 a felső lemez felső síkja. Az értékek a `kocsi_rev_c.py` állandói, mm-ben. [Felfogatólemez méretrajza](../felfogato.pdf)
