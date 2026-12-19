@@ -543,7 +543,7 @@
 			(uuid "41675d6d-01a0-5061-890d-e5018555ec5f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/CSTLS16M0X53.step"
+		(model "${KIPRJMOD}/modellek/cstls16m0x53.step"
 			(offset
 				(xyz 2.5 0 0)
 			)
@@ -2161,7 +2161,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/modellek/MOD3_ZS040.step"
+		(model "${KIPRJMOD}/modellek/mod3-zs040.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3447,7 +3447,7 @@
 			(uuid "d7df40be-0767-5396-9f83-165f11057ac9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/MOD1.step"
+		(model "${KIPRJMOD}/modellek/mod1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3845,7 +3845,7 @@
 			(uuid "aaa640b5-94d2-505f-a8a4-2721e5b32c59")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/TR5-betet.step"
+		(model "${KIPRJMOD}/modellek/tr5-betet.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6097,7 +6097,7 @@
 			(uuid "104d1d32-cf02-5468-89e9-0aa1515656db")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/TR5-betet.step"
+		(model "${KIPRJMOD}/modellek/tr5-betet.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6837,7 +6837,7 @@
 			(uuid "804da799-2d81-5f9e-a56d-1d9cc49f316b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/MOD2.step"
+		(model "${KIPRJMOD}/modellek/mod2.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9117,7 +9117,7 @@
 			(uuid "f51ab3e1-c31b-5a9e-acf4-45089f878fa9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/EEU-FC1H220.step"
+		(model "${KIPRJMOD}/modellek/eeu-fc1h220.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10496,7 +10496,7 @@
 			(uuid "5af58318-92d2-5fef-a807-db7400c9f172")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/ALSR05.step"
+		(model "${KIPRJMOD}/modellek/alsr05.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11253,7 +11253,7 @@
 			(uuid "3529d8b9-c8b4-5cef-a5c9-289c7a672b99")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/60R010.step"
+		(model "${KIPRJMOD}/modellek/60r010.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11394,7 +11394,7 @@
 			(uuid "c4ee42bc-dc2d-5e0d-aff4-d89946fe00f6")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/ALSR05.step"
+		(model "${KIPRJMOD}/modellek/alsr05.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14642,7 +14642,7 @@
 			(uuid "5da5ff47-abe6-50cf-b690-55f3d3f7e134")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/PICO251.step"
+		(model "${KIPRJMOD}/modellek/pico251.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15646,7 +15646,7 @@
 			(uuid "95004e58-93f2-5cf3-ad82-c3084a5ce8f7")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/PICO251.step"
+		(model "${KIPRJMOD}/modellek/pico251.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16046,7 +16046,7 @@
 			(uuid "abb385b4-d811-50f2-9970-aa212295fe31")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/BL01.step"
+		(model "${KIPRJMOD}/modellek/bl01.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20431,7 +20431,7 @@
 			(uuid "e3710fbe-883e-58aa-a6a8-2d66d33cccdb")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/EEU-FC1H220.step"
+		(model "${KIPRJMOD}/modellek/eeu-fc1h220.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22196,7 +22196,7 @@
 			(uuid "ec35a2d6-b8dd-5c14-b104-eea8352fd052")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/JST-VH-2-befoglalo.step"
+		(model "${KIPRJMOD}/modellek/jst-vh-2-befoglalo.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22323,7 +22323,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/../../mechanika/kocsi-3d/modellek/W03.step"
+		(model "${KIPRJMOD}/../../mechanika/kocsi-3d/modellek/w03.step"
 			(hide yes)
 			(offset
 				(xyz -18 8 -16.595)
@@ -22335,7 +22335,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/../../mechanika/kocsi-3d/modellek/W04.step"
+		(model "${KIPRJMOD}/../../mechanika/kocsi-3d/modellek/w04.step"
 			(hide yes)
 			(offset
 				(xyz -18 8 -16.595)
@@ -22347,7 +22347,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/../../mechanika/kocsi-3d/modellek/W07-szalag.step"
+		(model "${KIPRJMOD}/../../mechanika/kocsi-3d/modellek/w07-szalag.step"
 			(hide yes)
 			(offset
 				(xyz -18 8 -16.595)
@@ -22359,7 +22359,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/../../mechanika/kocsi-3d/modellek/W08-erintkezok.step"
+		(model "${KIPRJMOD}/../../mechanika/kocsi-3d/modellek/w08-erintkezok.step"
 			(hide yes)
 			(offset
 				(xyz -18 8 -16.595)
@@ -22371,7 +22371,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/modellek/rev-C-szerelvenyek.step"
+		(model "${KIPRJMOD}/modellek/rev-c-szerelvenyek.step"
 			(hide yes)
 			(offset
 				(xyz -18 8 -16.595)

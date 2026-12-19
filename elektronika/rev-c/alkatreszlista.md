@@ -63,4 +63,4 @@ A lista az [alkatreszek.csv](alkatreszek.csv)-ből készül (`python3 alkatreszl
 | B3, B4 | 2 | generikus | NdFeB Ø8 × 3 mm, N35, axiális | mágnes a végállás-konzolon, déli pólus a szenzor felé | beszerzéskor csatolandó |
 | J10 | 1 | generikus | 2,54 mm 1×4 krimpház | Hall-köteg: +5L, bal, jobb, GND; a +5L és GND a szenzoroknál ágazik el | beszerzéskor csatolandó |
 
-A JP2 átkötője, a J8 ellenpárja, a J9 ISP-dugó, a szigetelő támaszok és a rögzítők a mintadarabokhoz választandók ([DESIGN.md](DESIGN.md)).
+A JP2 átkötője, a J8 ellenpárja, a J9 ISP-dugó, a szigetelő támaszok és a rögzítők a mintadarabokhoz választandók ([rev C terv](README.md)).

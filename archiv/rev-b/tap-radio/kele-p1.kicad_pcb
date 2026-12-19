@@ -2839,7 +2839,7 @@
 			(uuid "e9f0a882-4dfd-4057-818a-412281e183c8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/TR5-betet.step"
+		(model "${KIPRJMOD}/modellek/tr5-betet.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4366,7 +4366,7 @@
 			(uuid "2b1c0f0b-0f8b-45a9-b78e-7200f158f8bf")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/JST-VH-2-befoglalo.step"
+		(model "${KIPRJMOD}/modellek/jst-vh-2-befoglalo.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4871,7 +4871,7 @@
 			(uuid "99c6000c-6b65-4126-944e-19037b18e407")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/TR5-betet.step"
+		(model "${KIPRJMOD}/modellek/tr5-betet.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6582,7 +6582,7 @@
 			(uuid "64c596b6-f5cf-4391-85d8-1649c738a00c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/modellek/EEU-FC1H220.step"
+		(model "${KIPRJMOD}/modellek/eeu-fc1h220.step"
 			(offset
 				(xyz 0 0 0)
 			)

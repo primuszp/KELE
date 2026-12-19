@@ -1,8 +1,6 @@
-# KELE C.1 · Firmware-specifikáció (1. változat)
+# KELE rev C · Firmware-specifikáció (1. változat)
 
-> **Rev C:** a leírás a rev B elnevezéseit (C.1 főpanel, P1 táppanel, W02/W05/W06) használja. A kocsi elektronikája ma az egypaneles [rev C](../elektronika/rev-c/DESIGN.md): a J1, J2, J7, J8, J9 és a W03, W04, W07, W08 változatlan, a P1 és a W02/W05/W06 elmaradt, a betáp a W01-en a J24-re érkezik.
-
-Ez a leírás a [rendszerterv](rendszerterv.md) mérési ciklusát és naplóját bájtpontos, közvetlenül implementálható formára hozza. A kezdeti számértékek próbaértékek; a gépen mért értékekkel kell felülírni őket, és a kalibrációs verzióval együtt tárolni. [Felülvizsgálat](../archiv/rev-b/felulvizsgalat.md)
+Ez a leírás a [rendszerterv](rendszerterv.md) mérési ciklusát és naplóját bájtpontos, közvetlenül implementálható formára hozza. A kezdeti számértékek próbaértékek; a gépen mért értékekkel kell felülírni őket, és a kalibrációs verzióval együtt tárolni. [Kapcsolási rajz](../elektronika/rev-c/kele-c.pdf)
 
 ## Környezet és biztosítékbitek
 
@@ -11,7 +9,7 @@ ATmega1284P-PU, 16 MHz kerámiarezonátor (Murata CSTLS16M0X53), 5 V. Fordítás
 | Bájt | Érték | Jelentés (az adatlap 10-6. és 28-5…28-8. táblázata alapján) |
 | --- | --- | --- |
 | lfuse | `0xE6` | Full swing oszcillátor, kerámiarezonátor, BOD mellett 1K CK indulás (CKSEL = 0110, SUT = 10), nincs ÷8, nincs CLKO. Zajos környezetbe a full swing mód ajánlott. |
-| hfuse | `0xD1` | JTAG tiltva (kötelező, mert a PC2 a dőlésmérő hibajele, PC3–PC5 szabad), SPI-programozás engedve, EESAVE: a kalibráció chip erase után is megmarad, nincs bootreset. |
+| hfuse | `0xD1` | JTAG tiltva (kötelező, mert a JTAG lábain a PC2 a dőlésmérő hibajele, a PC3 és a PC4 a két Hall-végállás), SPI-programozás engedve, EESAVE: a kalibráció chip erase után is megmarad, nincs bootreset. |
 | efuse | `0xFC` | BOD 4,3 V (4,1–4,5 V). Az avrdude egyes változatai `0x04`-ként írják vissza. |
 
 A watchdog a firmware-ből indul 250 ms-mal, rendszer-reset üzemmódban. Minden reset után, a forrástól (`MCUSR`: POR, BOR, WDT, külső) függetlenül a gép mozgástiltott állapotban és ismeretlen pozícióval indul. A reset oka eseményrekordba kerül.
@@ -25,16 +23,16 @@ A watchdog a firmware-ből indul 250 ms-mal, rendszer-reset üzemmódban. Minden
 | PD7 (21) | ENA | Kimenet. A polaritás `ENA_ACTIVE_LEVEL` fordítási állandó, a meghajtón mérendő. |
 | PB4 (5) | HOME | Bemenet, belső felhúzó nélkül (a 2,2 kΩ külső felhúzó a 4,7 kΩ soros ellenállás előtt van). Magas = érintkező nyitva (HOME-on vagy szakadt ér). Hardveres RC (≈ 47 µs) mellett 3 ms szoftveres szűrés. |
 | PB2 (3) | K1_OK | Bemenet, belső felhúzó nélkül. Alacsony = K1 behúzott. 3 ms szűrés. Magas szint mozgás közben: azonnali STEP-leállítás és hiba. |
-| PB1 (2) | END | Tartalék bemenet, belső felhúzó. |
-| PB3 (4) | CONNECTED | HM-10 PIO1 (`AT+PIO11`: magas = kapcsolat). |
-| PC2 (24) | TILT_FAULT_N | Bemenet (R36 1 kΩ felhúzó a panelen). Alacsony = ADG7421F túlfeszültség-hiba, a mintavételi ablak érvénytelen. |
+| PB1 (2) | END | Tartalék bemenet (J8/3), belső felhúzó nélkül (R16 10 kΩ a panelen). |
+| PB3 (4) | CONNECTED | A BLE-modul STATE jele az U3-on át, magas = kapcsolat. HM-10-nél `AT+PIO11` kell hozzá; a tényleges modulon mérendő. |
+| PC2 (24) | TILT_FAULT_N | Bemenet, belső felhúzó nélkül (R29 10 kΩ a panelen). Alacsony = az U7 komparátor szerint legalább az egyik dőlésmérő-csatorna túlvezérelt (névlegesen 21,85 mA felett), a mintavételi ablak érvénytelen. Szakadást nem jelez. |
 | PC3 (25) | HALL_L | Bemenet, belső felhúzó nélkül (R43 10 kΩ a panelen). Alacsony = a bal Hall a mágnes felett. Élre retesz, lásd lent. |
 | PC4 (26) | HALL_R | Mint fent, R44, jobb oldal. |
-| PB0 (1), PD4 (18) | — | Szabad. Kimenetként alacsony szintre állítandó. |
+| PB0 (1), PD4 (18), PC5–PC7 (27–29), PA2–PA7 (38–33) | — | Szabad. Kimenetként alacsony szintre állítandó. |
 | PA0 / ADC0 (40) | ADC_X | ADC, `DIDR0` digitális bemenet tiltva. Referencia: **csak külső AREF (`REFS1:0 = 00`)**, mert az AREF-en az U6 4,096 V-os referencia van; AVCC vagy belső referencia választása rövidre zárná. Az `ADMUX` írása előtt ellenőrzött állandót használj. |
 | PA1 / ADC1 (39) | ADC_Y | Mint fent. |
 | PD2/PD3 | UART1 | Leuze, 9600 8N1, csak vétel szükséges. |
-| PD0/PD1 | UART0 | HM-10, 9600 8N1. RXD0 belső felhúzó. |
+| PD0/PD1 | UART0 | BLE-modul (MOD3), 9600 8N1. RXD0 belső felhúzó. |
 | PC0/PC1 | I²C | 100 kHz (TWBR = 72), FRAM 0x50. |
 | — | Timer0 | 1 ms-os időalap (`millis`), 32 bites, atomi olvasással. |
 | — | Timer2 | Gyorsítási profil frissítése 1 kHz-en (OCR1A újraszámítása). |
@@ -171,7 +169,7 @@ Keret: `0xA5` | `len` (u8, a típus és a hasznos tartalom hossza) | `type` (u8)
 | | `0x83 EVENT` | Eseménykód, idő |
 | | `0x84 REJECT` | Elutasított parancs típusa, ok |
 
-A küldési sorban `STATUS`, `EVENT` és `REJECT` megelőzi a `RECORD`-ot. Életjel-határ: 1,0 s (4 kimaradt `HEARTBEAT`), vagy a PIO1 alacsony szintje → `PAUSE`. Az `ACK` csak az adott menet már elküldött sorszámaira szabadíthat fel rekeszt. Ismételten küldött `START` vagy `SETUP` mozgó állapotban `REJECT`.
+A küldési sorban `STATUS`, `EVENT` és `REJECT` megelőzi a `RECORD`-ot. Életjel-határ: 1,0 s (4 kimaradt `HEARTBEAT`), vagy a STATE alacsony szintje → `PAUSE`. Az `ACK` csak az adott menet már elküldött sorszámaira szabadíthat fel rekeszt. Ismételten küldött `START` vagy `SETUP` mozgó állapotban `REJECT`.
 
 ## Kezdeti paraméterek
 

@@ -1,6 +1,6 @@
 # Rev C · Alkatrészválasztás
 
-[Alkatrészlista](../rev-c/alkatreszlista.md) · [Tervezési döntések](../rev-c/DESIGN.md) · [A 83 hely befoglalója](../rev-c/helyigeny.csv) · [Adatlapjegyzék](README.md)
+[Alkatrészlista](../rev-c/alkatreszlista.md) · [Tervezési döntések](../rev-c/README.md) · [A 83 hely befoglalója](../rev-c/helyigeny.csv) · [Adatlapjegyzék](README.md)
 
 A jegyzék a [C.0 kapcsolási rajzhoz](../rev-c/kele-c.kicad_sch) tartozik. [Alkatrészek gyártói cikkszámmal](../rev-c/alkatreszek.csv). A kiválasztott méretek az adott gyártmányra vonatkoznak. A modulok SMD alkatrészeit a modul gyártója ülteti be. A foglalat, jumper, tüskesor, kábeloldali dugó és rögzítő külön beszerzendő tétel lehet. Az értékek és a darabszámok a próbapadi ellenőrzés után változhatnak.
 
@@ -19,7 +19,7 @@ A [Soldered 101685](https://eu.mouser.com/en/ProductDetail/Soldered/101685?qs=sG
 
 | Hely | Alkatrész és dokumentum | Ellenőrzési pont |
 |---|---|---|
-| U5 | [ATmega1284P-PU](microchip-atmega1284p.pdf) és [ASSMANN A 40-LC-TT](https://www.digikey.jp/en/products/detail/assmann-wsw-components/A-40-LC-TT/821762) | [Lábkiosztás](microchip-atmega1284p-labkiosztas.pdf) és [rev B porttérkép](../../archiv/rev-b/kicad/README.md). A foglalat sorai 15,24 mm-re vannak, a forrasztóláb 3,15 mm hosszú. A gyári foglalatrajz és a minta még kell. |
+| U5 | [ATmega1284P-PU](microchip-atmega1284p.pdf) és [ASSMANN A 40-LC-TT](https://www.digikey.jp/en/products/detail/assmann-wsw-components/A-40-LC-TT/821762) | [Lábkiosztás](microchip-atmega1284p-labkiosztas.pdf) és [rev B porttérkép](../../archiv/rev-b/fopanel/README.md). A foglalat sorai 15,24 mm-re vannak, a forrasztóláb 3,15 mm hosszú. A gyári foglalatrajz és a minta még kell. |
 | Y1 | [Murata CSTLS16M0X53-B0](murata-cstls16m0x53.pdf) | 16 MHz, két széle XTAL1 és XTAL2, közepe GND. |
 | U3 | [TI SN74AHCT125N](ti-sn74ahct125.pdf) · [forrás](https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf) | DIP-14. 1/2/3 és 4/5/6 engedélyezés, bemenet, kimenet. 7 GND, 14 VCC. A másik két csatornán 10/9/8 és 13/12/11 a sorrend. Minden bemenet kapjon definiált szintet. |
 | U4 | [ADI LT1490AIN8#PBF](adi-lt1490a.pdf) · [gyártó](https://www.analog.com/media/en/technical-documentation/data-sheets/14901afd.pdf) · [PDF másolata](https://static.mercateo.com/64/6996b3ad28464d939bc17e037ed63c99/pdf/Linear_Technology_LT149xA_eng_tds.pdf?v=115) | DIP-8. 1 OUT A, 2 −A, 3 +A, 4 V−, 5 +B, 6 −B, 7 OUT B, 8 V+. A 2. és 11. oldal különösen fontos a határértékekhez. |

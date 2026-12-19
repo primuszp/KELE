@@ -2,19 +2,19 @@
 
 **Archív: rev B (C.1 + P1) beépítés.** A jelenlegi rev C kocsi leírása: [mechanika/kocsi-3d](../../../mechanika/kocsi-3d/README.md).
 
-[A két panel és a STEP-modell méretellenőrzése](../rev-b-meretellenorzes.md) · [Alkatrész-adatlapok](../../../elektronika/adatlapok/README.md)
+[A két panel és a STEP-modell méretellenőrzése](../meretellenorzes.md) · [Alkatrész-adatlapok](../../../elektronika/adatlapok/README.md)
 
-[A mozgó mérőkocsi önálló STEP-összeállítása, rev B](KELE-kocsi-rev-B.step) tartalmazza az alvázat, a görgőket, az érzékelőket, a kábeleket és a fedeles elektronikadobozt a két panellel. A 4 m-es sínpár és a gerendára rögzített szerelvények a teljes KiCad-összeállításban tekinthetők meg. A rajzi és a próbabeépítési méretek eredetét alább részletezzük.
+[A mozgó mérőkocsi önálló STEP-összeállítása, rev B](kele-kocsi-rev-b.step) tartalmazza az alvázat, a görgőket, az érzékelőket, a kábeleket és a fedeles elektronikadobozt a két panellel. A 4 m-es sínpár és a gerendára rögzített szerelvények a teljes KiCad-összeállításban tekinthetők meg. A rajzi és a próbabeépítési méretek eredetét alább részletezzük.
 
 A [KiCad-összeállítás](kele-kocsi.kicad_pro) paneljét a NYÁK-szerkesztőben megnyitva a **Nézet → 3D megjelenítő** paranccsal forgatható a kocsi. A beépítési projekt a huzalozott C.1 rev B panelt, a P1 rev B alkatrészekkel, padokkal és feliratokkal exportált STEP-modelljét és a mozgó kocsi mechanikáját tartalmazza. A fedél alaphelyzetben rejtett. A MECH5 footprint 3D-modelljén a megjelenítést bekapcsolva zárható a doboz. A normál alkatrészmodelleket a KiCad 10 3D-könyvtára biztosítja.
 
 - [Rev B panelszendvics a nyitott kocsin](kocsi-rev-b.png) · [Az alsó C.1 rev B önálló beültetése](c1-rev-b.png). A korábbi állóképek a rev A beépítését dokumentálják.
-- [A teljes gerenda, a két túlfutáskapcsoló, a HOME és a kocsi rámpája](../../../mechanika/kocsi-3d/gerenda-vegallasok.png)
+- [A teljes gerenda, a két túlfutáskapcsoló, a HOME és a kocsi rámpája](gerenda-vegallasok.png)
 - [A nyitott kocsi KiCad-felülnézete a kábelcsatlakozásokkal és a MAX3232 helyével](csatlakozok-felulnezet.png)
 - [Rev B beépítési PDF, a 4. oldalon a J9 ISP tüskesorral és az 1-es láb jelölésével](kocsi-es-beultetes.pdf)
 - [Rev B alkatrésztérkép rétegenkénti réznézettel és közvetlen J9 / MISO kijelöléssel](aramkori-elrendezes.html)
-- [C.1 villamos forrásprojekt](../kicad/kele-c1.kicad_pro) és [P1 villamos forrásprojekt](../tap-radio/kele-p1.kicad_pro). A villamos módosítások és a gyártási export ezekből készülnek. A beépítési projekt a két panel jelen állapotának pillanatfelvétele.
-- [Rendszer-kapocsrajz](../../../elektronika/rendszer/kele-rendszer.pdf) és [kábelkötegek, csatlakozók, érkiosztások](../../../docs/akkumulator-es-kabelkoteg.md).
+- [C.1 villamos forrásprojekt](../fopanel/kele-c1.kicad_pro) és [P1 villamos forrásprojekt](../tap-radio/kele-p1.kicad_pro). A villamos módosítások és a gyártási export ezekből készülnek. A beépítési projekt a két panel jelen állapotának pillanatfelvétele.
+- [Rendszer-kapocsrajz a rev B kocsival](rendszer-kapocsrajz-rev-b.pdf). A mai, rev C-s [kapocsrajz](../../../elektronika/rendszer/kele-rendszer.pdf) és [kábeljegyzék](../../../docs/akkumulator-es-kabelkoteg.md).
 
 ## A méretek értelmezése
 
@@ -37,7 +37,7 @@ A doboz fedelét kell levenni. A P1 panel és a négy távtartó a helyén marad
 
 ![A J9 helyén sárga próbatest, a jobb felső csavar mellett](j9-illesztes.png)
 
-A [12 × 14 mm keresztmetszetű próbatest](modellek/J9-isp-probatest.step) a KiCad beépítési projekt **MECH22** elemén kapcsolható be. Alaphelyzetben a fedéllel együtt rejtett. A sötét pont az 1-es tű helyét jelöli. A zárt kocsi önálló STEP-je a fedelet tartalmazza, a próbatestet kihagyja. A kivágás pereménél a központos próbatest mellett 1,54 mm a legkisebb névleges hézag. A valódi dugó és húzásmentesítő méretét a készleten ellenőrizni kell.
+A [12 × 14 mm keresztmetszetű próbatest](modellek/j9-isp-probatest.step) a KiCad beépítési projekt **MECH22** elemén kapcsolható be. Alaphelyzetben a fedéllel együtt rejtett. A sötét pont az 1-es tű helyét jelöli. A zárt kocsi önálló STEP-je a fedelet tartalmazza, a próbatestet kihagyja. A kivágás pereménél a központos próbatest mellett 1,54 mm a legkisebb névleges hézag. A valódi dugó és húzásmentesítő méretét a készleten ellenőrizni kell.
 
 ## Panelrögzítés
 
@@ -45,15 +45,15 @@ A négy közös csavartengely téglalapja 145 × 74 mm. Az alsó menetes bakba a
 
 ## Az alsó váz forrása
 
-A [kele_car.dwg](../../../mechanika/kele_car.dwg) modellterének **Kontur** rétege 12 egyenesből álló, zárt körvonalat tartalmaz. A sárga lemez ezt a profilt kapta. Befoglalója 200 × 100 mm, közepén a teljes szélességű szakasz 116 mm hosszú. A két vég 42 mm hosszan 59 mm szélesre keskenyedik. A négy görgő helyén így 42 × 20,5 mm-es sarokkivágás adódik. A STEP-modellben a **Perem** réteg kilenc köre szerepel, nyolc Ø4 és egy Ø15 mm-es furatként. A síkrajzot a felső lemez befoglalójának közepéhez igazítottuk, a lézer kábelnyílását a meglévő felső ablak alá tájolva. Az archív alsó és a jelenlegi felső csaphelyek pontos regisztrációja a fizikai kocsin ellenőrizendő. [Alsó kocsi érzékelőkkel](../../../mechanika/kocsi-3d/also-kocsi.png)
+A [kele-car.dwg](../../../mechanika/kele-car.dwg) modellterének **Kontur** rétege 12 egyenesből álló, zárt körvonalat tartalmaz. A sárga lemez ezt a profilt kapta. Befoglalója 200 × 100 mm, közepén a teljes szélességű szakasz 116 mm hosszú. A két vég 42 mm hosszan 59 mm szélesre keskenyedik. A négy görgő helyén így 42 × 20,5 mm-es sarokkivágás adódik. A STEP-modellben a **Perem** réteg kilenc köre szerepel, nyolc Ø4 és egy Ø15 mm-es furatként. A síkrajzot a felső lemez befoglalójának közepéhez igazítottuk, a lézer kábelnyílását a meglévő felső ablak alá tájolva. Az archív alsó és a jelenlegi felső csaphelyek pontos regisztrációja a fizikai kocsin ellenőrizendő. [Alsó kocsi érzékelőkkel](../../../mechanika/kocsi-3d/also-kocsi.png)
 
 A Leuze helyét a **Leuz ODSL** réteg 48 × 15 mm-es befoglalója adja. A ház a sárga lemez aljára simul, optikája lefelé néz, kábele az alsó Ø15 mm-es nyílástól a felső 25 × 20 mm-es átvezetéshez hajlik. A Kübler IS40 60 × 30 mm-es szerelési felületével a sárga lemez felső síkján fekszik. Az M12 csatlakozó a rugó felőli vég irányába néz. A két átlós rögzítőhely tengelyének eltérése 49 × 19 mm. Az érzékelő két Ø5,5 mm-es füle alá a modellben két új Ø4,5 mm-es M4 átmenőfurat került, az archivált furatokon felül. A dőlésmérő beállítása és a furathelyek helyszíni megerősítésre várnak. [Kübler méretrajz, 2. oldal](../../../elektronika/adatlapok/kuebler-is40.pdf)
 
-A csatlakozódugók, a görgők, a szíjleszorító, a rugó és a sínrészlet szerelési alakját az építési képek alapján közelítettük. Az alsó lemez 4 mm-es vastagsága és Z = −38 mm-es felső síkja szerelési feltételezés. A 32 mm széles próbaszalagnak a 40 mm-es nyílásban középhelyzetben oldalanként 4 mm jut az élvédő felszerelése előtt. A statikus testvizsgálat szerint a P1 és a távtartók elkerülik a három feljövő kábelt, a Kübler háza és a szíjleszorító között marad hely. A csapátmérők, a tényleges dugómagasság és a mozgó szalag hajlítása szerelési próbát igényel. [Építési fotó](../../prototipus/Képek/Építés%20(2017)/20170106_120543749_iOS.jpg) · [1:1 beépítési sablon](kocsi-c1-illesztes-1-1.pdf)
+A csatlakozódugók, a görgők, a szíjleszorító, a rugó és a sínrészlet szerelési alakját az építési képek alapján közelítettük. Az alsó lemez 4 mm-es vastagsága és Z = −38 mm-es felső síkja szerelési feltételezés. A 32 mm széles próbaszalagnak a 40 mm-es nyílásban középhelyzetben oldalanként 4 mm jut az élvédő felszerelése előtt. A statikus testvizsgálat szerint a P1 és a távtartók elkerülik a három feljövő kábelt, a Kübler háza és a szíjleszorító között marad hely. A csapátmérők, a tényleges dugómagasság és a mozgó szalag hajlítása szerelési próbát igényel. [Építési fotó](../../prototipus/kepek/2017-epites/20170106-120543749-ios.jpg) · [1:1 beépítési sablon](kocsi-c1-illesztes-1-1.pdf)
 
 ## Kapcsolók és működtetőrámpa
 
-A sínpár 4000 mm-es modellhossza az archív [KELE vázrajz](../../prototipus/Documents/KELE_vázrajz.dwg) Gerenda rétegéből származik. A kocsi a bal referencia közelében áll, a hajtásdoboz helyét a jobb végre vettük fel. Az X irány a jobb vég felé mutat.
+A sínpár 4000 mm-es modellhossza az archív [KELE vázrajz](../../prototipus/dokumentumok/kele-vazrajz.dwg) Gerenda rétegéből származik. A kocsi a bal referencia közelében áll, a hajtásdoboz helyét a jobb végre vettük fel. Az X irány a jobb vég felé mutat.
 
 | Test a KiCad-modellben | Hely és szerep |
 | --- | --- |

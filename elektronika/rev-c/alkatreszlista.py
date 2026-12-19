@@ -64,6 +64,6 @@ out += ['', f'**Összesen {total} beültetési hely, {len(groups)} különböző
 for ref, db, gy, mpn, megj, pdf in KIEGESZITO:
     out.append(f'| {ref} | {db} | {gy} | {mpn} | {megj} | {link("../adatlapok/" + pdf) if pdf else "beszerzéskor csatolandó"} |')
 out += ['', 'A JP2 átkötője, a J8 ellenpárja, a J9 ISP-dugó, a szigetelő támaszok és a rögzítők a mintadarabokhoz '
-        'választandók ([DESIGN.md](DESIGN.md)).', '']
+        'választandók ([rev C terv](README.md)).', '']
 (here / 'alkatreszlista.md').write_text('\n'.join(out), encoding='utf-8')
 print(f'alkatreszlista.md: {total} hely, {len(groups)} tétel')

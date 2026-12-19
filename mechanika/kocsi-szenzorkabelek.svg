@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-labelledby="title desc">
-<title id="title">KELE C.1 – a három kábel útja a kocsin</title>
+<title id="title">KELE rev C – a három kábel útja a kocsin</title>
 <desc id="desc">A lézer az alsó lemez alján van. Kábele a meglévő ablakon jut fel J1-hez. A dőlésmérő az alsó lemez tetején marad, kábele külön átvezetést kap J2-höz. A hajtás szalagkábele alulról érkezik.</desc>
 <rect width="920" height="430" fill="white"/>
 <g font-family="Arial, sans-serif" fill="#183441">
 <text x="28" y="38" font-size="24" font-weight="bold">A kábelek felvezetése a mérőkocsin</text>
 <text x="28" y="64" font-size="15">Elvi metszet a három alsó átvezetésről. W01 és W08 a doboz oldalfalán érkezik.</text>
 <rect x="70" y="87" width="780" height="70" rx="5" fill="#e5f4f0" stroke="#36756b"/>
-<text x="90" y="112" font-size="18" font-weight="bold">C.1 főpanel • a P1 alatt</text>
+<text x="90" y="112" font-size="18" font-weight="bold">Rev C panel</text>
 <g font-size="16"><text x="135" y="141">J1 · Leuze</text><text x="402" y="141">J2 · Kübler</text><text x="660" y="141">J7 · hajtás</text></g>
 <g stroke-linecap="butt" fill="none">
 <path d="M55 207H168 M202 207H432 M458 207H703 M735 207H866" stroke="#929ca3" stroke-width="12"/>

@@ -1,6 +1,6 @@
 # C.1 · Beültetési alkatrészjegyzék
 
-A rev B KiCad-kapcsolásból kiolvasott 84 villamos pozíció azonos érték szerint csoportosítva. Az összeállítás a csatlakozókat, jumpereket és a mérőpontot is tartalmazza. [Kapcsolási rajz](kicad/kele-c1.pdf) · [Beültetési rajz](kicad/beultetes.svg) · [Adatlapjegyzék](../../elektronika/adatlapok/README.md)
+A rev B KiCad-kapcsolásból kiolvasott 84 villamos pozíció azonos érték szerint csoportosítva. Az összeállítás a csatlakozókat, jumpereket és a mérőpontot is tartalmazza. [Kapcsolási rajz](fopanel/kele-c1.pdf) · [Beültetési rajz](fopanel/beultetes.svg) · [Adatlapjegyzék](../../elektronika/adatlapok/README.md)
 
 | Pozíció | Db | KiCad-érték vagy funkció | Gyártó · MPN |
 | --- | ---: | --- | --- |

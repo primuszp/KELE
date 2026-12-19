@@ -1,9 +1,9 @@
 """ZS-040 (HC-05 / HM-10 / BT05 hordozó) egyszerűsített 3D modellje a MOD3 helyére.
 
-A MOD3.step (KS0455) tüskesorát, távtartóját és elhelyezését megtartja, a hordozót
+A mod3.step (KS0455) tüskesorát, távtartóját és elhelyezését megtartja, a hordozót
 37,3 × 15,5 mm-re, a rádiómodult 27 × 13 × 2,2 mm-re cseréli (ZS-040 tipikus méretei;
 a konkrét példányon mérendő).
-Futtatás: cad run elektronika/rev-c/modellek/mod3_zs040.py  → MOD3_ZS040.step
+Futtatás: cad run elektronika/rev-c/modellek/mod3_zs040.py  → mod3-zs040.step
 """
 from pathlib import Path
 
@@ -17,7 +17,7 @@ MODUL = (27.0, 13.0, 2.2)
 
 @model
 def mod3_zs040():
-    ks = step.read(HERE / "MOD3.step")
+    ks = step.read(HERE / "mod3.step")
     regi = {c.label: c for c in ks.children}
     cb = regi["Carrier"].bounding_box()
     x1 = cb.max.X  # a tüskesor felőli vég marad
@@ -32,4 +32,4 @@ def mod3_zs040():
 
 
 if __name__ == "__main__":
-    mod3_zs040().export(HERE / "MOD3_ZS040.step")
+    mod3_zs040().export(HERE / "mod3-zs040.step")

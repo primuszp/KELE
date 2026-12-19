@@ -38,7 +38,7 @@ with TemporaryDirectory() as tmp:
                     '--all-track-errors', '--severity-all', '--exit-code-violations',
                     '-o', Path(tmp) / 'drc.rpt', root / 'kele-c.kicad_pcb'], check=True)
     nets, components = export(sch, Path(tmp))
-    old, _ = export(root.parents[1] / 'archiv/rev-b/kicad/kele-c1.kicad_sch', Path(tmp))
+    old, _ = export(root.parents[1] / 'archiv/rev-b/fopanel/kele-c1.kicad_sch', Path(tmp))
 
 bom = read_csv('alkatreszek.csv')
 space = read_csv('helyigeny.csv')

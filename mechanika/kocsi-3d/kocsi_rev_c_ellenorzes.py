@@ -130,7 +130,7 @@ def hall_vegallasok():
     sik = rampa & bd.Pos(0, 0, rb.min.Z) * bd.Box(1000, 1000, 0.02, align=(bd.Align.CENTER, bd.Align.CENTER, bd.Align.MIN))
     fb = sik.bounding_box()  # a teljesen benyomó sík rámpaszakasz
     gorgo = {}
-    for n in ("S2-bal-tulfutas", "S5-HOME", "S3-jobb-tulfutas"):
+    for n in ("s2-bal-tulfutas", "s5-home", "s3-jobb-tulfutas"):
         r = [c for c in step.read(M / f"{n}.step").children if c.label == "Roller"][0].bounding_box()
         assert abs(r.max.Z - rb.max.Z) < 0.5 or r.max.Z > rb.min.Z, n  # a görgő a rámpa útjában van
         gorgo[n] = (r.min.X + r.max.X) / 2
@@ -142,9 +142,9 @@ def hall_vegallasok():
              and s.bounding_box().max.Z > buf[0].min.Z and s.bounding_box().min.Z < buf[0].max.Z]
     d_max = min(s.bounding_box().min.X for s in savos) - buf[0].max.X
     e_max = buf[1].min.X - max(s.bounding_box().max.X for s in savos)
-    s5_be, s5_teli = rb.min.X - gorgo["S5-HOME"], fb.min.X - gorgo["S5-HOME"]
-    s2_be = rb.min.X - gorgo["S2-bal-tulfutas"]
-    s3_be = gorgo["S3-jobb-tulfutas"] - rb.max.X
+    s5_be, s5_teli = rb.min.X - gorgo["s5-home"], fb.min.X - gorgo["s5-home"]
+    s2_be = rb.min.X - gorgo["s2-bal-tulfutas"]
+    s3_be = gorgo["s3-jobb-tulfutas"] - rb.max.X
     d_hall = k.HALL_X[0] - k.MAGNES_X[0]
     e_hall = k.MAGNES_X[1] - k.HALL_X[1]
     print(f"   balra: S5 HOME {s5_be:.1f}–{s5_teli:.1f}, Hall-bal {d_hall:.1f}, S2 eleje {s2_be:.1f}, ütköző {d_max:.1f} mm")
@@ -165,7 +165,7 @@ def hall_vegallasok():
     print(f"   légrés szenzor ↔ mágnes {legres:.2f} mm")
     assert 2.0 <= legres <= 6.0, legres
     # rögzített részek: az oszlop ne érjen a kapcsolókhoz és a konzolhoz csak alul
-    for n in ("S2-bal-tulfutas", "S5-HOME", "S3-jobb-tulfutas"):
+    for n in ("s2-bal-tulfutas", "s5-home", "s3-jobb-tulfutas"):
         h = min(mag.distance_to(s) for s in step.read(M / f"{n}.step").solids())
         print(f"   mágnesoszlop ↔ {n}: {h:.2f} mm")
         assert h > 0.5, n

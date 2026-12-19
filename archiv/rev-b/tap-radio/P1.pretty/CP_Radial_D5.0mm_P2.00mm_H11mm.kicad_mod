@@ -1335,7 +1335,7 @@
 		(uuid "166ebd14-580f-40a6-820b-6b8c85618484")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/modellek/EEU-FC1H220.step"
+	(model "${KIPRJMOD}/modellek/eeu-fc1h220.step"
 		(offset
 			(xyz 0 0 0)
 		)

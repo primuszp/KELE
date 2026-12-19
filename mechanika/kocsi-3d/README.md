@@ -10,7 +10,7 @@ cad run mechanika/kocsi-3d/kocsi_rev_c.py
 cad run mechanika/kocsi-3d/kocsi_rev_c_ellenorzes.py
 ```
 
-A zárt kocsi STEP-je: [KELE-kocsi-rev-C.step](../../elektronika/rev-c/KELE-kocsi-rev-C.step). A panel, a csatlakozók és a W07 érkiosztása: [rev C DESIGN.md](../../elektronika/rev-c/DESIGN.md). A közös mechanikai STEP-ek (alváz, felső lemez, érzékelők, kábelvégek, végállások) a [modellek](modellek/) mappában vannak. A rev B kétpaneles beépítés leírása az [archívumban](../../archiv/rev-b/mechanika/README.md) maradt.
+A zárt kocsi STEP-je: [kele-kocsi-rev-c.step](../../elektronika/rev-c/kele-kocsi-rev-c.step). A panel, a csatlakozók és a W07 érkiosztása: [rev C terv](../../elektronika/rev-c/README.md). A közös mechanikai STEP-ek (alváz, felső lemez, érzékelők, kábelvégek, végállások) a [modellek](modellek/) mappában vannak. A rev B kétpaneles beépítés leírása az [archívumban](../../archiv/rev-b/mechanika/README.md) maradt.
 
 ![Az alsó kocsi és az érzékelők](also-kocsi.png)
 
@@ -76,24 +76,26 @@ A tömszelencék, a furatok és a hajlítási sugarak a tényleges kábelekhez m
 
 ## Az alsó váz forrása
 
-A [kele_car.dwg](../kele_car.dwg) modellterének **Kontur** rétege 12 egyenesből álló, zárt körvonalat tartalmaz. A sárga lemez ezt a profilt kapta. Befoglalója 200 × 100 mm, közepén a teljes szélességű szakasz 116 mm hosszú. A két vég 42 mm hosszan 59 mm szélesre keskenyedik. A négy görgő helyén így 42 × 20,5 mm-es sarokkivágás adódik. A STEP-modellben a **Perem** réteg kilenc köre szerepel, nyolc Ø4 és egy Ø15 mm-es furatként. A síkrajzot a felső lemez befoglalójának közepéhez igazítottuk, a lézer kábelnyílását a meglévő felső ablak alá tájolva. Az archív alsó és a jelenlegi felső csaphelyek pontos regisztrációja a fizikai kocsin ellenőrizendő. [Alsó kocsi érzékelőkkel](also-kocsi.png)
+A [kele-car.dwg](../kele-car.dwg) modellterének **Kontur** rétege 12 egyenesből álló, zárt körvonalat tartalmaz. A sárga lemez ezt a profilt kapta. Befoglalója 200 × 100 mm, közepén a teljes szélességű szakasz 116 mm hosszú. A két vég 42 mm hosszan 59 mm szélesre keskenyedik. A négy görgő helyén így 42 × 20,5 mm-es sarokkivágás adódik. A STEP-modellben a **Perem** réteg kilenc köre szerepel, nyolc Ø4 és egy Ø15 mm-es furatként. A síkrajzot a felső lemez befoglalójának közepéhez igazítottuk, a lézer kábelnyílását a meglévő felső ablak alá tájolva. Az archív alsó és a jelenlegi felső csaphelyek pontos regisztrációja a fizikai kocsin ellenőrizendő. [Alsó kocsi érzékelőkkel](also-kocsi.png)
 
 A Leuze helyét a **Leuz ODSL** réteg 48 × 15 mm-es befoglalója adja. A ház a sárga lemez aljára simul, optikája lefelé néz, kábele az alsó Ø15 mm-es nyílástól a felső 25 × 20 mm-es átvezetéshez hajlik. A Kübler IS40 60 × 30 mm-es szerelési felületével a sárga lemez felső síkján fekszik. Az M12 csatlakozó a rugó felőli vég irányába néz. A két átlós rögzítőhely tengelyének eltérése 49 × 19 mm. Az érzékelő két Ø5,5 mm-es füle alá a modellben két új Ø4,5 mm-es M4 átmenőfurat került, az archivált furatokon felül. A dőlésmérő beállítása és a furathelyek helyszíni megerősítésre várnak. [Kübler méretrajz, 2. oldal](../../elektronika/adatlapok/kuebler-is40.pdf)
 
-A csatlakozódugók, a görgők, a szíjleszorító, a rugó és a sínrészlet szerelési alakját az építési képek alapján közelítettük. Az alsó lemez 4 mm-es vastagsága és Z = −38 mm-es felső síkja szerelési feltételezés. A 32 mm széles próbaszalagnak a 40 mm-es nyílásban középhelyzetben oldalanként 4 mm jut az élvédő felszerelése előtt. A csapátmérők, a tényleges dugómagasság és a mozgó szalag hajlítása szerelési próbát igényel. [Építési fotó](../../archiv/prototipus/Képek/Építés%20(2017)/20170106_120543749_iOS.jpg) · [1:1 beépítési sablon](../../archiv/rev-b/mechanika/kocsi-c1-illesztes-1-1.pdf)
+A csatlakozódugók, a görgők, a szíjleszorító, a rugó és a sínrészlet szerelési alakját az építési képek alapján közelítettük. Az alsó lemez 4 mm-es vastagsága és Z = −38 mm-es felső síkja szerelési feltételezés. A 32 mm széles próbaszalagnak a 40 mm-es nyílásban középhelyzetben oldalanként 4 mm jut az élvédő felszerelése előtt. A csapátmérők, a tényleges dugómagasság és a mozgó szalag hajlítása szerelési próbát igényel. [Építési fotó](../../archiv/prototipus/kepek/2017-epites/20170106-120543749-ios.jpg) · [A panel 1:1 szerelési rajza](../../elektronika/rev-c/kele-rev-c-1-1.pdf)
 
 ## Kapcsolók és működtetőrámpa
 
-A sínpár 4000 mm-es modellhossza az archív [KELE vázrajz](../../archiv/prototipus/Documents/KELE_vázrajz.dwg) Gerenda rétegéből származik. A kocsi a bal referencia közelében áll, a hajtásdoboz helyét a jobb végre vettük fel. Az X irány a jobb vég felé mutat.
+![Végálláskapcsolók, Hall-végállások és a kocsi rámpája](gerenda-vegallasok.png)
 
-| Test a [rev B KiCad-összeállításban](../../archiv/rev-b/mechanika/kele-kocsi.kicad_pro) | Hely és szerep |
+A sínpár 4000 mm-es modellhossza az archív [KELE vázrajz](../../archiv/prototipus/dokumentumok/kele-vazrajz.dwg) Gerenda rétegéből származik. A kocsi a bal referencia közelében áll, a hajtásdoboz helyét a jobb végre vettük fel. Az X irány a jobb vég felé mutat.
+
+| Test a [modellek](modellek/) mappában | Hely és szerep |
 | --- | --- |
-| MECH16 | A sárga kocsilemez aljára csavarozott, kétirányú rámpa. A görgő vonala Y = 38 mm, a rámpa szélessége 10 mm, a felső rögzítés két javasolt M3 csavarja X = 59 és 157 mm helyen van. |
-| MECH17 · S2 | Bal túlfutás, a bal végkereszttartó konzolján. A görgő a sín bal végétől 105 mm-re áll. |
-| MECH18 · S5 | Bal HOME, az S2-vel közös konzolon. A görgő a bal végtől 147 mm-re áll, így balra haladva 42 mm-rel az S2 előtt éri el a rámpa. |
-| MECH19 · S3 | Jobb túlfutás a jobb végkereszttartó konzolján. A görgő a jobb végtől 78 mm-re áll. |
-| MECH20 | Két mechanikus ütköző és a két rövid belső kapcsolókonzol. A konzolok végkereszttartónként két M4 átmenőcsavarral foghatók fel. A kapcsolók helyét hosszlyukakban lehet finomítani. |
-| MECH21 | A meglévő sínperem alatt bilincsekkel vezetett fix kábelköteg és a hajtásdoboz helyigénye. |
+| kocsi-rampa | A sárga kocsilemez aljára csavarozott, kétirányú rámpa. A görgő vonala Y = 38 mm, a rámpa szélessége 10 mm, a felső rögzítés két javasolt M3 csavarja X = 59 és 157 mm helyen van. |
+| s2-bal-tulfutas | Bal túlfutás, a bal végkereszttartó konzolján. A görgő a sín bal végétől 105 mm-re áll. |
+| s5-home | Bal HOME, az S2-vel közös konzolon. A görgő a bal végtől 147 mm-re áll, így balra haladva 42 mm-rel az S2 előtt éri el a rámpa. |
+| s3-jobb-tulfutas | Jobb túlfutás a jobb végkereszttartó konzolján. A görgő a jobb végtől 78 mm-re áll. |
+| vegutkozok | Két mechanikus ütköző és a két rövid belső kapcsolókonzol. A konzolok végkereszttartónként két M4 átmenőcsavarral foghatók fel. A kapcsolók helyét hosszlyukakban lehet finomítani. |
+| rogzitett-kabelkoteg | A meglévő sínperem alatt bilincsekkel vezetett fix kábelköteg és a hajtásdoboz helyigénye. |
 
 A bal oldali hajlított konzol mindkét kapcsolót alátámasztja, a jobb oldali csak az S3-at. A konzolok a kereszttartók kocsi felőli oldalára kerülnek. A gumibak külön sávban a sárga lemez merev végének támaszkodik. A három kapcsoló görgője ugyanazt a rámpát követi. A lézer optikai ablaka az ellenkező oldal felé esik (Y = 68–76 mm). A kapcsolóvezetékek a helyi konzolokról a sínperem alatti fix köteghez futnak.
 

@@ -195,7 +195,7 @@ def hall_vegallas_bal():
     kocsi = [bd.Pos(-d, 0, 0) * r for r in reszek(fedeles=True)]
     bal = lambda c: c.bounding_box().max.X < 0  # csak a bal gerendavég
     veg = bd.Compound([c for c in step.read(REV_B / "vegutkozok.step").children if bal(c)], label="vegutkozo-bal")
-    gerenda = [veg] + [importalt(REV_B / n, n[:-5]) for n in ("S2-bal-tulfutas.step", "S5-HOME.step")]
+    gerenda = [veg] + [importalt(REV_B / n, n[:-5]) for n in ("s2-bal-tulfutas.step", "s5-home.step")]
     magnes = bd.Compound([c for c in magnes_oszlopok().children if bal(c)], label="magnesoszlop-bal")
     return bd.Compound(children=kocsi + gerenda + [magnes], label="hall-vegallas-bal")
 
@@ -206,11 +206,11 @@ def reszek(fedeles):
         tartocsapok(),
         doboz(),
         importalt(REV_C / "kele-c.step", "panel-rev-C", PANEL_Z),
-        importalt(REV_C / "modellek/rev-C-szerelvenyek.step", "szerelvenyek"),
-        importalt(REV_B / "W03.step", "W03"),
-        importalt(REV_B / "W04.step", "W04"),
-        importalt(REV_B / "W07-szalag.step", "W07"),
-        importalt(REV_B / "W08-erintkezok.step", "W08"),
+        importalt(REV_C / "modellek/rev-c-szerelvenyek.step", "szerelvenyek"),
+        importalt(REV_B / "w03.step", "W03"),
+        importalt(REV_B / "w04.step", "W04"),
+        importalt(REV_B / "w07-szalag.step", "W07"),
+        importalt(REV_B / "w08-erintkezok.step", "W08"),
         importalt(REV_B / "alvaz.step", "alvaz"),
         importalt(REV_B / "szenzorok.step", "szenzorok"),
         importalt(REV_B / "kocsi-rampa.step", "kocsi-rampa"),

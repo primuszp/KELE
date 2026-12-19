@@ -1,7 +1,7 @@
 # /// script
 # dependencies = ["pymupdf"]
 # ///
-"""KELE-rev-C-1-1.pdf: kétoldalas, 1:1 léptékű szerelési rajz a kele-c.kicad_pcb-ből.
+"""kele-rev-c-1-1.pdf: kétoldalas, 1:1 léptékű szerelési rajz a kele-c.kicad_pcb-ből.
 
 Futtatás a projekt könyvtárából: uv run szerelesi_rajz.py
 1. oldal: alkatrészoldal felülnézetben. 2. oldal: forrasztási oldal, tükrözve (alulnézet).
@@ -69,7 +69,7 @@ def main():
             text((15 * MM, ph - 10 * MM), 'Nyomtatás 100%-on, laphoz igazítás nélkül. Ellenőrizd a 100 mm-es skálát és a '
                  f'155 × 84 mm-es panelkörvonalat. Készült: {datetime.date.today():%Y. %m. %d.}', 8)
             print(f'{n}. oldal: panelkörvonal {w:.2f} × {h:.2f} mm, lap {pw / MM:.0f} × {ph / MM:.0f} mm')
-    out.save(here / 'KELE-rev-C-1-1.pdf', garbage=4, deflate=True)
+    out.save(here / 'kele-rev-c-1-1.pdf', garbage=4, deflate=True)
 
 
 if __name__ == '__main__':
